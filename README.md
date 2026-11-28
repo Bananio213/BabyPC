@@ -4,7 +4,11 @@
 
 ## Запуск на Windows
 
-Установите Git for Windows с компонентом Git LFS и выполните в PowerShell:
+Скачайте `BabyPC-Windows-x64.zip` из [последнего релиза](https://github.com/Bananio213/BabyPC/releases/latest). Распакуйте архив целиком и запустите `BabbyPC.exe` из полученной папки.
+
+## Разработка
+
+Чтобы получить рабочую копию проекта, установите Git for Windows с компонентом Git LFS и выполните в PowerShell:
 
 ```powershell
 git lfs install
@@ -15,8 +19,6 @@ git lfs pull
 ```
 
 Приложение использует папки `_internal` и `characters` рядом с `BabbyPC.exe`. Git LFS загружает крупные файлы среды Qt, необходимые для полного комплекта.
-
-## Разработка
 
 В `app/` находятся расширения движка, в `tools/` — сборщик и инструменты подготовки ресурсов. Движок поставляется внутри EXE. Для сборки расширений используется базовый файл `verification/BabbyPC.exe.before-reactions`.
 
