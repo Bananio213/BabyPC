@@ -1,0 +1,192 @@
+{
+  "date": "2026-10-15",
+  "tests": {
+    "passed": 984,
+    "skipped": 48,
+    "elapsed_seconds": 195.19,
+    "skip_reason": "Existing classic cases for version2-only padded art and articulated broom."
+  },
+  "latest_ui_recheck": {
+    "passed": 46,
+    "elapsed_seconds": 3.57
+  },
+  "ruff": "clean for app/, tools/, changed QA and new tests",
+  "screen_check": {
+    "ok": true,
+    "frozen": true,
+    "native_geometry": {
+      "monitors": 2,
+      "frozen_helper_alive": true,
+      "own_pid_excluded": true
+    },
+    "pose_cycles": {
+      "classic/default": 6,
+      "version2/default": 6,
+      "version2/outfit_03": 6,
+      "version2/outfit_04": 6
+    },
+    "transition_frames": {
+      "classic/default/enter": 4,
+      "classic/default/exit": 4,
+      "version2/default/enter": 4,
+      "version2/default/exit": 4,
+      "version2/outfit_03/enter": 4,
+      "version2/outfit_03/exit": 4,
+      "version2/outfit_04/enter": 4,
+      "version2/outfit_04/exit": 4
+    },
+    "native_placements": {
+      "renders": 1691,
+      "phases": {
+        "version2/outfit_04/seated": 107,
+        "version2/outfit_04/exit": 168,
+        "version2/outfit_04/ordinary": 1,
+        "classic/default/enter": 73,
+        "classic/default/seated": 83,
+        "classic/default/exit": 128,
+        "version2/default/enter": 48,
+        "version2/default/seated": 72,
+        "version2/default/exit": 48,
+        "version2/outfit_03/enter": 48,
+        "version2/outfit_03/seated": 72,
+        "version2/outfit_03/exit": 48,
+        "version2/outfit_04/enter": 73,
+        "classic/default/approach": 339,
+        "version2/outfit_04/approach": 383
+      },
+      "one_move_per_render": true,
+      "at_most_one_resize_per_render": true
+    },
+    "natural_behavior": {
+      "default_activity": "balanced",
+      "first_profile": "legacy",
+      "default_sit_range": [
+        25,
+        60
+      ],
+      "sampled_dwell": 38.033114,
+      "schedules": {
+        "calm": {
+          "startup": 101.773459,
+          "cooldown": 137.271987,
+          "retry": 26.937984
+        },
+        "balanced": {
+          "startup": 50.149403,
+          "cooldown": 107.577076,
+          "retry": 26.797838
+        },
+        "lively": {
+          "startup": 22.474083,
+          "cooldown": 30.574713,
+          "retry": 26.485833
+        }
+      },
+      "cooldown_after_exit": 111.137318,
+      "physics_rng_unchanged": true,
+      "redraw_stable": true,
+      "paused_hidden_stable": true,
+      "authored_exit_completed": true,
+      "reached_support_remembered": true
+    },
+    "rendered_contacts": {
+      "frames": 128,
+      "looks": 4,
+      "scales": [
+        1.013,
+        1.25
+      ],
+      "facings": [
+        -1,
+        1
+      ],
+      "redraw_clock_stable": true,
+      "seated_frames": 96,
+      "native_paint_stable": true
+    },
+    "scenes": {
+      "animations": {
+        "classic": [
+          "girl.climb_wall",
+          "girl.idle_front",
+          "girl.walk_loop"
+        ],
+        "version2": [
+          "girl.climb_wall",
+          "girl.idle_front",
+          "girl.walk_loop"
+        ]
+      },
+      "shared_world": true,
+      "continuous_approach": true,
+      "owner_translation": true,
+      "close_falls": true,
+      "redraw_clock_stable": true,
+      "authored_transitions": {
+        "classic": {
+          "enter": 4,
+          "exit": 4,
+          "queued_command": "wave"
+        },
+        "version2": {
+          "enter": 4,
+          "exit": 4,
+          "queued_command": "activity_phone"
+        }
+      },
+      "enter_pause_stable": true,
+      "normal_action_queued_until_exit": true
+    },
+    "preferences_redirected": true,
+    "elapsed_seconds": 13.735
+  },
+  "profiles_check": {
+    "ok": true,
+    "frozen": true,
+    "independent_activation": true,
+    "identity_and_persistence": true,
+    "behavior_settings_persisted": true,
+    "settings_fit_available_screen": true,
+    "settings_save_all_off": true
+  },
+  "reviews": {
+    "critic": {
+      "result": "No P1/P2 in behavior implementation",
+      "targeted_tests_passed": 121,
+      "random_geometry_scenes": 500,
+      "checked_points": 3415
+    },
+    "reviewer": {
+      "result": "No P1/P2 including final settings scroll correction",
+      "new_tests_passed": 75,
+      "existing_regressions_passed": 134,
+      "final_ui_tests_passed": 34,
+      "random_geometry_scenes": 250
+    }
+  },
+  "limitations": [
+    "Live-app behavior tuning remains a separate stage; desktop geometry and packaged transitions were verified with native checks."
+  ],
+  "installation": {
+    "installed": true,
+    "exe_sha256": "b6c43a733db0c81f6c974b8439dddfccae3615d734428abc615885621c8fbf18",
+    "previous_exe_sha256": "9a595fcf6e1aaf8b725ba84fdff8889c5c3e36b2311ef685a70f2d10331471e4",
+    "main_alive": true,
+    "helper_alive": true,
+    "preferences_sha256": "f6e6d71e122ba6365622c276ee28dc93cdc610edb4cb20c7aedecd65bee2e30c",
+    "preferences_byte_identical": true
+  },
+  "preservation": {
+    "original_pe_pyz_main_payloads_byte_identical": true,
+    "candidate_hooks_match_current_source": true,
+    "qa_hook_absent_from_product": true,
+    "resources_unchanged_since_sprite_audit": true
+  },
+  "cleanup": {
+    "temporary_qa_directory_recycled": true,
+    "candidate_executables_recycled": 2,
+    "one_product_executable_in_root": true,
+    "project_python_caches_absent": true,
+    "source_resources_and_preservation_baselines_retained": true
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "date": "2026-10-15",
+  "scope": "version2 manual UIA objects and local visible horizontal application boundaries",
+  "screen_native_check": {
+    "ok": true,
+    "frozen": true,
+    "native_geometry": {
+      "monitors": 2,
+      "observations": 56,
+      "controls": 48,
+      "kinds": [
+        "button",
+        "icon",
+        "pane",
+        "window"
+      ],
+      "frozen_helper_alive": true,
+      "own_pid_excluded": true
+    },
+    "pose_cycles": {
+      "classic/default": 6,
+      "version2/default": 6,
+      "version2/outfit_03": 6,
+      "version2/outfit_04": 6
+    },
+    "transition_frames": {
+      "classic/default/enter": 4,
+      "classic/default/exit": 4,
+      "version2/default/enter": 4,
+      "version2/default/exit": 4,
+      "version2/outfit_03/enter": 4,
+      "version2/outfit_03/exit": 4,
+      "version2/outfit_04/enter": 4,
+      "version2/outfit_04/exit": 4
+    },
+    "native_placements": {
+      "renders": 1812,
+      "phases": {
+        "version2/outfit_04/seated": 187,
+        "version2/outfit_04/exit": 208,
+        "version2/outfit_04/ordinary": 2,
+        "classic/default/enter": 73,
+        "classic/default/seated": 83,
+        "classic/default/exit": 128,
+        "version2/default/enter": 48,
+        "version2/default/seated": 72,
+        "version2/default/exit": 48,
+        "version2/outfit_03/enter": 48,
+        "version2/outfit_03/seated": 72,
+        "version2/outfit_03/exit": 48,
+        "version2/outfit_04/enter": 73,
+        "classic/default/approach": 339,
+        "version2/outfit_04/approach": 383
+      },
+      "one_move_per_render": true,
+      "at_most_one_resize_per_render": true
+    },
+    "visual_manual_seating": [
+      {
+        "monitor": "display:b9e9ff802bc5de5c9767",
+        "actual_screen_capture": true,
+        "visual_manual_seat": true,
+        "border_disappearance_releases": true
+      },
+      {
+        "monitor": "display:b95ea4af1945e827b0af",
+        "actual_screen_capture": true,
+        "visual_manual_seat": true,
+        "border_disappearance_releases": true
+      }
+    ],
+    "manual_seating": {
+      "profile": "version2",
+      "target_kind": "icon",
+      "sampled_dwell": 10.095786,
+      "dwell_range": [
+        10,
+        15
+      ],
+      "actual_drag_release": true,
+      "pointer_remains_stable": true,
+      "native_release_signal": true,
+      "final_native_release_position": true,
+      "clicks_pass_through": true,
+      "pause_redraw_stable": true,
+      "authored_exit_completed": true,
+      "immediate_replacement": true,
+      "owner_translation": true,
+      "missing_target_falls": true
+    },
+    "natural_behavior": {
+      "default_activity": "balanced",
+      "first_profile": "legacy",
+      "default_sit_range": [
+        25,
+        60
+      ],
+      "sampled_dwell": 52.030535,
+      "schedules": {
+        "calm": {
+          "startup": 105.31901,
+          "cooldown": 172.088177,
+          "retry": 22.642822
+        },
+        "balanced": {
+          "startup": 55.526258,
+          "cooldown": 109.213199,
+          "retry": 25.637874
+        },
+        "lively": {
+          "startup": 16.436147,
+          "cooldown": 45.37291,
+          "retry": 27.439659
+        }
+      },
+      "cooldown_after_exit": 95.833015,
+      "physics_rng_unchanged": true,
+      "redraw_stable": true,
+      "paused_hidden_stable": true,
+      "authored_exit_completed": true,
+      "reached_support_remembered": true
+    },
+    "rendered_contacts": {
+      "frames": 128,
+      "looks": 4,
+      "scales": [
+        1.013,
+        1.25
+      ],
+      "facings": [
+        -1,
+        1
+      ],
+      "redraw_clock_stable": true,
+      "seated_frames": 96,
+      "native_paint_stable": true
+    },
+    "scenes": {
+      "animations": {
+        "classic": [
+          "girl.climb_wall",
+          "girl.idle_front",
+          "girl.walk_loop"
+        ],
+        "version2": [
+          "girl.climb_wall",
+          "girl.idle_front",
+          "girl.walk_loop"
+        ]
+      },
+      "shared_world": true,
+      "continuous_approach": true,
+      "owner_translation": true,
+      "close_falls": true,
+      "redraw_clock_stable": true,
+      "authored_transitions": {
+        "classic": {
+          "enter": 4,
+          "exit": 4,
+          "queued_command": "wave"
+        },
+        "version2": {
+          "enter": 4,
+          "exit": 4,
+          "queued_command": "activity_phone"
+        }
+      },
+      "enter_pause_stable": true,
+      "normal_action_queued_until_exit": true
+    },
+    "preferences_redirected": true,
+    "elapsed_seconds": 6.5
+  },
+  "monitor_native_check": {
+    "ok": true,
+    "frozen": true,
+    "identity_save_load": true,
+    "preferences_redirected": true,
+    "elapsed_seconds": 1.266
+  },
+  "targeted_manual_tests": 41,
+  "targeted_geometry_tests": 35,
+  "ruff": "clean for app/, tools/, new manual/drop QA and changed native check",
+  "reviews": {
+    "critic": {
+      "result": "All reproduced issues fixed; no open P1/P2",
+      "core_tests_passed": 140,
+      "final_detector_and_core_tests_passed": 187,
+      "independent_noise_median_ms": 3.85
+    },
+    "reviewer": {
+      "result": "Approve; no open findings after final alias fix",
+      "fresh_tests_passed": 112,
+      "independent_composite_median_ms": 6.24,
+      "closed_findings": [
+        "cross-monitor final release",
+        "synchronous published visual withdrawal",
+        "complete frame geometry masks",
+        "periodic-color coarse alias"
+      ]
+    }
+  },
+  "limitations": [
+    "Horizontal pixel boundaries require visible coherent contrast and enough unobscured span; text strokes, gradients and vertical separators are not seating ledges.",
+    "Real screen capture and manual placement were validated on controlled Qt panels on two real monitors; arbitrary application UIs are not guaranteed.",
+    "A resized owner or a disappeared/changed border releases the visual seat instead of attaching to another similar line."
+  ],
+  "cross_monitor_release_tests": 9,
+  "visual_detector_optimization": {
+    "composite_textured_patch_ms_before": 45.87,
+    "composite_textured_patch_ms_after": 6.8,
+    "full_rgb_noise_ms_before": 88.14,
+    "full_rgb_noise_ms_after": 7.22,
+    "method": "bounded coherent signed-color probes before full candidate-row scan",
+    "capture_patch_max_logical_pixels": [
+      480,
+      65
+    ],
+    "selected_edges_max": 2,
+    "recheck_hz_max": 4,
+    "periodic_color_crossings_preserved": true,
+    "own_top_level_windows_full_frame_excluded": true
+  },
+  "final_targeted_check": {
+    "passed": 188,
+    "elapsed_seconds": 8.59,
+    "scope": "geometry, visual detector, manual drop, visual integration, cross-monitor release and target geometry after last detector fix"
+  },
+  "tests": {
+    "passed": 1122,
+    "skipped": 48,
+    "elapsed_seconds": 217.11,
+    "skip_reason": "Existing classic cases for version2-only padded artwork and independently articulated broom."
+  },
+  "installation": {
+    "installed": true,
+    "exe_sha256": "8cda834a44bb5fdc8e7be366fcc7ae76b40edec44cfad7704580286151943e17",
+    "previous_exe_sha256": "b6c43a733db0c81f6c974b8439dddfccae3615d734428abc615885621c8fbf18",
+    "main_alive": true,
+    "helper_alive": true,
+    "preferences_sha256": "f6e6d71e122ba6365622c276ee28dc93cdc610edb4cb20c7aedecd65bee2e30c",
+    "preferences_byte_identical": true
+  },
+  "preservation": {
+    "final_modules_and_helper_match_source": true,
+    "original_pe_pyz_main_payloads_byte_identical": true,
+    "qa_hook_absent_from_product": true,
+    "assets_unchanged_since_previous_task": true,
+    "user_preferences_byte_identical": true
+  },
+  "cleanup": {
+    "temporary_qa_directory_recycled": true,
+    "candidate_executables_recycled": 2,
+    "one_product_executable_in_root": true,
+    "python_project_caches_absent": true,
+    "source_assets_tests_and_preservation_baselines_retained": true
+  }
+}

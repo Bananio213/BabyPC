@@ -1,0 +1,877 @@
+{
+  "version": 1,
+  "profiles": {
+    "classic": {
+      "variants": {
+        "default": {
+          "canvas": [
+            200,
+            160
+          ],
+          "contact": [
+            100,
+            116
+          ],
+          "fps": 6,
+          "frames": [
+            "assets/screen_poses/classic/default/frame_00.png",
+            "assets/screen_poses/classic/default/frame_01.png",
+            "assets/screen_poses/classic/default/frame_02.png",
+            "assets/screen_poses/classic/default/frame_03.png",
+            "assets/screen_poses/classic/default/frame_04.png",
+            "assets/screen_poses/classic/default/frame_05.png"
+          ],
+          "source": {
+            "sha256": "0c89089ccee9153f022453b00a66c48c6dfd6d712fe3665c48aec6f38f28a754",
+            "anchors": [
+              [
+                233,
+                439
+              ],
+              [
+                219,
+                439
+              ],
+              [
+                206,
+                439
+              ],
+              [
+                233,
+                402
+              ],
+              [
+                219,
+                402
+              ],
+              [
+                206,
+                402
+              ]
+            ],
+            "scale": 0.2261904761904762
+          },
+          "transitions": {
+            "enter": {
+              "canvas": [
+                240,
+                240
+              ],
+              "fps": 6,
+              "frames": [
+                "assets/screen_poses/classic/default/transitions/enter_00.png",
+                "assets/screen_poses/classic/default/transitions/enter_01.png",
+                "assets/screen_poses/classic/default/transitions/enter_02.png",
+                "assets/screen_poses/classic/default/transitions/enter_03.png"
+              ],
+              "contacts": [
+                [
+                  120,
+                  62.98932384341637
+                ],
+                [
+                  120,
+                  84.35587188612101
+                ],
+                [
+                  120,
+                  116.81138790035588
+                ],
+                [
+                  120,
+                  116.0
+                ]
+              ]
+            },
+            "exit": {
+              "canvas": [
+                240,
+                240
+              ],
+              "fps": 6,
+              "frames": [
+                "assets/screen_poses/classic/default/transitions/exit_00.png",
+                "assets/screen_poses/classic/default/transitions/exit_01.png",
+                "assets/screen_poses/classic/default/transitions/exit_02.png",
+                "assets/screen_poses/classic/default/transitions/exit_03.png"
+              ],
+              "contacts": [
+                [
+                  120,
+                  116.81138790035588
+                ],
+                [
+                  120,
+                  110.3202846975089
+                ],
+                [
+                  120,
+                  121.16243654822335
+                ],
+                [
+                  120,
+                  157.70050761421322
+                ]
+              ]
+            }
+          },
+          "transition_source": {
+            "sha256": "dc39ceac5e009e8f6b5dc48a14e69824bbb937b5252bfff25524372fab3b8774",
+            "standing_sha256": "167f1cfadb245b092a6a611b2b513ad59f3edf279057572bd097a5c1c3ebf078",
+            "authored_anchors": [
+              [
+                296,
+                113
+              ],
+              [
+                264,
+                186
+              ],
+              [
+                258,
+                298
+              ],
+              [
+                239,
+                306
+              ],
+              [
+                240,
+                300
+              ],
+              [
+                260,
+                273
+              ],
+              [
+                260,
+                274
+              ],
+              [
+                250,
+                260
+              ]
+            ],
+            "standing_anchors": [
+              [
+                424,
+                946
+              ],
+              [
+                375,
+                946
+              ]
+            ],
+            "anchors": [
+              [
+                296,
+                113
+              ],
+              [
+                264,
+                186
+              ],
+              [
+                258,
+                298
+              ],
+              [
+                239,
+                306
+              ],
+              [
+                240,
+                300
+              ],
+              [
+                260,
+                273
+              ],
+              [
+                424,
+                946
+              ],
+              [
+                375,
+                946
+              ]
+            ],
+            "scales": [
+              0.2704626334519573,
+              0.2704626334519573,
+              0.2704626334519573,
+              0.2704626334519573,
+              0.2704626334519573,
+              0.2704626334519573,
+              0.14974619289340102,
+              0.14974619289340102
+            ],
+            "standing_height": 118,
+            "contact_roles": [
+              "hands",
+              "hands",
+              "hands",
+              "pelvis",
+              "pelvis",
+              "hands",
+              "feet",
+              "feet"
+            ]
+          }
+        }
+      }
+    },
+    "version2": {
+      "variants": {
+        "default": {
+          "canvas": [
+            200,
+            160
+          ],
+          "contact": [
+            100,
+            116
+          ],
+          "fps": 6,
+          "frames": [
+            "assets/screen_poses/version2/default/frame_00.png",
+            "assets/screen_poses/version2/default/frame_01.png",
+            "assets/screen_poses/version2/default/frame_02.png",
+            "assets/screen_poses/version2/default/frame_03.png",
+            "assets/screen_poses/version2/default/frame_04.png",
+            "assets/screen_poses/version2/default/frame_05.png"
+          ],
+          "source": {
+            "sha256": "54f890bddf4dd4646dbb4f3fcff6032dec4ee28e95964184d03cdb555f9564ec",
+            "anchors": [
+              [
+                213,
+                443
+              ],
+              [
+                204,
+                443
+              ],
+              [
+                203,
+                443
+              ],
+              [
+                215,
+                422
+              ],
+              [
+                204,
+                422
+              ],
+              [
+                202,
+                422
+              ]
+            ],
+            "scale": 0.20320855614973263
+          },
+          "transitions": {
+            "enter": {
+              "canvas": [
+                240,
+                240
+              ],
+              "fps": 6,
+              "frames": [
+                "assets/screen_poses/version2/default/transitions/enter_00.png",
+                "assets/screen_poses/version2/default/transitions/enter_01.png",
+                "assets/screen_poses/version2/default/transitions/enter_02.png",
+                "assets/screen_poses/version2/default/transitions/enter_03.png"
+              ],
+              "contacts": [
+                [
+                  120,
+                  55.032967032967036
+                ],
+                [
+                  120,
+                  85.93406593406593
+                ],
+                [
+                  120,
+                  124.35164835164835
+                ],
+                [
+                  120,
+                  116.0
+                ]
+              ]
+            },
+            "exit": {
+              "canvas": [
+                240,
+                240
+              ],
+              "fps": 6,
+              "frames": [
+                "assets/screen_poses/version2/default/transitions/exit_00.png",
+                "assets/screen_poses/version2/default/transitions/exit_01.png",
+                "assets/screen_poses/version2/default/transitions/exit_02.png",
+                "assets/screen_poses/version2/default/transitions/exit_03.png"
+              ],
+              "contacts": [
+                [
+                  120,
+                  116.83516483516483
+                ],
+                [
+                  120,
+                  115.44322344322345
+                ],
+                [
+                  120,
+                  127.05149700598801
+                ],
+                [
+                  120,
+                  157.85868263473054
+                ]
+              ]
+            }
+          },
+          "transition_source": {
+            "sha256": "92519ff07e3795a389aed7239318f41f78ff428fd0b5295583fe269ae76a7bf0",
+            "standing_sha256": "6b2b0afd8fae1d75dc05a3fd618ce815dbd8c150f0bb28de61f3e81fdb8a674e",
+            "authored_anchors": [
+              [
+                270,
+                128
+              ],
+              [
+                230,
+                188
+              ],
+              [
+                213,
+                322
+              ],
+              [
+                188,
+                331
+              ],
+              [
+                244,
+                290
+              ],
+              [
+                239,
+                275
+              ],
+              [
+                210,
+                275
+              ],
+              [
+                185,
+                265
+              ]
+            ],
+            "standing_anchors": [
+              [
+                405,
+                970
+              ],
+              [
+                341,
+                977
+              ]
+            ],
+            "anchors": [
+              [
+                270,
+                128
+              ],
+              [
+                230,
+                188
+              ],
+              [
+                213,
+                322
+              ],
+              [
+                188,
+                331
+              ],
+              [
+                244,
+                290
+              ],
+              [
+                239,
+                275
+              ],
+              [
+                405,
+                970
+              ],
+              [
+                341,
+                977
+              ]
+            ],
+            "scales": [
+              0.2783882783882784,
+              0.2783882783882784,
+              0.2783882783882784,
+              0.2783882783882784,
+              0.2783882783882784,
+              0.2783882783882784,
+              0.14131736526946106,
+              0.14131736526946106
+            ],
+            "standing_height": 118,
+            "contact_roles": [
+              "hands",
+              "hands",
+              "hands",
+              "pelvis",
+              "pelvis",
+              "hands",
+              "feet",
+              "feet"
+            ]
+          }
+        },
+        "outfit_03": {
+          "canvas": [
+            200,
+            160
+          ],
+          "contact": [
+            100,
+            116
+          ],
+          "fps": 6,
+          "frames": [
+            "assets/screen_poses/version2/outfit_03/frame_00.png",
+            "assets/screen_poses/version2/outfit_03/frame_01.png",
+            "assets/screen_poses/version2/outfit_03/frame_02.png",
+            "assets/screen_poses/version2/outfit_03/frame_03.png",
+            "assets/screen_poses/version2/outfit_03/frame_04.png",
+            "assets/screen_poses/version2/outfit_03/frame_05.png"
+          ],
+          "source": {
+            "sha256": "3ab0d31e3d07f1b12c12f346ba45551fd13f6ce54902ae253c38041d6b25a327",
+            "anchors": [
+              [
+                230,
+                444
+              ],
+              [
+                205,
+                444
+              ],
+              [
+                180,
+                444
+              ],
+              [
+                230,
+                422
+              ],
+              [
+                205,
+                422
+              ],
+              [
+                180,
+                422
+              ]
+            ],
+            "scale": 0.20596205962059622
+          },
+          "transitions": {
+            "enter": {
+              "canvas": [
+                240,
+                240
+              ],
+              "fps": 6,
+              "frames": [
+                "assets/screen_poses/version2/outfit_03/transitions/enter_00.png",
+                "assets/screen_poses/version2/outfit_03/transitions/enter_01.png",
+                "assets/screen_poses/version2/outfit_03/transitions/enter_02.png",
+                "assets/screen_poses/version2/outfit_03/transitions/enter_03.png"
+              ],
+              "contacts": [
+                [
+                  120,
+                  56.05633802816901
+                ],
+                [
+                  120,
+                  83.08450704225352
+                ],
+                [
+                  120,
+                  113.05633802816901
+                ],
+                [
+                  120,
+                  116.0
+                ]
+              ]
+            },
+            "exit": {
+              "canvas": [
+                240,
+                240
+              ],
+              "fps": 6,
+              "frames": [
+                "assets/screen_poses/version2/outfit_03/transitions/exit_00.png",
+                "assets/screen_poses/version2/outfit_03/transitions/exit_01.png",
+                "assets/screen_poses/version2/outfit_03/transitions/exit_02.png",
+                "assets/screen_poses/version2/outfit_03/transitions/exit_03.png"
+              ],
+              "contacts": [
+                [
+                  120,
+                  115.46478873239435
+                ],
+                [
+                  120,
+                  108.2394366197183
+                ],
+                [
+                  120,
+                  133.85116279069769
+                ],
+                [
+                  120,
+                  157.72558139534885
+                ]
+              ]
+            }
+          },
+          "transition_source": {
+            "sha256": "6b47c550fafba4d6cd90ac70c6784b177b8f20b2c32098fe7a0b0d2a23191634",
+            "standing_sha256": "5afc23dfc3b01bc1624d5d032c2a9cf24fa16d4482b218118bb44cbf7f646ecc",
+            "authored_anchors": [
+              [
+                242,
+                106
+              ],
+              [
+                213,
+                190
+              ],
+              [
+                201,
+                280
+              ],
+              [
+                195,
+                299
+              ],
+              [
+                226,
+                299
+              ],
+              [
+                219,
+                279
+              ],
+              [
+                220,
+                280
+              ],
+              [
+                200,
+                280
+              ]
+            ],
+            "standing_anchors": [
+              [
+                375,
+                1004
+              ],
+              [
+                350,
+                1010
+              ]
+            ],
+            "anchors": [
+              [
+                242,
+                106
+              ],
+              [
+                213,
+                190
+              ],
+              [
+                201,
+                280
+              ],
+              [
+                195,
+                299
+              ],
+              [
+                226,
+                299
+              ],
+              [
+                219,
+                279
+              ],
+              [
+                375,
+                1004
+              ],
+              [
+                350,
+                1010
+              ]
+            ],
+            "scales": [
+              0.2676056338028169,
+              0.2676056338028169,
+              0.2676056338028169,
+              0.2676056338028169,
+              0.2676056338028169,
+              0.2676056338028169,
+              0.1372093023255814,
+              0.1372093023255814
+            ],
+            "standing_height": 118,
+            "contact_roles": [
+              "hands",
+              "hands",
+              "hands",
+              "pelvis",
+              "pelvis",
+              "hands",
+              "feet",
+              "feet"
+            ]
+          }
+        },
+        "outfit_04": {
+          "canvas": [
+            200,
+            160
+          ],
+          "contact": [
+            100,
+            116
+          ],
+          "fps": 6,
+          "frames": [
+            "assets/screen_poses/version2/outfit_04/frame_00.png",
+            "assets/screen_poses/version2/outfit_04/frame_01.png",
+            "assets/screen_poses/version2/outfit_04/frame_02.png",
+            "assets/screen_poses/version2/outfit_04/frame_03.png",
+            "assets/screen_poses/version2/outfit_04/frame_04.png",
+            "assets/screen_poses/version2/outfit_04/frame_05.png"
+          ],
+          "source": {
+            "sha256": "4ed1d6e28c5d2ce0c419d1f443c3470033d89a2c5e0c6811bd47b0d32d087c30",
+            "anchors": [
+              [
+                236,
+                416
+              ],
+              [
+                211,
+                416
+              ],
+              [
+                193,
+                416
+              ],
+              [
+                236,
+                410
+              ],
+              [
+                211,
+                410
+              ],
+              [
+                193,
+                410
+              ]
+            ],
+            "scale": 0.20266666666666666
+          },
+          "transitions": {
+            "enter": {
+              "canvas": [
+                240,
+                240
+              ],
+              "fps": 6,
+              "frames": [
+                "assets/screen_poses/version2/outfit_04/transitions/enter_00.png",
+                "assets/screen_poses/version2/outfit_04/transitions/enter_01.png",
+                "assets/screen_poses/version2/outfit_04/transitions/enter_02.png",
+                "assets/screen_poses/version2/outfit_04/transitions/enter_03.png"
+              ],
+              "contacts": [
+                [
+                  120,
+                  66.55421686746988
+                ],
+                [
+                  120,
+                  91.27710843373495
+                ],
+                [
+                  120,
+                  114.16867469879519
+                ],
+                [
+                  120,
+                  116.0
+                ]
+              ]
+            },
+            "exit": {
+              "canvas": [
+                240,
+                240
+              ],
+              "fps": 6,
+              "frames": [
+                "assets/screen_poses/version2/outfit_04/transitions/exit_00.png",
+                "assets/screen_poses/version2/outfit_04/transitions/exit_01.png",
+                "assets/screen_poses/version2/outfit_04/transitions/exit_02.png",
+                "assets/screen_poses/version2/outfit_04/transitions/exit_03.png"
+              ],
+              "contacts": [
+                [
+                  120,
+                  114.77911646586345
+                ],
+                [
+                  120,
+                  111.42168674698796
+                ],
+                [
+                  120,
+                  124.51612903225806
+                ],
+                [
+                  120,
+                  147.8709677419355
+                ]
+              ]
+            }
+          },
+          "transition_source": {
+            "sha256": "c90f1380c6648e3e021424910a31660ffef4c961b1a26d708daf9944af0f8649",
+            "standing_sha256": "b2775019cfd5d7de75d7422f36e6f94edcc4cb7421407ce3daddf905fef0be26",
+            "authored_anchors": [
+              [
+                270,
+                145
+              ],
+              [
+                216,
+                225
+              ],
+              [
+                200,
+                301
+              ],
+              [
+                188,
+                306
+              ],
+              [
+                267,
+                280
+              ],
+              [
+                234,
+                270
+              ],
+              [
+                210,
+                270
+              ],
+              [
+                190,
+                260
+              ]
+            ],
+            "standing_anchors": [
+              [
+                444,
+                969
+              ],
+              [
+                320,
+                977
+              ]
+            ],
+            "anchors": [
+              [
+                270,
+                145
+              ],
+              [
+                216,
+                225
+              ],
+              [
+                200,
+                301
+              ],
+              [
+                188,
+                306
+              ],
+              [
+                267,
+                280
+              ],
+              [
+                234,
+                270
+              ],
+              [
+                444,
+                969
+              ],
+              [
+                320,
+                977
+              ]
+            ],
+            "scales": [
+              0.30522088353413657,
+              0.30522088353413657,
+              0.30522088353413657,
+              0.30522088353413657,
+              0.30522088353413657,
+              0.30522088353413657,
+              0.12903225806451613,
+              0.12903225806451613
+            ],
+            "standing_height": 108,
+            "contact_roles": [
+              "hands",
+              "hands",
+              "hands",
+              "pelvis",
+              "pelvis",
+              "hands",
+              "feet",
+              "feet"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

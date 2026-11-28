@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "variants": {
+    "default": {
+      "canvas": [
+        256,
+        256
+      ],
+      "contact": [
+        146,
+        188
+      ],
+      "fps": 20,
+      "frames": [
+        "frames/ev_edge_00.png",
+        "frames/ev_edge_01.png",
+        "frames/ev_edge_02.png",
+        "frames/ev_edge_03.png",
+        "frames/ev_edge_04.png",
+        "frames/ev_edge_05.png",
+        "frames/ev_edge_06.png",
+        "frames/ev_edge_07.png",
+        "frames/ev_edge_08.png",
+        "frames/ev_edge_09.png",
+        "frames/ev_edge_10.png",
+        "frames/ev_edge_11.png",
+        "frames/ev_edge_12.png",
+        "frames/ev_edge_13.png",
+        "frames/ev_edge_14.png",
+        "frames/ev_edge_15.png",
+        "frames/ev_edge_16.png",
+        "frames/ev_edge_17.png",
+        "frames/ev_edge_18.png",
+        "frames/ev_edge_19.png",
+        "frames/ev_edge_20.png",
+        "frames/ev_edge_21.png",
+        "frames/ev_edge_22.png",
+        "frames/ev_edge_23.png"
+      ],
+      "transitions": {
+        "enter": {
+          "canvas": [
+            256,
+            256
+          ],
+          "fps": 11.11111111111111,
+          "frames": [
+            "frames/ev_enter_00.png",
+            "frames/ev_enter_01.png",
+            "frames/ev_enter_02.png",
+            "frames/ev_enter_03.png"
+          ],
+          "contacts": [
+            [
+              128,
+              232
+            ],
+            [
+              136,
+              210
+            ],
+            [
+              142,
+              198
+            ],
+            [
+              146,
+              188
+            ]
+          ]
+        },
+        "exit": {
+          "canvas": [
+            256,
+            256
+          ],
+          "fps": 11.11111111111111,
+          "frames": [
+            "frames/ev_enter_03.png",
+            "frames/ev_enter_02.png",
+            "frames/ev_enter_01.png",
+            "frames/ev_enter_00.png"
+          ],
+          "contacts": [
+            [
+              146,
+              188
+            ],
+            [
+              142,
+              198
+            ],
+            [
+              136,
+              210
+            ],
+            [
+              128,
+              232
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

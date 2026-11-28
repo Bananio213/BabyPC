@@ -1,0 +1,22 @@
+{
+  "id": "liza",
+  "label": "Лиза",
+  "manifest": "animations.json",
+  "dialogue": "dialogue.json",
+  "screen_poses": "screen_poses.json",
+  "presets": {
+    "default": "Основной образ Лизы"
+  },
+  "defaults": {
+    "allow_monitor_crossing": true,
+    "screen_interaction": true,
+    "screen_activity": "balanced",
+    "screen_sit_min": 25,
+    "screen_sit_max": 60,
+    "enable_pigeons": false,
+    "enable_snow": false,
+    "enable_npc_chase": false,
+    "enable_guard_event": false,
+    "enable_boss_cameo": false
+  }
+}

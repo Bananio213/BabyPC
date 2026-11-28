@@ -1,0 +1,4728 @@
+{
+  "cell": 240,
+  "columns": 6,
+  "rows": 6,
+  "anchor": [
+    120,
+    224
+  ],
+  "cells": [
+    {
+      "name": "girl.idle_front",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        0,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.idle_front",
+      "frame": 1,
+      "page": 0,
+      "rect": [
+        240,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.idle_front",
+      "frame": 2,
+      "page": 0,
+      "rect": [
+        480,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.idle_front",
+      "frame": 3,
+      "page": 0,
+      "rect": [
+        720,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.idle_blink",
+      "frame": 1,
+      "page": 0,
+      "rect": [
+        960,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.idle_blink",
+      "frame": 2,
+      "page": 0,
+      "rect": [
+        1200,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.idle_side",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        0,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.turnaround",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        240,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.turnaround",
+      "frame": 2,
+      "page": 0,
+      "rect": [
+        480,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.turnaround",
+      "frame": 3,
+      "page": 0,
+      "rect": [
+        720,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.turnaround",
+      "frame": 4,
+      "page": 0,
+      "rect": [
+        960,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.walk_loop",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        1200,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.walk_loop",
+      "frame": 1,
+      "page": 0,
+      "rect": [
+        0,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.walk_loop",
+      "frame": 2,
+      "page": 0,
+      "rect": [
+        240,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.walk_loop",
+      "frame": 3,
+      "page": 0,
+      "rect": [
+        480,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.run_loop",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        720,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.run_loop",
+      "frame": 1,
+      "page": 0,
+      "rect": [
+        960,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.run_loop",
+      "frame": 2,
+      "page": 0,
+      "rect": [
+        1200,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.run_loop",
+      "frame": 3,
+      "page": 0,
+      "rect": [
+        0,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.stop_skid",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        240,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.crouch",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        480,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.sit_edge",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        720,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.sit_edge",
+      "frame": 1,
+      "page": 0,
+      "rect": [
+        960,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.sit_edge",
+      "frame": 2,
+      "page": 0,
+      "rect": [
+        1200,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.sit_edge",
+      "frame": 3,
+      "page": 0,
+      "rect": [
+        0,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.sleep_edge",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        240,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.reach_for_cursor",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        480,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.grab_cursor",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        720,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.hang_two_hands",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        960,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.hang_one_hand",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        1200,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.spin_on_cursor",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        0,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.hard_land",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        240,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.pancake",
+      "frame": 0,
+      "page": 0,
+      "rect": [
+        480,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.pancake",
+      "frame": 1,
+      "page": 0,
+      "rect": [
+        720,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.pancake",
+      "frame": 2,
+      "page": 0,
+      "rect": [
+        960,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.pancake",
+      "frame": 3,
+      "page": 0,
+      "rect": [
+        1200,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.get_up",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        0,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.get_up",
+      "frame": 1,
+      "page": 1,
+      "rect": [
+        240,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.edge_sit",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        480,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.peek_top",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        720,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.cling_left",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        960,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.cling_right",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        1200,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.slide_down",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        0,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.slide_down",
+      "frame": 1,
+      "page": 1,
+      "rect": [
+        240,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.slide_down",
+      "frame": 2,
+      "page": 1,
+      "rect": [
+        480,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.slide_down",
+      "frame": 3,
+      "page": 1,
+      "rect": [
+        720,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.lie_edge",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        960,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.wave",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        1200,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.angry",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        0,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.angry",
+      "frame": 1,
+      "page": 1,
+      "rect": [
+        240,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.angry",
+      "frame": 2,
+      "page": 1,
+      "rect": [
+        480,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.angry",
+      "frame": 3,
+      "page": 1,
+      "rect": [
+        720,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.eat_snow",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        960,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.eat_snow",
+      "frame": 1,
+      "page": 1,
+      "rect": [
+        1200,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.eat_snow",
+      "frame": 2,
+      "page": 1,
+      "rect": [
+        0,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.eat_snow",
+      "frame": 3,
+      "page": 1,
+      "rect": [
+        240,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.make_snowball",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        480,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.make_snowball",
+      "frame": 1,
+      "page": 1,
+      "rect": [
+        720,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.make_snowball",
+      "frame": 2,
+      "page": 1,
+      "rect": [
+        960,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.make_snowball",
+      "frame": 3,
+      "page": 1,
+      "rect": [
+        1200,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.ready_throw_snowball",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        0,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.ready_throw_snowball",
+      "frame": 1,
+      "page": 1,
+      "rect": [
+        240,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.tired",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        480,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.phone",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        720,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.phone",
+      "frame": 1,
+      "page": 1,
+      "rect": [
+        960,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.phone",
+      "frame": 2,
+      "page": 1,
+      "rect": [
+        1200,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.phone",
+      "frame": 3,
+      "page": 1,
+      "rect": [
+        0,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.draw",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        240,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.draw",
+      "frame": 1,
+      "page": 1,
+      "rect": [
+        480,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.draw",
+      "frame": 2,
+      "page": 1,
+      "rect": [
+        720,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.draw",
+      "frame": 3,
+      "page": 1,
+      "rect": [
+        960,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.read",
+      "frame": 0,
+      "page": 1,
+      "rect": [
+        1200,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.read",
+      "frame": 1,
+      "page": 2,
+      "rect": [
+        0,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.read",
+      "frame": 2,
+      "page": 2,
+      "rect": [
+        240,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.read",
+      "frame": 3,
+      "page": 2,
+      "rect": [
+        480,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.yawn",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        720,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.yawn",
+      "frame": 1,
+      "page": 2,
+      "rect": [
+        960,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.yawn",
+      "frame": 2,
+      "page": 2,
+      "rect": [
+        1200,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.yawn",
+      "frame": 3,
+      "page": 2,
+      "rect": [
+        0,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.celebrate",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        240,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.celebrate",
+      "frame": 1,
+      "page": 2,
+      "rect": [
+        480,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.celebrate",
+      "frame": 2,
+      "page": 2,
+      "rect": [
+        720,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.celebrate",
+      "frame": 3,
+      "page": 2,
+      "rect": [
+        960,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        1200,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 1,
+      "page": 2,
+      "rect": [
+        0,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 2,
+      "page": 2,
+      "rect": [
+        240,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 3,
+      "page": 2,
+      "rect": [
+        480,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 4,
+      "page": 2,
+      "rect": [
+        720,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 5,
+      "page": 2,
+      "rect": [
+        960,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 6,
+      "page": 2,
+      "rect": [
+        1200,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 7,
+      "page": 2,
+      "rect": [
+        0,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 8,
+      "page": 2,
+      "rect": [
+        240,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_talk",
+      "frame": 9,
+      "page": 2,
+      "rect": [
+        480,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_wave",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        720,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_wave",
+      "frame": 1,
+      "page": 2,
+      "rect": [
+        960,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_cry",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        1200,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_angry",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        0,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_shy",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        240,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_sleepy",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        480,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_surprise",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        720,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_question",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        960,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_exclamation_reaction",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        1200,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_love",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        0,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_sing",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        240,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_eat",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        480,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.portrait_drink",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        720,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.hold_one_pigeon",
+      "frame": 0,
+      "page": 2,
+      "rect": [
+        960,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.hold_one_pigeon",
+      "frame": 1,
+      "page": 2,
+      "rect": [
+        1200,
+        1200,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.hold_one_pigeon",
+      "frame": 2,
+      "page": 3,
+      "rect": [
+        0,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.hold_one_pigeon",
+      "frame": 3,
+      "page": 3,
+      "rect": [
+        240,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.play_in_snow",
+      "frame": 0,
+      "page": 3,
+      "rect": [
+        480,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.play_in_snow",
+      "frame": 1,
+      "page": 3,
+      "rect": [
+        720,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.play_in_snow",
+      "frame": 2,
+      "page": 3,
+      "rect": [
+        960,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.play_in_snow",
+      "frame": 3,
+      "page": 3,
+      "rect": [
+        1200,
+        0,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.scoop_snow",
+      "frame": 0,
+      "page": 3,
+      "rect": [
+        0,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.scoop_snow",
+      "frame": 1,
+      "page": 3,
+      "rect": [
+        240,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.scoop_snow",
+      "frame": 2,
+      "page": 3,
+      "rect": [
+        480,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.scoop_snow",
+      "frame": 3,
+      "page": 3,
+      "rect": [
+        720,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.hold_snowball",
+      "frame": 0,
+      "page": 3,
+      "rect": [
+        960,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.dragged_by_cursor",
+      "frame": 0,
+      "page": 3,
+      "rect": [
+        1200,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.dragged_by_cursor",
+      "frame": 1,
+      "page": 3,
+      "rect": [
+        0,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.dragged_by_cursor",
+      "frame": 2,
+      "page": 3,
+      "rect": [
+        240,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.dragged_by_cursor",
+      "frame": 3,
+      "page": 3,
+      "rect": [
+        480,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.wall_hit",
+      "frame": 0,
+      "page": 3,
+      "rect": [
+        720,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.wall_hit",
+      "frame": 1,
+      "page": 3,
+      "rect": [
+        960,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.wall_hit",
+      "frame": 2,
+      "page": 3,
+      "rect": [
+        1200,
+        480,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.wall_hit",
+      "frame": 3,
+      "page": 3,
+      "rect": [
+        0,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.wall_punch",
+      "frame": 0,
+      "page": 3,
+      "rect": [
+        240,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.wall_punch",
+      "frame": 1,
+      "page": 3,
+      "rect": [
+        480,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.wall_punch",
+      "frame": 2,
+      "page": 3,
+      "rect": [
+        720,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.wall_punch",
+      "frame": 3,
+      "page": 3,
+      "rect": [
+        960,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.climb_wall",
+      "frame": 0,
+      "page": 3,
+      "rect": [
+        1200,
+        720,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.climb_wall",
+      "frame": 1,
+      "page": 3,
+      "rect": [
+        0,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.climb_wall",
+      "frame": 2,
+      "page": 3,
+      "rect": [
+        240,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.climb_wall",
+      "frame": 3,
+      "page": 3,
+      "rect": [
+        480,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.throw_snowball",
+      "frame": 2,
+      "page": 3,
+      "rect": [
+        720,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "girl.throw_snowball",
+      "frame": 3,
+      "page": 3,
+      "rect": [
+        960,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "sweep_body",
+      "page": 3,
+      "rect": [
+        1200,
+        960,
+        240,
+        240
+      ]
+    },
+    {
+      "name": "sweep_arms",
+      "page": 3,
+      "rect": [
+        0,
+        1200,
+        240,
+        240
+      ]
+    }
+  ],
+  "clips": {
+    "girl.idle_front": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          480,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          720,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.idle_blink": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          960,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.idle_side": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.turnaround": [
+      {
+        "page": 0,
+        "rect": [
+          240,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          480,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          720,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          960,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.walk_loop": [
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          240,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          480,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.run_loop": [
+      {
+        "page": 0,
+        "rect": [
+          720,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          960,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.stop_skid": [
+      {
+        "page": 0,
+        "rect": [
+          240,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.crouch": [
+      {
+        "page": 0,
+        "rect": [
+          480,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.sit_edge": [
+      {
+        "page": 0,
+        "rect": [
+          720,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          960,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.sleep_edge": [
+      {
+        "page": 0,
+        "rect": [
+          240,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.wake_edge": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          480,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          720,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.reach_for_cursor": [
+      {
+        "page": 0,
+        "rect": [
+          480,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.grab_cursor": [
+      {
+        "page": 0,
+        "rect": [
+          720,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.hang_two_hands": [
+      {
+        "page": 0,
+        "rect": [
+          960,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.hang_one_hand": [
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.spin_on_cursor": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.fall_loop": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.hard_land": [
+      {
+        "page": 0,
+        "rect": [
+          240,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.pancake": [
+      {
+        "page": 0,
+        "rect": [
+          480,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          720,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          960,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.get_up": [
+      {
+        "page": 1,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.edge_sit": [
+      {
+        "page": 1,
+        "rect": [
+          480,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.peek_top": [
+      {
+        "page": 1,
+        "rect": [
+          720,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.cling_left": [
+      {
+        "page": 1,
+        "rect": [
+          960,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.cling_right": [
+      {
+        "page": 1,
+        "rect": [
+          1200,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.slide_down": [
+      {
+        "page": 1,
+        "rect": [
+          0,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          240,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          480,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          720,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.lie_edge": [
+      {
+        "page": 1,
+        "rect": [
+          960,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.wave": [
+      {
+        "page": 1,
+        "rect": [
+          1200,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.happy": [
+      {
+        "page": 1,
+        "rect": [
+          1200,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.shy": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.cry": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.angry": [
+      {
+        "page": 1,
+        "rect": [
+          0,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          240,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          480,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          720,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.sleepy": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.surprise": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.question": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.exclamation_reaction": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.love": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.sing": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.eat": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.drink": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.eat_snow": [
+      {
+        "page": 1,
+        "rect": [
+          960,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          1200,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          0,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          240,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.make_snowball": [
+      {
+        "page": 1,
+        "rect": [
+          480,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          720,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          960,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          1200,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.ready_throw_snowball": [
+      {
+        "page": 1,
+        "rect": [
+          0,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          240,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          0,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.dizzy_recover": [
+      {
+        "page": 1,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.tired": [
+      {
+        "page": 1,
+        "rect": [
+          480,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.phone": [
+      {
+        "page": 1,
+        "rect": [
+          720,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          960,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          1200,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          0,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.draw": [
+      {
+        "page": 1,
+        "rect": [
+          240,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          480,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          720,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          960,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.read": [
+      {
+        "page": 1,
+        "rect": [
+          1200,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          480,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.yawn": [
+      {
+        "page": 2,
+        "rect": [
+          720,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          960,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          0,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.celebrate": [
+      {
+        "page": 2,
+        "rect": [
+          240,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          480,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          720,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          960,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.portrait_talk": [
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          0,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          240,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          480,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          720,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          960,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          0,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          240,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          480,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.greet": [
+      {
+        "page": 1,
+        "rect": [
+          1200,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.talk_start": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.talk_loop": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          480,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          720,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.talk_end": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.sticker_hold": [
+      {
+        "page": 0,
+        "rect": [
+          960,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_wave": [
+      {
+        "page": 2,
+        "rect": [
+          720,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          960,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_happy": [
+      {
+        "page": 2,
+        "rect": [
+          960,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_cry": [
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_angry": [
+      {
+        "page": 2,
+        "rect": [
+          0,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_shy": [
+      {
+        "page": 2,
+        "rect": [
+          240,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_sleepy": [
+      {
+        "page": 2,
+        "rect": [
+          480,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_surprise": [
+      {
+        "page": 2,
+        "rect": [
+          720,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_question": [
+      {
+        "page": 2,
+        "rect": [
+          960,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_exclamation_reaction": [
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_love": [
+      {
+        "page": 2,
+        "rect": [
+          0,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_sing": [
+      {
+        "page": 2,
+        "rect": [
+          240,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_eat": [
+      {
+        "page": 2,
+        "rect": [
+          480,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_drink": [
+      {
+        "page": 2,
+        "rect": [
+          720,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.portrait_portrait_talk": [
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          0,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          240,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          480,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          720,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          960,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          0,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          240,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          480,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.sneak": [
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          240,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          480,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.run_to_cursor": [
+      {
+        "page": 0,
+        "rect": [
+          720,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          960,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.chase_pigeon": [
+      {
+        "page": 0,
+        "rect": [
+          720,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          960,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.approach_snow": [
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          0,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          240,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 0,
+        "rect": [
+          480,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.swing_left": [
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.swing_right": [
+      {
+        "page": 0,
+        "rect": [
+          1200,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.hold_one_pigeon": [
+      {
+        "page": 2,
+        "rect": [
+          960,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.hold_two_pigeons": [
+      {
+        "page": 2,
+        "rect": [
+          960,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.hold_three_pigeons": [
+      {
+        "page": 2,
+        "rect": [
+          960,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.cuddle_pigeon": [
+      {
+        "page": 2,
+        "rect": [
+          960,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.catch_pigeon": [
+      {
+        "page": 2,
+        "rect": [
+          960,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 2,
+        "rect": [
+          1200,
+          1200,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          240,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.release_pigeon": [
+      {
+        "page": 0,
+        "rect": [
+          480,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.throw_pigeon": [
+      {
+        "page": 0,
+        "rect": [
+          480,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.play_in_snow": [
+      {
+        "page": 3,
+        "rect": [
+          480,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          720,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          960,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          1200,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.scoop_snow": [
+      {
+        "page": 3,
+        "rect": [
+          0,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          240,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          480,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          720,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.hold_snowball": [
+      {
+        "page": 3,
+        "rect": [
+          960,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.dragged_by_cursor": [
+      {
+        "page": 3,
+        "rect": [
+          1200,
+          240,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          0,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          240,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          480,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.wall_hit": [
+      {
+        "page": 3,
+        "rect": [
+          720,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          960,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          1200,
+          480,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          0,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.wall_punch": [
+      {
+        "page": 3,
+        "rect": [
+          240,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          480,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          720,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          960,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.climb_wall": [
+      {
+        "page": 3,
+        "rect": [
+          1200,
+          720,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          0,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          240,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          480,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.throw_snowball": [
+      {
+        "page": 1,
+        "rect": [
+          0,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 1,
+        "rect": [
+          240,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          720,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      },
+      {
+        "page": 3,
+        "rect": [
+          960,
+          960,
+          240,
+          240
+        ],
+        "offset": [
+          40,
+          0
+        ]
+      }
+    ],
+    "girl.outfit_01_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_02_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_03_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_04_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_05_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_06_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_07_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_08_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_09_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_10_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_11_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ],
+    "girl.outfit_12_preview": [
+      {
+        "page": 0,
+        "rect": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "offset": [
+          -20,
+          -64
+        ]
+      }
+    ]
+  },
+  "sweep_rig": {
+    "body": {
+      "page": 3,
+      "rect": [
+        1200,
+        960,
+        240,
+        240
+      ]
+    },
+    "arms": {
+      "page": 3,
+      "rect": [
+        0,
+        1200,
+        240,
+        240
+      ]
+    }
+  }
+}

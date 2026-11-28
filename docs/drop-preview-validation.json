@@ -1,0 +1,183 @@
+{
+  "date": "2026-10-15",
+  "scope": "version2 visible cursor-based manual seating preview and generous snap",
+  "behavior": {
+    "aim": "mouse cursor",
+    "snap_logical_pixels": 48,
+    "previous_snap_logical_pixels": 24,
+    "preview_hz_max": 8,
+    "preview_reserves_support": false,
+    "release_revalidates_same_resolver": true,
+    "classic_behavior_preserved": true,
+    "manual_sitting_seconds": [
+      10,
+      15
+    ]
+  },
+  "changed_sources": [
+    "app/screen_runtime.py",
+    "app/screen_geometry.py",
+    "app/screen_drop_hint.py",
+    "tools/build_reactions.py"
+  ],
+  "simplification": "One shared candidate resolver for preview and final release; hint is a single reused passive widget.",
+  "frozen_check": {
+    "ok": true,
+    "frozen": true,
+    "native_geometry": {
+      "monitors": 2,
+      "observations": 80,
+      "controls": 72,
+      "kinds": [
+        "button",
+        "icon",
+        "pane",
+        "window"
+      ],
+      "frozen_helper_alive": true,
+      "own_pid_excluded": true
+    },
+    "native_placements": {
+      "renders": 1820,
+      "phases": {
+        "version2/outfit_04/ordinary": 6,
+        "version2/outfit_04/seated": 191,
+        "version2/outfit_04/exit": 208,
+        "classic/default/enter": 73,
+        "classic/default/seated": 83,
+        "classic/default/exit": 128,
+        "version2/default/enter": 48,
+        "version2/default/seated": 72,
+        "version2/default/exit": 48,
+        "version2/outfit_03/enter": 48,
+        "version2/outfit_03/seated": 72,
+        "version2/outfit_03/exit": 48,
+        "version2/outfit_04/enter": 73,
+        "classic/default/approach": 339,
+        "version2/outfit_04/approach": 383
+      },
+      "one_move_per_render": true,
+      "at_most_one_resize_per_render": true
+    },
+    "visual_manual_seating": [
+      {
+        "monitor": "display:b9e9ff802bc5de5c9767",
+        "actual_screen_capture": true,
+        "visual_manual_seat": true,
+        "border_disappearance_releases": true,
+        "preview_at_38px_distance": true,
+        "preview_matches_release": true,
+        "preview_does_not_reserve": true,
+        "native_focus_preserved": true,
+        "preview_mouse_transparent": true
+      },
+      {
+        "monitor": "display:b95ea4af1945e827b0af",
+        "actual_screen_capture": true,
+        "visual_manual_seat": true,
+        "border_disappearance_releases": true,
+        "preview_at_38px_distance": true,
+        "preview_matches_release": true,
+        "preview_does_not_reserve": true,
+        "native_focus_preserved": true,
+        "preview_mouse_transparent": true
+      }
+    ],
+    "seated_pickup": {
+      "profile": "version2",
+      "placements": [
+        "autonomous",
+        "manual"
+      ],
+      "alt_required": false,
+      "normal_mouse_events": true,
+      "transparent_pixels_pass_through": true,
+      "cursor_approach_stable": true,
+      "quick_reply_short_click": true,
+      "reservation_released": true,
+      "redraw_preserves_drag": true,
+      "manual_replacement": true
+    },
+    "preferences_redirected": true,
+    "elapsed_seconds": 6.765
+  },
+  "reviews": {
+    "critic": {
+      "result": "No remaining proven P1/P2",
+      "recheck_passed": 31
+    },
+    "reviewer": {
+      "result": "No remaining blocking findings",
+      "recheck_passed": 43
+    },
+    "closed_findings": [
+      "Full hint frame masked short visual borders; confirmed and searching frames now stay outside the selected line and the entire search band."
+    ]
+  },
+  "regression": "Real GeometryProvider, full QWidget frame exclusions and a 100-pixel line: search -> confirmed -> repeated preview -> successful release at the shown contact.",
+  "lint": {
+    "result": "clean for app/tools/new and changed QA",
+    "legacy_loader": "test_mouse_hold.py also checked with existing E402/F841 suppressed; only its local-module import map changed."
+  },
+  "build": {
+    "original_payload_entries_preserved": 10,
+    "pe_prefix_preserved": true,
+    "modules_match_source": [
+      "activities.py",
+      "animation_clock.py",
+      "animation_continuity.py",
+      "character_profiles.py",
+      "monitor_runtime.py",
+      "monitor_topology.py",
+      "profile_settings.py",
+      "profiles.py",
+      "quick_reply.py",
+      "screen_attachment.py",
+      "screen_drop_hint.py",
+      "screen_geometry.py",
+      "screen_poses.py",
+      "screen_runtime.py",
+      "screen_world.py",
+      "wardrobe.py"
+    ],
+    "reaction_hook_matches_source": true,
+    "helper_matches_source": true,
+    "hint_registered_before_runtime": true,
+    "qa_hook_absent": true,
+    "candidate_sha256": "bafb652e25ec47b837fdc6d7f1e444e4552c84c11bb9f9bfba09dfc889eb8dcf",
+    "original_resources_checked": 1189,
+    "new_resource_changes": false
+  },
+  "visual_qa": {
+    "native_hint_snapshot_inspected": true,
+    "text_readable": true
+  },
+  "limitations": [
+    "A disappeared, occupied, hidden or non-fitting target is rejected again at release.",
+    "Visual borders require coherent visible horizontal contrast; a completely character-covered short border cannot be inferred.",
+    "Hints hide when the monitor has insufficient room outside the search band; target resolution still works.",
+    "Qt mouse events and real controlled screen panels on two monitors were checked; no physical mouse gesture was automated."
+  ],
+  "tests": {
+    "passed": 1198,
+    "skipped": 48,
+    "elapsed_seconds": 192.77,
+    "skip_reason": "Existing classic cases for version2-only padded artwork and independently articulated broom."
+  },
+  "installation": {
+    "installed": true,
+    "exe_sha256": "bafb652e25ec47b837fdc6d7f1e444e4552c84c11bb9f9bfba09dfc889eb8dcf",
+    "previous_exe_sha256": "29a772d19f3d865ad83a9597e31af3ebab28b281a9e18f1f84d87ae41ee89379",
+    "main_alive": true,
+    "helper_alive": true,
+    "preferences_sha256": "f6e6d71e122ba6365622c276ee28dc93cdc610edb4cb20c7aedecd65bee2e30c",
+    "preferences_byte_identical": true
+  },
+  "cleanup": {
+    "temporary_qa_directory_recycled": true,
+    "candidate_executables_recycled": 2,
+    "one_product_executable_in_root": true,
+    "python_project_caches_absent": true,
+    "source_assets_tests_and_preservation_baselines_retained": true
+  }
+}

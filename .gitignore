@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+/.venv/
+/.vscode/
+/.codex/
+/.omx/
+/.env
+/.env.local
+/BabbyPC.reactions.exe
+/BabbyPC.reactions-check.exe
+Thumbs.db
+Desktop.ini

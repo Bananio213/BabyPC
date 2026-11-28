@@ -1,0 +1,7603 @@
+{
+  "version": 1,
+  "character": "version2",
+  "sources": [
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_41-1.png",
+      "copy": "assets/version2/sprites/outfits.png",
+      "sha256": "2bbfc276cc1adcde7e02186a56fb6afb5cde97fbe33b9f68f65fe52d888b4fb4"
+    },
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_42-2.png",
+      "copy": "assets/version2/sprites/motion.png",
+      "sha256": "1ffe3022c38bf60c8443084d6bd8bda50c517275e7be89dc18d2d48352d3a52f"
+    },
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_43-3.png",
+      "copy": "assets/version2/sprites/portraits.png",
+      "sha256": "31edff5e365cdfb1d3b7525171f38644debd42bdc665a2254690b096fe5d2247"
+    },
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_44-4.png",
+      "copy": "assets/version2/sprites/pigeons.png",
+      "sha256": "bd0a737339fd27bc1d5a8437aebd570c9e8fc4544a631ec0d7fb1bcd80bd9d84"
+    },
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_45-5.png",
+      "copy": "assets/version2/sprites/cursor.png",
+      "sha256": "b6419be3764ad78096cb2734354c124c7e85f6dcfd213b08c1c9a0ad5ce77075"
+    },
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_46-6.png",
+      "copy": "assets/version2/sprites/edges.png",
+      "sha256": "330ef49d5e61e80056e1a3f501f9f970079458455f13bbcd24d347ed14e74b0d"
+    },
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_47-7.png",
+      "copy": "assets/version2/sprites/emotions.png",
+      "sha256": "9d14639b141ae74d46e07c5ee7209c787153d24ed81a8038d403d2fdae298ccd"
+    },
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_48-8.png",
+      "copy": "assets/version2/sprites/activities.png",
+      "sha256": "33a0c258b5af71a597526fe7324931f224b0a324eb568e940578d979d307459c"
+    },
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_49-9.png",
+      "copy": "assets/version2/sprites/props.png",
+      "sha256": "4347a973d4988a2985d6df6097cf199c659a3741265a73cd83438bfa6feb06b9"
+    },
+    {
+      "original": "Изображение ChatGPT 13 окт. 2026 г., 22_29_50-10.png",
+      "copy": "assets/version2/sprites/npcs.png",
+      "sha256": "b392d73ee0514c04ea9d0c989f7298c45150e089c2ec6d1beecb1074d399a287"
+    }
+  ],
+  "notes": [
+    "Default is fully animated black hoodie. outfit_01..12 are explicitly static poses.",
+    "Alias entries are semantic fallbacks, not additional drawings.",
+    "Cursor drawings are manually masked; original character pixels are retained.",
+    "Girl pigeon holds use v2 sitting pose: no supplied girl+pigeon composites.",
+    "NPC sheets supply running poses only; other NPC actions are explicit aliases.",
+    "Light/white pigeon moving actions reuse gray artwork; only idle variants are supplied.",
+    "Curated desktop clips use fixed 200x160 prepared images, feet at100,160, canonical standing height120px. No adaptive clip-wide scaling.",
+    "Unsafe mixed/portrait-only loops are replaced by complete static related poses; original portraits are named portrait_* and tagged UI-only.",
+    "Talk start/loop/end share neutral body art; sticker_hold is one complete raised-arms pose.",
+    "Source_image, atlas, rect and anchor preserve raw cutout provenance; normalization records explicit family body scale and pivot.",
+    "Embedded props suppress duplicate simulation props only when actually drawn. Pigeon holds use clean seated body and separately rendered pigeons."
+  ],
+  "animations": {
+    "girl.idle_front": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_idle_front_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1200,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        },
+        {
+          "rect": [
+            199,
+            20,
+            149,
+            237
+          ],
+          "anchor": [
+            74.5,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_idle_front_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 300,
+          "source_image": "assets/version2/frames/motion_199_5_151_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              74.5,
+              237
+            ]
+          }
+        },
+        {
+          "rect": [
+            350,
+            20,
+            148,
+            237
+          ],
+          "anchor": [
+            74.0,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_idle_front_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 350,
+          "source_image": "assets/version2/frames/motion_350_5_153_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              74.0,
+              237
+            ]
+          }
+        },
+        {
+          "rect": [
+            503,
+            20,
+            146,
+            237
+          ],
+          "anchor": [
+            73.0,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_idle_front_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 300,
+          "source_image": "assets/version2/frames/motion_503_5_158_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              73.0,
+              237
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.idle_blink": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_idle_blink_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 180,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        },
+        {
+          "rect": [
+            694,
+            22,
+            141,
+            235
+          ],
+          "anchor": [
+            70.5,
+            235
+          ],
+          "image": "assets/version2/normalized/girl_idle_blink_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_687_5_148_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              70.5,
+              235
+            ]
+          }
+        },
+        {
+          "rect": [
+            844,
+            20,
+            151,
+            237
+          ],
+          "anchor": [
+            75.5,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_idle_blink_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_835_5_161_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              237
+            ]
+          }
+        },
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_idle_blink_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 180,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.idle_side": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            206,
+            283,
+            147,
+            230
+          ],
+          "anchor": [
+            73.5,
+            230
+          ],
+          "image": "assets/version2/normalized/girl_idle_side_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 333.3333333333333,
+          "source_image": "assets/version2/frames/motion_194_276_160_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              73.5,
+              230
+            ]
+          }
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.turnaround": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            36,
+            282,
+            152,
+            231
+          ],
+          "anchor": [
+            76.0,
+            231
+          ],
+          "image": "assets/version2/normalized/girl_turnaround_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 142.85714285714286,
+          "source_image": "assets/version2/frames/motion_20_276_174_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              76.0,
+              231
+            ]
+          }
+        },
+        {
+          "rect": [
+            206,
+            283,
+            147,
+            230
+          ],
+          "anchor": [
+            73.5,
+            230
+          ],
+          "image": "assets/version2/normalized/girl_turnaround_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 142.85714285714286,
+          "source_image": "assets/version2/frames/motion_194_276_160_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              73.5,
+              230
+            ]
+          }
+        },
+        {
+          "rect": [
+            356,
+            281,
+            152,
+            229
+          ],
+          "anchor": [
+            76.0,
+            229
+          ],
+          "image": "assets/version2/normalized/girl_turnaround_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 142.85714285714286,
+          "source_image": "assets/version2/frames/motion_354_276_156_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              76.0,
+              229
+            ]
+          }
+        },
+        {
+          "rect": [
+            513,
+            283,
+            149,
+            231
+          ],
+          "anchor": [
+            74.5,
+            231
+          ],
+          "image": "assets/version2/normalized/girl_turnaround_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 142.85714285714286,
+          "source_image": "assets/version2/frames/motion_510_276_161_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              74.5,
+              231
+            ]
+          }
+        },
+        {
+          "rect": [
+            684,
+            282,
+            151,
+            230
+          ],
+          "anchor": [
+            75.5,
+            230
+          ],
+          "image": "assets/version2/normalized/girl_turnaround_004.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 142.85714285714286,
+          "source_image": "assets/version2/frames/motion_671_276_175_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              230
+            ]
+          }
+        }
+      ],
+      "fps": 7,
+      "loop": false,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.walk_loop": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            914,
+            287,
+            163,
+            224
+          ],
+          "anchor": [
+            81.5,
+            224
+          ],
+          "image": "assets/version2/normalized/girl_walk_loop_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_903_276_178_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              81.5,
+              224
+            ]
+          }
+        },
+        {
+          "rect": [
+            1092,
+            286,
+            160,
+            227
+          ],
+          "anchor": [
+            80.0,
+            227
+          ],
+          "image": "assets/version2/normalized/girl_walk_loop_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_1081_276_171_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              80.0,
+              227
+            ]
+          }
+        },
+        {
+          "rect": [
+            1266,
+            286,
+            169,
+            227
+          ],
+          "anchor": [
+            84.5,
+            227
+          ],
+          "image": "assets/version2/normalized/girl_walk_loop_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_1252_276_186_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              84.5,
+              227
+            ]
+          }
+        },
+        {
+          "rect": [
+            1439,
+            287,
+            160,
+            226
+          ],
+          "anchor": [
+            80.0,
+            226
+          ],
+          "image": "assets/version2/normalized/girl_walk_loop_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_1438_276_208_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              80.0,
+              226
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.run_loop": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            16,
+            549,
+            173,
+            213
+          ],
+          "anchor": [
+            86.5,
+            213
+          ],
+          "image": "assets/version2/normalized/girl_run_loop_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_8_542_181_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              86.5,
+              213
+            ]
+          }
+        },
+        {
+          "rect": [
+            191,
+            550,
+            157,
+            201
+          ],
+          "anchor": [
+            78.5,
+            201
+          ],
+          "image": "assets/version2/normalized/girl_run_loop_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_189_542_159_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              78.5,
+              201
+            ]
+          }
+        },
+        {
+          "rect": [
+            354,
+            551,
+            163,
+            211
+          ],
+          "anchor": [
+            81.5,
+            211
+          ],
+          "image": "assets/version2/normalized/girl_run_loop_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_348_542_169_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              81.5,
+              211
+            ]
+          }
+        },
+        {
+          "rect": [
+            520,
+            551,
+            176,
+            208
+          ],
+          "anchor": [
+            88.0,
+            208
+          ],
+          "image": "assets/version2/normalized/girl_run_loop_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_517_542_189_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              88.0,
+              208
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.stop_skid": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            711,
+            559,
+            189,
+            199
+          ],
+          "anchor": [
+            94.5,
+            199
+          ],
+          "image": "assets/version2/normalized/girl_stop_skid_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/motion_706_542_202_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              94.5,
+              199
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.crouch": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            908,
+            583,
+            179,
+            172
+          ],
+          "anchor": [
+            89.5,
+            172
+          ],
+          "image": "assets/version2/normalized/girl_crouch_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/motion_908_580_188_196.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              89.5,
+              172
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.sit_edge": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            1113,
+            589,
+            144,
+            180
+          ],
+          "anchor": [
+            72.0,
+            180
+          ],
+          "image": "assets/version2/normalized/girl_sit_edge_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1200,
+          "source_image": "assets/version2/frames/motion_1096_580_161_196.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              72.0,
+              180
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Static knees-together pose; straight-leg/head-down poses are not a breathing loop.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.sleep_edge": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            31,
+            808,
+            248,
+            107
+          ],
+          "anchor": [
+            124.0,
+            107
+          ],
+          "image": "assets/version2/normalized/girl_sleep_edge_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1200,
+          "source_image": "assets/version2/frames/motion_14_790_275_142.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              124.0,
+              107
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.wake_edge": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_wake_edge_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        },
+        {
+          "rect": [
+            199,
+            20,
+            149,
+            237
+          ],
+          "anchor": [
+            74.5,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_wake_edge_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/motion_199_5_151_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              74.5,
+              237
+            ]
+          }
+        },
+        {
+          "rect": [
+            350,
+            20,
+            148,
+            237
+          ],
+          "anchor": [
+            74.0,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_wake_edge_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/motion_350_5_153_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              74.0,
+              237
+            ]
+          }
+        },
+        {
+          "rect": [
+            503,
+            20,
+            146,
+            237
+          ],
+          "anchor": [
+            73.0,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_wake_edge_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/motion_503_5_158_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              73.0,
+              237
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: idle_front; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.reach_for_cursor": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            19,
+            190,
+            252,
+            266
+          ],
+          "anchor": [
+            126.0,
+            266
+          ],
+          "image": "assets/version2/normalized/girl_reach_for_cursor_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/cursor_8_80_294_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              126.0,
+              266
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.grab_cursor": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            612,
+            176,
+            221,
+            291
+          ],
+          "anchor": [
+            110.5,
+            291
+          ],
+          "image": "assets/version2/normalized/girl_grab_cursor_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/cursor_603_80_266_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              110.5,
+              291
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.hang_two_hands": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            873,
+            175,
+            212,
+            290
+          ],
+          "anchor": [
+            106.0,
+            290
+          ],
+          "image": "assets/version2/normalized/girl_hang_two_hands_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/cursor_869_80_232_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              106.0,
+              290
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.hang_one_hand": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            1123,
+            190,
+            250,
+            283
+          ],
+          "anchor": [
+            125.0,
+            283
+          ],
+          "image": "assets/version2/normalized/girl_hang_one_hand_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/cursor_1101_80_286_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              125.0,
+              283
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.spin_on_cursor": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            688,
+            562,
+            270,
+            297
+          ],
+          "anchor": [
+            135.0,
+            297
+          ],
+          "image": "assets/version2/normalized/girl_spin_on_cursor_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/cursor_650_515_346_374.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              135.0,
+              297
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: fall_loop; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.fall_loop": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            688,
+            562,
+            270,
+            297
+          ],
+          "anchor": [
+            135.0,
+            297
+          ],
+          "image": "assets/version2/normalized/girl_fall_loop_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 450,
+          "source_image": "assets/version2/frames/cursor_650_515_346_374.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              135.0,
+              297
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.hard_land": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            1013,
+            580,
+            271,
+            290
+          ],
+          "anchor": [
+            135.5,
+            290
+          ],
+          "image": "assets/version2/normalized/girl_hard_land_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/cursor_996_515_309_374.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              135.5,
+              290
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.pancake": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            1318,
+            663,
+            331,
+            205
+          ],
+          "anchor": [
+            165.5,
+            205
+          ],
+          "image": "assets/version2/normalized/girl_pancake_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/cursor_1305_515_362_374.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              165.5,
+              205
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.get_up": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            1318,
+            663,
+            331,
+            205
+          ],
+          "anchor": [
+            165.5,
+            205
+          ],
+          "image": "assets/version2/normalized/girl_get_up_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 220,
+          "source_image": "assets/version2/frames/cursor_1305_515_362_374.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              165.5,
+              205
+            ]
+          }
+        },
+        {
+          "rect": [
+            1113,
+            589,
+            144,
+            180
+          ],
+          "anchor": [
+            72.0,
+            180
+          ],
+          "image": "assets/version2/normalized/girl_get_up_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 300,
+          "source_image": "assets/version2/frames/motion_1096_580_161_196.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              72.0,
+              180
+            ]
+          }
+        },
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_get_up_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 220,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "No common clip-wide auto-fit: standing exit exactly matches neutral body size.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.edge_sit": {
+      "atlas": "assets/version2/sprites/edges.png",
+      "frames": [
+        {
+          "rect": [
+            244,
+            9,
+            333,
+            327
+          ],
+          "anchor": [
+            166.5,
+            327
+          ],
+          "image": "assets/version2/normalized/girl_edge_sit_000.png",
+          "atlas": "assets/version2/sprites/edges.png",
+          "duration_ms": 333.3333333333333,
+          "source_image": "assets/version2/frames/edges_234_0_351_346.png",
+          "normalization": {
+            "body_scale": 0.34,
+            "pivot_in_cutout": [
+              166.5,
+              327
+            ]
+          }
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.peek_top": {
+      "atlas": "assets/version2/sprites/edges.png",
+      "frames": [
+        {
+          "rect": [
+            647,
+            141,
+            354,
+            188
+          ],
+          "anchor": [
+            177.0,
+            188
+          ],
+          "image": "assets/version2/normalized/girl_peek_top_000.png",
+          "atlas": "assets/version2/sprites/edges.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/edges_642_131_366_209.png",
+          "normalization": {
+            "body_scale": 0.34,
+            "pivot_in_cutout": [
+              177.0,
+              188
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Single complete pose; no repetitive reveal/collapse cycle.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.cling_left": {
+      "atlas": "assets/version2/sprites/edges.png",
+      "frames": [
+        {
+          "rect": [
+            245,
+            348,
+            300,
+            275
+          ],
+          "anchor": [
+            150.0,
+            275
+          ],
+          "image": "assets/version2/normalized/girl_cling_left_000.png",
+          "atlas": "assets/version2/sprites/edges.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/edges_236_346_320_282.png",
+          "normalization": {
+            "body_scale": 0.34,
+            "pivot_in_cutout": [
+              150.0,
+              275
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.cling_right": {
+      "atlas": "assets/version2/sprites/edges.png",
+      "frames": [
+        {
+          "rect": [
+            1164,
+            334,
+            214,
+            304
+          ],
+          "anchor": [
+            107.0,
+            304
+          ],
+          "image": "assets/version2/normalized/girl_cling_right_000.png",
+          "atlas": "assets/version2/sprites/edges.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/edges_1150_320_243_322.png",
+          "normalization": {
+            "body_scale": 0.34,
+            "pivot_in_cutout": [
+              107.0,
+              304
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.slide_down": {
+      "atlas": "assets/version2/sprites/edges.png",
+      "frames": [
+        {
+          "rect": [
+            651,
+            355,
+            358,
+            278
+          ],
+          "anchor": [
+            179.0,
+            278
+          ],
+          "image": "assets/version2/normalized/girl_slide_down_000.png",
+          "atlas": "assets/version2/sprites/edges.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/edges_641_345_379_294.png",
+          "normalization": {
+            "body_scale": 0.34,
+            "pivot_in_cutout": [
+              179.0,
+              278
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.lie_edge": {
+      "atlas": "assets/version2/sprites/edges.png",
+      "frames": [
+        {
+          "rect": [
+            1049,
+            694,
+            377,
+            223
+          ],
+          "anchor": [
+            188.5,
+            223
+          ],
+          "image": "assets/version2/normalized/girl_lie_edge_000.png",
+          "atlas": "assets/version2/sprites/edges.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/edges_1041_670_393_259.png",
+          "normalization": {
+            "body_scale": 0.34,
+            "pivot_in_cutout": [
+              188.5,
+              223
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.wave": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            764,
+            664,
+            304,
+            275
+          ],
+          "anchor": [
+            152.0,
+            275
+          ],
+          "image": "assets/version2/normalized/girl_wave_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_752_658_328_282.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              152.0,
+              275
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Single supplied full-body happy pose; head-only reaction removed from desktop playback.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.happy": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            764,
+            664,
+            304,
+            275
+          ],
+          "anchor": [
+            152.0,
+            275
+          ],
+          "image": "assets/version2/normalized/girl_happy_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_752_658_328_282.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              152.0,
+              275
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Single supplied full-body happy pose; head-only reaction removed from desktop playback.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.shy": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_shy_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.cry": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_cry_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.angry": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_angry_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.sleepy": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_sleepy_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.surprise": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_surprise_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.question": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_question_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.exclamation_reaction": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_exclamation_reaction_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.love": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_love_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.sing": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_sing_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.eat": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_eat_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.drink": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_drink_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Supplied drawing is portrait-only; clean full-body fallback, no invented body or neck compositing.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.eat_snow": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            13,
+            30,
+            297,
+            296
+          ],
+          "anchor": [
+            148.5,
+            296
+          ],
+          "image": "assets/version2/normalized/girl_eat_snow_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_4_16_317_330.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              148.5,
+              296
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [
+        "snowball",
+        "snow_pile"
+      ],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.make_snowball": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            344,
+            45,
+            263,
+            285
+          ],
+          "anchor": [
+            131.5,
+            285
+          ],
+          "image": "assets/version2/normalized/girl_make_snowball_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_334_32_278_313.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              131.5,
+              285
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [
+        "snowball",
+        "snow_pile"
+      ],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.ready_throw_snowball": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            670,
+            45,
+            279,
+            290
+          ],
+          "anchor": [
+            139.5,
+            290
+          ],
+          "image": "assets/version2/normalized/girl_ready_throw_snowball_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_667_33_352_314.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              139.5,
+              290
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Single complete pose; no repetitive reveal/collapse cycle.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.receive_broom": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            1408,
+            23,
+            223,
+            319
+          ],
+          "anchor": [
+            111.5,
+            319
+          ],
+          "image": "assets/version2/normalized/girl_receive_broom_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/activities_1369_8_286_341.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              111.5,
+              319
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [
+        "broom"
+      ],
+      "curation": "Honest related full-body fallback: broom_idle; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.broom_idle": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            1408,
+            23,
+            223,
+            319
+          ],
+          "anchor": [
+            111.5,
+            319
+          ],
+          "image": "assets/version2/normalized/girl_broom_idle_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_1369_8_286_341.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              111.5,
+              319
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [
+        "broom"
+      ],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.broom_swing_1": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            20,
+            353,
+            288,
+            284
+          ],
+          "anchor": [
+            144.0,
+            284
+          ],
+          "image": "assets/version2/normalized/girl_broom_swing_1_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_7_346_312_309.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              144.0,
+              284
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [
+        "broom"
+      ],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.dizzy_recover": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            1113,
+            589,
+            144,
+            180
+          ],
+          "anchor": [
+            72.0,
+            180
+          ],
+          "image": "assets/version2/normalized/girl_dizzy_recover_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/motion_1096_580_161_196.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              72.0,
+              180
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: sit_edge; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.tired": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            727,
+            361,
+            236,
+            271
+          ],
+          "anchor": [
+            118.0,
+            271
+          ],
+          "image": "assets/version2/normalized/girl_tired_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 166.66666666666666,
+          "source_image": "assets/version2/frames/activities_715_347_274_300.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              118.0,
+              271
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.phone": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            1024,
+            361,
+            271,
+            274
+          ],
+          "anchor": [
+            135.5,
+            274
+          ],
+          "image": "assets/version2/normalized/girl_phone_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_1010_348_302_302.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              135.5,
+              274
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.draw": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            1324,
+            420,
+            323,
+            235
+          ],
+          "anchor": [
+            161.5,
+            235
+          ],
+          "image": "assets/version2/normalized/girl_draw_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_1317_400_350_268.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              161.5,
+              235
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.read": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            50,
+            645,
+            337,
+            278
+          ],
+          "anchor": [
+            168.5,
+            278
+          ],
+          "image": "assets/version2/normalized/girl_read_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_42_645_366_288.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              168.5,
+              278
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.yawn": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            454,
+            664,
+            278,
+            261
+          ],
+          "anchor": [
+            139.0,
+            261
+          ],
+          "image": "assets/version2/normalized/girl_yawn_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_445_660_303_275.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              139.0,
+              261
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "One complete reviewed pose; unrelated row poses are not an animation.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.celebrate": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            764,
+            664,
+            304,
+            275
+          ],
+          "anchor": [
+            152.0,
+            275
+          ],
+          "image": "assets/version2/normalized/girl_celebrate_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_752_658_328_282.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              152.0,
+              275
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Single supplied full-body happy pose; head-only reaction removed from desktop playback.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.outfit_01_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            251,
+            8,
+            229,
+            357
+          ],
+          "anchor": [
+            114.5,
+            357
+          ],
+          "image": "assets/version2/normalized/girl_outfit_01_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_210_0_310_365.png",
+          "normalization": {
+            "body_scale": 0.336134,
+            "pivot_in_cutout": [
+              114.5,
+              357
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_02_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            567,
+            8,
+            218,
+            356
+          ],
+          "anchor": [
+            109.0,
+            356
+          ],
+          "image": "assets/version2/normalized/girl_outfit_02_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_520_0_265_365.png",
+          "normalization": {
+            "body_scale": 0.337079,
+            "pivot_in_cutout": [
+              109.0,
+              356
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_03_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            849,
+            8,
+            221,
+            356
+          ],
+          "anchor": [
+            110.5,
+            356
+          ],
+          "image": "assets/version2/normalized/girl_outfit_03_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_785_0_285_365.png",
+          "normalization": {
+            "body_scale": 0.337079,
+            "pivot_in_cutout": [
+              110.5,
+              356
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_04_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            1124,
+            8,
+            226,
+            356
+          ],
+          "anchor": [
+            113.0,
+            356
+          ],
+          "image": "assets/version2/normalized/girl_outfit_04_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_1070_0_282_365.png",
+          "normalization": {
+            "body_scale": 0.337079,
+            "pivot_in_cutout": [
+              113.0,
+              356
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_05_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            1401,
+            8,
+            227,
+            357
+          ],
+          "anchor": [
+            113.5,
+            357
+          ],
+          "image": "assets/version2/normalized/girl_outfit_05_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_1352_0_278_365.png",
+          "normalization": {
+            "body_scale": 0.336134,
+            "pivot_in_cutout": [
+              113.5,
+              357
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_06_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            1694,
+            8,
+            231,
+            356
+          ],
+          "anchor": [
+            115.5,
+            356
+          ],
+          "image": "assets/version2/normalized/girl_outfit_06_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_1630_0_318_365.png",
+          "normalization": {
+            "body_scale": 0.337079,
+            "pivot_in_cutout": [
+              115.5,
+              356
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_07_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            256,
+            365,
+            229,
+            356
+          ],
+          "anchor": [
+            114.5,
+            356
+          ],
+          "image": "assets/version2/normalized/girl_outfit_07_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_210_365_310_359.png",
+          "normalization": {
+            "body_scale": 0.337079,
+            "pivot_in_cutout": [
+              114.5,
+              356
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_08_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            550,
+            365,
+            227,
+            356
+          ],
+          "anchor": [
+            113.5,
+            356
+          ],
+          "image": "assets/version2/normalized/girl_outfit_08_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_520_365_265_359.png",
+          "normalization": {
+            "body_scale": 0.337079,
+            "pivot_in_cutout": [
+              113.5,
+              356
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_09_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            832,
+            365,
+            228,
+            356
+          ],
+          "anchor": [
+            114.0,
+            356
+          ],
+          "image": "assets/version2/normalized/girl_outfit_09_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_785_365_285_359.png",
+          "normalization": {
+            "body_scale": 0.337079,
+            "pivot_in_cutout": [
+              114.0,
+              356
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_10_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            1127,
+            365,
+            225,
+            355
+          ],
+          "anchor": [
+            112.5,
+            355
+          ],
+          "image": "assets/version2/normalized/girl_outfit_10_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_1070_365_282_359.png",
+          "normalization": {
+            "body_scale": 0.338028,
+            "pivot_in_cutout": [
+              112.5,
+              355
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_11_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            1414,
+            365,
+            216,
+            356
+          ],
+          "anchor": [
+            108.0,
+            356
+          ],
+          "image": "assets/version2/normalized/girl_outfit_11_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_1352_365_278_359.png",
+          "normalization": {
+            "body_scale": 0.337079,
+            "pivot_in_cutout": [
+              108.0,
+              356
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.outfit_12_preview": {
+      "atlas": "assets/version2/sprites/outfits.png",
+      "frames": [
+        {
+          "rect": [
+            1700,
+            365,
+            226,
+            356
+          ],
+          "anchor": [
+            113.0,
+            356
+          ],
+          "image": "assets/version2/normalized/girl_outfit_12_preview_000.png",
+          "atlas": "assets/version2/sprites/outfits.png",
+          "duration_ms": 1000.0,
+          "source_image": "assets/version2/frames/outfits_1630_365_318_359.png",
+          "normalization": {
+            "body_scale": 0.337079,
+            "pivot_in_cutout": [
+              113.0,
+              356
+            ]
+          }
+        }
+      ],
+      "fps": 1,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "girl.portrait_talk": {
+      "atlas": "assets/version2/sprites/portraits.png",
+      "frames": [
+        {
+          "rect": [
+            74,
+            10,
+            377,
+            346
+          ],
+          "anchor": [
+            188.5,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_000.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_63_0_411_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              188.5,
+              346
+            ]
+          }
+        },
+        {
+          "rect": [
+            481,
+            8,
+            376,
+            347
+          ],
+          "anchor": [
+            188.0,
+            347
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_001.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_474_0_423_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              188.0,
+              347
+            ]
+          }
+        },
+        {
+          "rect": [
+            898,
+            8,
+            378,
+            347
+          ],
+          "anchor": [
+            189.0,
+            347
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_002.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_897_0_414_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              189.0,
+              347
+            ]
+          }
+        },
+        {
+          "rect": [
+            1313,
+            8,
+            382,
+            348
+          ],
+          "anchor": [
+            191.0,
+            348
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_003.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_1311_0_430_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              191.0,
+              348
+            ]
+          }
+        },
+        {
+          "rect": [
+            1741,
+            8,
+            366,
+            347
+          ],
+          "anchor": [
+            183.0,
+            347
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_004.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_1741_0_419_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              183.0,
+              347
+            ]
+          }
+        },
+        {
+          "rect": [
+            73,
+            363,
+            377,
+            347
+          ],
+          "anchor": [
+            188.5,
+            347
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_005.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_63_359_411_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              188.5,
+              347
+            ]
+          }
+        },
+        {
+          "rect": [
+            481,
+            364,
+            378,
+            346
+          ],
+          "anchor": [
+            189.0,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_006.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_474_359_423_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              189.0,
+              346
+            ]
+          }
+        },
+        {
+          "rect": [
+            898,
+            364,
+            379,
+            346
+          ],
+          "anchor": [
+            189.5,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_007.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_897_359_414_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              189.5,
+              346
+            ]
+          }
+        },
+        {
+          "rect": [
+            1314,
+            364,
+            381,
+            346
+          ],
+          "anchor": [
+            190.5,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_008.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_1311_359_430_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              190.5,
+              346
+            ]
+          }
+        },
+        {
+          "rect": [
+            1741,
+            364,
+            366,
+            346
+          ],
+          "anchor": [
+            183.0,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_talk_009.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 111.11111111111111,
+          "source_image": "assets/version2/frames/portraits_1741_359_419_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              183.0,
+              346
+            ]
+          }
+        }
+      ],
+      "fps": 9,
+      "loop": true,
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "source_scale": 1.0,
+      "presentation": "portrait",
+      "normalized_images": true,
+      "embedded_props": [],
+      "curation": "Single supplied outfit/pose; no guessed intermediate art."
+    },
+    "pigeon.gray.idle": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            11,
+            280,
+            186,
+            183
+          ],
+          "anchor": [
+            93.0,
+            183
+          ],
+          "image": "assets/version2/frames/pigeons_5_210_200_273.png"
+        }
+      ],
+      "fps": 8,
+      "loop": true,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.walk": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            11,
+            280,
+            186,
+            183
+          ],
+          "anchor": [
+            93.0,
+            183
+          ],
+          "image": "assets/version2/frames/pigeons_5_210_200_273.png"
+        },
+        {
+          "rect": [
+            207,
+            292,
+            191,
+            171
+          ],
+          "anchor": [
+            95.5,
+            171
+          ],
+          "image": "assets/version2/frames/pigeons_205_210_204_273.png"
+        }
+      ],
+      "fps": 8,
+      "loop": true,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.peck": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            412,
+            351,
+            222,
+            116
+          ],
+          "anchor": [
+            111.0,
+            116
+          ],
+          "image": "assets/version2/frames/pigeons_409_210_236_273.png"
+        }
+      ],
+      "fps": 8,
+      "loop": true,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.alert": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            656,
+            248,
+            139,
+            215
+          ],
+          "anchor": [
+            69.5,
+            215
+          ],
+          "image": "assets/version2/frames/pigeons_645_210_181_273.png"
+        }
+      ],
+      "fps": 8,
+      "loop": false,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.flap": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            845,
+            257,
+            203,
+            211
+          ],
+          "anchor": [
+            101.5,
+            211
+          ],
+          "image": "assets/version2/frames/pigeons_826_210_222_273.png"
+        },
+        {
+          "rect": [
+            1048,
+            216,
+            194,
+            261
+          ],
+          "anchor": [
+            97.0,
+            261
+          ],
+          "image": "assets/version2/frames/pigeons_1048_210_196_273.png"
+        }
+      ],
+      "fps": 8,
+      "loop": true,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.takeoff": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            845,
+            257,
+            203,
+            211
+          ],
+          "anchor": [
+            101.5,
+            211
+          ],
+          "image": "assets/version2/frames/pigeons_826_210_222_273.png"
+        },
+        {
+          "rect": [
+            1048,
+            216,
+            194,
+            261
+          ],
+          "anchor": [
+            97.0,
+            261
+          ],
+          "image": "assets/version2/frames/pigeons_1048_210_196_273.png"
+        }
+      ],
+      "fps": 8,
+      "loop": false,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.fly_loop": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            1048,
+            216,
+            194,
+            261
+          ],
+          "anchor": [
+            97.0,
+            261
+          ],
+          "image": "assets/version2/frames/pigeons_1048_210_196_273.png"
+        },
+        {
+          "rect": [
+            1250,
+            256,
+            196,
+            200
+          ],
+          "anchor": [
+            98.0,
+            200
+          ],
+          "image": "assets/version2/frames/pigeons_1244_210_209_273.png"
+        }
+      ],
+      "fps": 8,
+      "loop": true,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.land": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            1460,
+            263,
+            196,
+            207
+          ],
+          "anchor": [
+            98.0,
+            207
+          ],
+          "image": "assets/version2/frames/pigeons_1453_210_219_273.png"
+        }
+      ],
+      "fps": 8,
+      "loop": false,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.held": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            647,
+            521,
+            164,
+            208
+          ],
+          "anchor": [
+            82.0,
+            208
+          ],
+          "image": "assets/version2/frames/pigeons_617_510_200_254.png"
+        },
+        {
+          "rect": [
+            833,
+            569,
+            182,
+            164
+          ],
+          "anchor": [
+            91.0,
+            164
+          ],
+          "image": "assets/version2/frames/pigeons_817_510_201_254.png"
+        }
+      ],
+      "fps": 8,
+      "loop": true,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.startled": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            1032,
+            539,
+            178,
+            212
+          ],
+          "anchor": [
+            89.0,
+            212
+          ],
+          "image": "assets/version2/frames/pigeons_1018_510_203_254.png"
+        }
+      ],
+      "fps": 8,
+      "loop": false,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.thrown": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            1236,
+            536,
+            223,
+            185
+          ],
+          "anchor": [
+            111.5,
+            185
+          ],
+          "image": "assets/version2/frames/pigeons_1221_510_261_254.png"
+        }
+      ],
+      "fps": 8,
+      "loop": false,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.gray.poof": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            1507,
+            553,
+            149,
+            199
+          ],
+          "anchor": [
+            74.5,
+            199
+          ],
+          "image": "assets/version2/frames/pigeons_1482_510_190_254.png"
+        }
+      ],
+      "fps": 8,
+      "loop": false,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.light.idle": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            214,
+            550,
+            182,
+            183
+          ],
+          "anchor": [
+            91.0,
+            183
+          ],
+          "image": "assets/version2/frames/pigeons_208_510_201_254.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "pigeon.white.idle": {
+      "atlas": "assets/version2/sprites/pigeons.png",
+      "frames": [
+        {
+          "rect": [
+            412,
+            548,
+            196,
+            186
+          ],
+          "anchor": [
+            98.0,
+            186
+          ],
+          "image": "assets/version2/frames/pigeons_409_510_208_254.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        64,
+        64
+      ],
+      "anchor": [
+        32.0,
+        64
+      ],
+      "source_scale": 1.0
+    },
+    "chaser.man.run_loop": {
+      "atlas": "assets/version2/sprites/npcs.png",
+      "frames": [
+        {
+          "rect": [
+            48,
+            10,
+            127,
+            172
+          ],
+          "anchor": [
+            63.5,
+            172
+          ],
+          "image": "assets/version2/frames/npcs_35_0_148_187.png"
+        },
+        {
+          "rect": [
+            197,
+            10,
+            126,
+            172
+          ],
+          "anchor": [
+            63.0,
+            172
+          ],
+          "image": "assets/version2/frames/npcs_183_0_147_187.png"
+        },
+        {
+          "rect": [
+            345,
+            10,
+            125,
+            172
+          ],
+          "anchor": [
+            62.5,
+            172
+          ],
+          "image": "assets/version2/frames/npcs_330_0_147_187.png"
+        },
+        {
+          "rect": [
+            494,
+            10,
+            125,
+            170
+          ],
+          "anchor": [
+            62.5,
+            170
+          ],
+          "image": "assets/version2/frames/npcs_477_0_147_187.png"
+        },
+        {
+          "rect": [
+            638,
+            10,
+            125,
+            172
+          ],
+          "anchor": [
+            62.5,
+            172
+          ],
+          "image": "assets/version2/frames/npcs_624_0_147_187.png"
+        },
+        {
+          "rect": [
+            777,
+            9,
+            126,
+            173
+          ],
+          "anchor": [
+            63.0,
+            173
+          ],
+          "image": "assets/version2/frames/npcs_771_0_146_187.png"
+        }
+      ],
+      "fps": 10,
+      "loop": true,
+      "canvas": [
+        100,
+        140
+      ],
+      "anchor": [
+        50.0,
+        140
+      ],
+      "source_scale": 0.55
+    },
+    "chaser.woman.run_loop": {
+      "atlas": "assets/version2/sprites/npcs.png",
+      "frames": [
+        {
+          "rect": [
+            55,
+            188,
+            137,
+            172
+          ],
+          "anchor": [
+            68.5,
+            172
+          ],
+          "image": "assets/version2/frames/npcs_35_185_165_181.png"
+        },
+        {
+          "rect": [
+            209,
+            190,
+            134,
+            170
+          ],
+          "anchor": [
+            67.0,
+            170
+          ],
+          "image": "assets/version2/frames/npcs_200_185_149_181.png"
+        },
+        {
+          "rect": [
+            354,
+            190,
+            134,
+            170
+          ],
+          "anchor": [
+            67.0,
+            170
+          ],
+          "image": "assets/version2/frames/npcs_349_185_146_181.png"
+        },
+        {
+          "rect": [
+            496,
+            190,
+            134,
+            170
+          ],
+          "anchor": [
+            67.0,
+            170
+          ],
+          "image": "assets/version2/frames/npcs_495_185_149_181.png"
+        },
+        {
+          "rect": [
+            644,
+            190,
+            128,
+            170
+          ],
+          "anchor": [
+            64.0,
+            170
+          ],
+          "image": "assets/version2/frames/npcs_644_185_146_181.png"
+        },
+        {
+          "rect": [
+            790,
+            190,
+            138,
+            170
+          ],
+          "anchor": [
+            69.0,
+            170
+          ],
+          "image": "assets/version2/frames/npcs_790_185_149_181.png"
+        }
+      ],
+      "fps": 10,
+      "loop": true,
+      "canvas": [
+        100,
+        140
+      ],
+      "anchor": [
+        50.0,
+        140
+      ],
+      "source_scale": 0.55
+    },
+    "chaser.elder.run_loop": {
+      "atlas": "assets/version2/sprites/npcs.png",
+      "frames": [
+        {
+          "rect": [
+            47,
+            514,
+            122,
+            146
+          ],
+          "anchor": [
+            61.0,
+            146
+          ],
+          "image": "assets/version2/frames/npcs_35_510_139_164.png"
+        },
+        {
+          "rect": [
+            185,
+            512,
+            125,
+            150
+          ],
+          "anchor": [
+            62.5,
+            150
+          ],
+          "image": "assets/version2/frames/npcs_174_510_142_164.png"
+        },
+        {
+          "rect": [
+            328,
+            515,
+            126,
+            149
+          ],
+          "anchor": [
+            63.0,
+            149
+          ],
+          "image": "assets/version2/frames/npcs_316_510_138_164.png"
+        },
+        {
+          "rect": [
+            465,
+            516,
+            131,
+            148
+          ],
+          "anchor": [
+            65.5,
+            148
+          ],
+          "image": "assets/version2/frames/npcs_454_510_142_164.png"
+        },
+        {
+          "rect": [
+            605,
+            515,
+            124,
+            148
+          ],
+          "anchor": [
+            62.0,
+            148
+          ],
+          "image": "assets/version2/frames/npcs_596_510_140_164.png"
+        },
+        {
+          "rect": [
+            741,
+            515,
+            120,
+            147
+          ],
+          "anchor": [
+            60.0,
+            147
+          ],
+          "image": "assets/version2/frames/npcs_736_510_139_164.png"
+        }
+      ],
+      "fps": 10,
+      "loop": true,
+      "canvas": [
+        100,
+        140
+      ],
+      "anchor": [
+        50.0,
+        140
+      ],
+      "source_scale": 0.55
+    },
+    "chaser.young.run_loop": {
+      "atlas": "assets/version2/sprites/npcs.png",
+      "frames": [
+        {
+          "rect": [
+            61,
+            365,
+            122,
+            147
+          ],
+          "anchor": [
+            61.0,
+            147
+          ],
+          "image": "assets/version2/frames/npcs_35_365_167_151.png"
+        },
+        {
+          "rect": [
+            207,
+            365,
+            129,
+            147
+          ],
+          "anchor": [
+            64.5,
+            147
+          ],
+          "image": "assets/version2/frames/npcs_202_365_148_151.png"
+        },
+        {
+          "rect": [
+            355,
+            365,
+            122,
+            150
+          ],
+          "anchor": [
+            61.0,
+            150
+          ],
+          "image": "assets/version2/frames/npcs_350_365_147_151.png"
+        },
+        {
+          "rect": [
+            498,
+            365,
+            125,
+            149
+          ],
+          "anchor": [
+            62.5,
+            149
+          ],
+          "image": "assets/version2/frames/npcs_497_365_148_151.png"
+        },
+        {
+          "rect": [
+            645,
+            365,
+            121,
+            151
+          ],
+          "anchor": [
+            60.5,
+            151
+          ],
+          "image": "assets/version2/frames/npcs_645_365_148_151.png"
+        },
+        {
+          "rect": [
+            793,
+            365,
+            122,
+            148
+          ],
+          "anchor": [
+            61.0,
+            148
+          ],
+          "image": "assets/version2/frames/npcs_793_365_148_151.png"
+        }
+      ],
+      "fps": 10,
+      "loop": true,
+      "canvas": [
+        100,
+        140
+      ],
+      "anchor": [
+        50.0,
+        140
+      ],
+      "source_scale": 0.55
+    },
+    "guard.male.run": {
+      "atlas": "assets/version2/sprites/npcs.png",
+      "frames": [
+        {
+          "rect": [
+            46,
+            674,
+            115,
+            128
+          ],
+          "anchor": [
+            57.5,
+            128
+          ],
+          "image": "assets/version2/frames/npcs_36_674_137_137.png"
+        },
+        {
+          "rect": [
+            182,
+            674,
+            126,
+            129
+          ],
+          "anchor": [
+            63.0,
+            129
+          ],
+          "image": "assets/version2/frames/npcs_173_674_144_137.png"
+        },
+        {
+          "rect": [
+            322,
+            674,
+            116,
+            129
+          ],
+          "anchor": [
+            58.0,
+            129
+          ],
+          "image": "assets/version2/frames/npcs_317_674_140_137.png"
+        },
+        {
+          "rect": [
+            460,
+            674,
+            120,
+            129
+          ],
+          "anchor": [
+            60.0,
+            129
+          ],
+          "image": "assets/version2/frames/npcs_457_674_141_137.png"
+        }
+      ],
+      "fps": 10,
+      "loop": true,
+      "canvas": [
+        100,
+        140
+      ],
+      "anchor": [
+        50.0,
+        140
+      ],
+      "source_scale": 0.55
+    },
+    "boss.couch_idle": {
+      "atlas": "assets/version2/sprites/npcs.png",
+      "frames": [
+        {
+          "rect": [
+            1158,
+            534,
+            269,
+            206
+          ],
+          "anchor": [
+            134.5,
+            206
+          ],
+          "image": "assets/version2/frames/npcs_1158_525_278_224.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        220,
+        160
+      ],
+      "anchor": [
+        110.0,
+        160
+      ],
+      "source_scale": 1.0,
+      "embedded_props": [
+        "sofa"
+      ]
+    },
+    "boss.couch_rant": {
+      "atlas": "assets/version2/sprites/npcs.png",
+      "frames": [
+        {
+          "rect": [
+            1437,
+            585,
+            116,
+            154
+          ],
+          "anchor": [
+            58.0,
+            154
+          ],
+          "image": "assets/version2/frames/npcs_1437_582_116_167.png"
+        },
+        {
+          "rect": [
+            1553,
+            585,
+            110,
+            154
+          ],
+          "anchor": [
+            55.0,
+            154
+          ],
+          "image": "assets/version2/frames/npcs_1553_582_119_167.png"
+        }
+      ],
+      "fps": 5,
+      "loop": true,
+      "canvas": [
+        220,
+        160
+      ],
+      "anchor": [
+        110.0,
+        160
+      ],
+      "source_scale": 1.0,
+      "embedded_props": [
+        "sofa"
+      ]
+    },
+    "prop.snow_pile": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            24,
+            213,
+            225,
+            145
+          ],
+          "anchor": [
+            112.5,
+            145
+          ],
+          "image": "assets/version2/frames/props_3_195_259_170.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        80,
+        50
+      ],
+      "anchor": [
+        40.0,
+        50
+      ],
+      "source_scale": 1.0
+    },
+    "prop.snowball": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            464,
+            256,
+            105,
+            95
+          ],
+          "anchor": [
+            52.5,
+            95
+          ],
+          "image": "assets/version2/frames/props_456_243_122_115.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        40,
+        40
+      ],
+      "anchor": [
+        20.0,
+        40
+      ],
+      "source_scale": 1.0
+    },
+    "prop.broom": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            667,
+            133,
+            280,
+            212
+          ],
+          "anchor": [
+            140.0,
+            212
+          ],
+          "image": "assets/version2/frames/props_659_121_294_238.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        60,
+        120
+      ],
+      "anchor": [
+        30.0,
+        120
+      ],
+      "source_scale": 1.0
+    },
+    "prop.sofa": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            942,
+            153,
+            452,
+            197
+          ],
+          "anchor": [
+            226.0,
+            197
+          ],
+          "image": "assets/version2/frames/props_936_132_463_231.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        220,
+        140
+      ],
+      "anchor": [
+        110.0,
+        140
+      ],
+      "source_scale": 1.0
+    },
+    "prop.coop": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            1400,
+            161,
+            255,
+            188
+          ],
+          "anchor": [
+            127.5,
+            188
+          ],
+          "image": "assets/version2/frames/props_1398_144_271_217.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        140,
+        120
+      ],
+      "anchor": [
+        70.0,
+        120
+      ],
+      "source_scale": 1.0
+    },
+    "prop.crumbs": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            32,
+            422,
+            114,
+            128
+          ],
+          "anchor": [
+            57.0,
+            128
+          ],
+          "image": "assets/version2/frames/props_16_410_147_148.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        80,
+        30
+      ],
+      "anchor": [
+        40.0,
+        30
+      ],
+      "source_scale": 1.0
+    },
+    "prop.feathers": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            174,
+            415,
+            187,
+            126
+          ],
+          "anchor": [
+            93.5,
+            126
+          ],
+          "image": "assets/version2/frames/props_172_399_201_158.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        70,
+        40
+      ],
+      "anchor": [
+        35.0,
+        40
+      ],
+      "source_scale": 1.0
+    },
+    "prop.phone": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            550,
+            415,
+            109,
+            126
+          ],
+          "anchor": [
+            54.5,
+            126
+          ],
+          "image": "assets/version2/frames/props_550_402_115_150.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        45,
+        60
+      ],
+      "anchor": [
+        22.5,
+        60
+      ],
+      "source_scale": 1.0
+    },
+    "prop.laptop": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            667,
+            405,
+            181,
+            132
+          ],
+          "anchor": [
+            90.5,
+            132
+          ],
+          "image": "assets/version2/frames/props_667_394_188_155.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        80,
+        60
+      ],
+      "anchor": [
+        40.0,
+        60
+      ],
+      "source_scale": 1.0
+    },
+    "prop.mug": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            883,
+            427,
+            110,
+            105
+          ],
+          "anchor": [
+            55.0,
+            105
+          ],
+          "image": "assets/version2/frames/props_869_409_124_145.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        45,
+        50
+      ],
+      "anchor": [
+        22.5,
+        50
+      ],
+      "source_scale": 1.0
+    },
+    "prop.books": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            1167,
+            411,
+            122,
+            124
+          ],
+          "anchor": [
+            61.0,
+            124
+          ],
+          "image": "assets/version2/frames/props_1158_399_143_155.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        65,
+        65
+      ],
+      "anchor": [
+        32.5,
+        65
+      ],
+      "source_scale": 1.0
+    },
+    "prop.heart": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            1436,
+            424,
+            93,
+            90
+          ],
+          "anchor": [
+            46.5,
+            90
+          ],
+          "image": "assets/version2/frames/props_1422_408_108_111.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        40,
+        40
+      ],
+      "anchor": [
+        20.0,
+        40
+      ],
+      "source_scale": 1.0
+    },
+    "prop.smoke": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            1125,
+            606,
+            116,
+            109
+          ],
+          "anchor": [
+            58.0,
+            109
+          ],
+          "image": "assets/version2/frames/props_1116_584_151_155.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        120,
+        100
+      ],
+      "anchor": [
+        60.0,
+        100
+      ],
+      "source_scale": 1.0
+    },
+    "prop.snow_impact": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            1268,
+            601,
+            168,
+            125
+          ],
+          "anchor": [
+            84.0,
+            125
+          ],
+          "image": "assets/version2/frames/props_1265_579_184_161.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        70,
+        40
+      ],
+      "anchor": [
+        35.0,
+        40
+      ],
+      "source_scale": 1.0
+    },
+    "prop.exclamation": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            33,
+            759,
+            112,
+            133
+          ],
+          "anchor": [
+            56.0,
+            133
+          ],
+          "image": "assets/version2/frames/props_13_743_138_177.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        40,
+        40
+      ],
+      "anchor": [
+        20.0,
+        40
+      ],
+      "source_scale": 1.0
+    },
+    "prop.question": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            146,
+            757,
+            114,
+            136
+          ],
+          "anchor": [
+            57.0,
+            136
+          ],
+          "image": "assets/version2/frames/props_143_744_129_177.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        40,
+        40
+      ],
+      "anchor": [
+        20.0,
+        40
+      ],
+      "source_scale": 1.0
+    },
+    "prop.curse": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            265,
+            765,
+            142,
+            128
+          ],
+          "anchor": [
+            71.0,
+            128
+          ],
+          "image": "assets/version2/frames/props_265_749_145_172.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        100,
+        60
+      ],
+      "anchor": [
+        50.0,
+        60
+      ],
+      "source_scale": 1.0
+    },
+    "prop.sleep": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            425,
+            765,
+            103,
+            119
+          ],
+          "anchor": [
+            51.5,
+            119
+          ],
+          "image": "assets/version2/frames/props_407_750_127_163.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        40,
+        40
+      ],
+      "anchor": [
+        20.0,
+        40
+      ],
+      "source_scale": 1.0
+    },
+    "prop.music": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            551,
+            780,
+            85,
+            100
+          ],
+          "anchor": [
+            42.5,
+            100
+          ],
+          "image": "assets/version2/frames/props_541_766_106_140.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        40,
+        40
+      ],
+      "anchor": [
+        20.0,
+        40
+      ],
+      "source_scale": 1.0
+    },
+    "prop.sparkles": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            1015,
+            779,
+            49,
+            63
+          ],
+          "anchor": [
+            24.5,
+            63
+          ],
+          "image": "assets/version2/frames/props_990_761_87_149.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        70,
+        45
+      ],
+      "anchor": [
+        35.0,
+        45
+      ],
+      "source_scale": 1.0
+    },
+    "prop.swoosh": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            1365,
+            763,
+            150,
+            130
+          ],
+          "anchor": [
+            75.0,
+            130
+          ],
+          "image": "assets/version2/frames/props_1338_742_190_184.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        90,
+        55
+      ],
+      "anchor": [
+        45.0,
+        55
+      ],
+      "source_scale": 1.0
+    },
+    "prop.shockwave": {
+      "atlas": "assets/version2/sprites/props.png",
+      "frames": [
+        {
+          "rect": [
+            1144,
+            770,
+            139,
+            122
+          ],
+          "anchor": [
+            69.5,
+            122
+          ],
+          "image": "assets/version2/frames/props_1131_749_161_174.png"
+        }
+      ],
+      "fps": 3,
+      "loop": true,
+      "canvas": [
+        180,
+        80
+      ],
+      "anchor": [
+        90.0,
+        80
+      ],
+      "source_scale": 1.0
+    },
+    "girl.greet": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            764,
+            664,
+            304,
+            275
+          ],
+          "anchor": [
+            152.0,
+            275
+          ],
+          "image": "assets/version2/normalized/girl_greet_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 700,
+          "source_image": "assets/version2/frames/activities_752_658_328_282.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              152.0,
+              275
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.talk_start": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_talk_start_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 160,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.talk_loop": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_talk_loop_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 1500,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        },
+        {
+          "rect": [
+            199,
+            20,
+            149,
+            237
+          ],
+          "anchor": [
+            74.5,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_talk_loop_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 300,
+          "source_image": "assets/version2/frames/motion_199_5_151_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              74.5,
+              237
+            ]
+          }
+        },
+        {
+          "rect": [
+            350,
+            20,
+            148,
+            237
+          ],
+          "anchor": [
+            74.0,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_talk_loop_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 350,
+          "source_image": "assets/version2/frames/motion_350_5_153_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              74.0,
+              237
+            ]
+          }
+        },
+        {
+          "rect": [
+            503,
+            20,
+            146,
+            237
+          ],
+          "anchor": [
+            73.0,
+            237
+          ],
+          "image": "assets/version2/normalized/girl_talk_loop_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 300,
+          "source_image": "assets/version2/frames/motion_503_5_158_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              73.0,
+              237
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.talk_end": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            45,
+            19,
+            151,
+            238
+          ],
+          "anchor": [
+            75.5,
+            238
+          ],
+          "image": "assets/version2/normalized/girl_talk_end_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 160,
+          "source_image": "assets/version2/frames/motion_25_5_174_265.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              75.5,
+              238
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.sticker_hold": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            873,
+            175,
+            212,
+            290
+          ],
+          "anchor": [
+            106.0,
+            290
+          ],
+          "image": "assets/version2/normalized/girl_sticker_hold_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 1000,
+          "source_image": "assets/version2/frames/cursor_869_80_232_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              106.0,
+              290
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Single complete two-hands-raised pose; no animation while holding sticker.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_wave": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            19,
+            20,
+            316,
+            296
+          ],
+          "anchor": [
+            158.0,
+            296
+          ],
+          "image": "assets/version2/normalized/girl_portrait_wave_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_4_8_336_312.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              158.0,
+              296
+            ]
+          }
+        },
+        {
+          "rect": [
+            352,
+            25,
+            321,
+            291
+          ],
+          "anchor": [
+            160.5,
+            291
+          ],
+          "image": "assets/version2/normalized/girl_portrait_wave_001.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_340_8_339_312.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              160.5,
+              291
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_happy": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            352,
+            25,
+            321,
+            291
+          ],
+          "anchor": [
+            160.5,
+            291
+          ],
+          "image": "assets/version2/normalized/girl_portrait_happy_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_340_8_339_312.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              160.5,
+              291
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_cry": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            1007,
+            21,
+            316,
+            294
+          ],
+          "anchor": [
+            158.0,
+            294
+          ],
+          "image": "assets/version2/normalized/girl_portrait_cry_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_994_8_348_312.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              158.0,
+              294
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_angry": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            1353,
+            18,
+            299,
+            297
+          ],
+          "anchor": [
+            149.5,
+            297
+          ],
+          "image": "assets/version2/normalized/girl_portrait_angry_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_1342_8_326_312.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              149.5,
+              297
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_shy": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            700,
+            19,
+            283,
+            296
+          ],
+          "anchor": [
+            141.5,
+            296
+          ],
+          "image": "assets/version2/normalized/girl_portrait_shy_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_679_8_315_312.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              141.5,
+              296
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_sleepy": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            22,
+            346,
+            300,
+            260
+          ],
+          "anchor": [
+            150.0,
+            260
+          ],
+          "image": "assets/version2/normalized/girl_portrait_sleepy_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_4_328_335_286.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              150.0,
+              260
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_surprise": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            355,
+            334,
+            303,
+            274
+          ],
+          "anchor": [
+            151.5,
+            274
+          ],
+          "image": "assets/version2/normalized/girl_portrait_surprise_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_339_328_335_286.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              151.5,
+              274
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_question": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            676,
+            342,
+            307,
+            269
+          ],
+          "anchor": [
+            153.5,
+            269
+          ],
+          "image": "assets/version2/normalized/girl_portrait_question_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_674_328_326_286.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              153.5,
+              269
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_exclamation_reaction": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            1013,
+            338,
+            302,
+            271
+          ],
+          "anchor": [
+            151.0,
+            271
+          ],
+          "image": "assets/version2/normalized/girl_portrait_exclamation_reaction_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_1000_328_338_286.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              151.0,
+              271
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_love": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            1366,
+            338,
+            288,
+            271
+          ],
+          "anchor": [
+            144.0,
+            271
+          ],
+          "image": "assets/version2/normalized/girl_portrait_love_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_1338_328_330_286.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              144.0,
+              271
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_sing": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            23,
+            630,
+            318,
+            281
+          ],
+          "anchor": [
+            159.0,
+            281
+          ],
+          "image": "assets/version2/normalized/girl_portrait_sing_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_3_626_351_300.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              159.0,
+              281
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_eat": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            369,
+            629,
+            298,
+            282
+          ],
+          "anchor": [
+            149.0,
+            282
+          ],
+          "image": "assets/version2/normalized/girl_portrait_eat_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_354_626_334_300.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              149.0,
+              282
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_drink": {
+      "atlas": "assets/version2/sprites/emotions.png",
+      "frames": [
+        {
+          "rect": [
+            691,
+            628,
+            323,
+            283
+          ],
+          "anchor": [
+            161.5,
+            283
+          ],
+          "image": "assets/version2/normalized/girl_portrait_drink_000.png",
+          "atlas": "assets/version2/sprites/emotions.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/emotions_688_626_342_300.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              161.5,
+              283
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.portrait_portrait_talk": {
+      "atlas": "assets/version2/sprites/portraits.png",
+      "frames": [
+        {
+          "rect": [
+            74,
+            10,
+            377,
+            346
+          ],
+          "anchor": [
+            188.5,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_000.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_63_0_411_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              188.5,
+              346
+            ]
+          }
+        },
+        {
+          "rect": [
+            481,
+            8,
+            376,
+            347
+          ],
+          "anchor": [
+            188.0,
+            347
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_001.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_474_0_423_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              188.0,
+              347
+            ]
+          }
+        },
+        {
+          "rect": [
+            898,
+            8,
+            378,
+            347
+          ],
+          "anchor": [
+            189.0,
+            347
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_002.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_897_0_414_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              189.0,
+              347
+            ]
+          }
+        },
+        {
+          "rect": [
+            1313,
+            8,
+            382,
+            348
+          ],
+          "anchor": [
+            191.0,
+            348
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_003.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_1311_0_430_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              191.0,
+              348
+            ]
+          }
+        },
+        {
+          "rect": [
+            1741,
+            8,
+            366,
+            347
+          ],
+          "anchor": [
+            183.0,
+            347
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_004.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_1741_0_419_359.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              183.0,
+              347
+            ]
+          }
+        },
+        {
+          "rect": [
+            73,
+            363,
+            377,
+            347
+          ],
+          "anchor": [
+            188.5,
+            347
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_005.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_63_359_411_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              188.5,
+              347
+            ]
+          }
+        },
+        {
+          "rect": [
+            481,
+            364,
+            378,
+            346
+          ],
+          "anchor": [
+            189.0,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_006.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_474_359_423_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              189.0,
+              346
+            ]
+          }
+        },
+        {
+          "rect": [
+            898,
+            364,
+            379,
+            346
+          ],
+          "anchor": [
+            189.5,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_007.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_897_359_414_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              189.5,
+              346
+            ]
+          }
+        },
+        {
+          "rect": [
+            1314,
+            364,
+            381,
+            346
+          ],
+          "anchor": [
+            190.5,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_008.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_1311_359_430_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              190.5,
+              346
+            ]
+          }
+        },
+        {
+          "rect": [
+            1741,
+            364,
+            366,
+            346
+          ],
+          "anchor": [
+            183.0,
+            346
+          ],
+          "image": "assets/version2/normalized/girl_portrait_portrait_talk_009.png",
+          "atlas": "assets/version2/sprites/portraits.png",
+          "duration_ms": 500,
+          "source_image": "assets/version2/frames/portraits_1741_359_419_365.png",
+          "normalization": {
+            "body_scale": 0.29,
+            "pivot_in_cutout": [
+              183.0,
+              346
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Portrait/torso artwork; UI-only, not a desktop body animation.",
+      "presentation": "portrait",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.sneak": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            914,
+            287,
+            163,
+            224
+          ],
+          "anchor": [
+            81.5,
+            224
+          ],
+          "image": "assets/version2/normalized/girl_sneak_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_903_276_178_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              81.5,
+              224
+            ]
+          }
+        },
+        {
+          "rect": [
+            1092,
+            286,
+            160,
+            227
+          ],
+          "anchor": [
+            80.0,
+            227
+          ],
+          "image": "assets/version2/normalized/girl_sneak_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_1081_276_171_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              80.0,
+              227
+            ]
+          }
+        },
+        {
+          "rect": [
+            1266,
+            286,
+            169,
+            227
+          ],
+          "anchor": [
+            84.5,
+            227
+          ],
+          "image": "assets/version2/normalized/girl_sneak_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_1252_276_186_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              84.5,
+              227
+            ]
+          }
+        },
+        {
+          "rect": [
+            1439,
+            287,
+            160,
+            226
+          ],
+          "anchor": [
+            80.0,
+            226
+          ],
+          "image": "assets/version2/normalized/girl_sneak_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_1438_276_208_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              80.0,
+              226
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: walk_loop; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.run_to_cursor": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            16,
+            549,
+            173,
+            213
+          ],
+          "anchor": [
+            86.5,
+            213
+          ],
+          "image": "assets/version2/normalized/girl_run_to_cursor_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_8_542_181_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              86.5,
+              213
+            ]
+          }
+        },
+        {
+          "rect": [
+            191,
+            550,
+            157,
+            201
+          ],
+          "anchor": [
+            78.5,
+            201
+          ],
+          "image": "assets/version2/normalized/girl_run_to_cursor_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_189_542_159_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              78.5,
+              201
+            ]
+          }
+        },
+        {
+          "rect": [
+            354,
+            551,
+            163,
+            211
+          ],
+          "anchor": [
+            81.5,
+            211
+          ],
+          "image": "assets/version2/normalized/girl_run_to_cursor_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_348_542_169_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              81.5,
+              211
+            ]
+          }
+        },
+        {
+          "rect": [
+            520,
+            551,
+            176,
+            208
+          ],
+          "anchor": [
+            88.0,
+            208
+          ],
+          "image": "assets/version2/normalized/girl_run_to_cursor_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_517_542_189_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              88.0,
+              208
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: run_loop; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.chase_pigeon": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            16,
+            549,
+            173,
+            213
+          ],
+          "anchor": [
+            86.5,
+            213
+          ],
+          "image": "assets/version2/normalized/girl_chase_pigeon_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_8_542_181_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              86.5,
+              213
+            ]
+          }
+        },
+        {
+          "rect": [
+            191,
+            550,
+            157,
+            201
+          ],
+          "anchor": [
+            78.5,
+            201
+          ],
+          "image": "assets/version2/normalized/girl_chase_pigeon_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_189_542_159_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              78.5,
+              201
+            ]
+          }
+        },
+        {
+          "rect": [
+            354,
+            551,
+            163,
+            211
+          ],
+          "anchor": [
+            81.5,
+            211
+          ],
+          "image": "assets/version2/normalized/girl_chase_pigeon_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_348_542_169_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              81.5,
+              211
+            ]
+          }
+        },
+        {
+          "rect": [
+            520,
+            551,
+            176,
+            208
+          ],
+          "anchor": [
+            88.0,
+            208
+          ],
+          "image": "assets/version2/normalized/girl_chase_pigeon_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 110,
+          "source_image": "assets/version2/frames/motion_517_542_189_234.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              88.0,
+              208
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: run_loop; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.approach_snow": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            914,
+            287,
+            163,
+            224
+          ],
+          "anchor": [
+            81.5,
+            224
+          ],
+          "image": "assets/version2/normalized/girl_approach_snow_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_903_276_178_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              81.5,
+              224
+            ]
+          }
+        },
+        {
+          "rect": [
+            1092,
+            286,
+            160,
+            227
+          ],
+          "anchor": [
+            80.0,
+            227
+          ],
+          "image": "assets/version2/normalized/girl_approach_snow_001.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_1081_276_171_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              80.0,
+              227
+            ]
+          }
+        },
+        {
+          "rect": [
+            1266,
+            286,
+            169,
+            227
+          ],
+          "anchor": [
+            84.5,
+            227
+          ],
+          "image": "assets/version2/normalized/girl_approach_snow_002.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_1252_276_186_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              84.5,
+              227
+            ]
+          }
+        },
+        {
+          "rect": [
+            1439,
+            287,
+            160,
+            226
+          ],
+          "anchor": [
+            80.0,
+            226
+          ],
+          "image": "assets/version2/normalized/girl_approach_snow_003.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 150,
+          "source_image": "assets/version2/frames/motion_1438_276_208_253.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              80.0,
+              226
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: walk_loop; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.swing_left": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            1123,
+            190,
+            250,
+            283
+          ],
+          "anchor": [
+            125.0,
+            283
+          ],
+          "image": "assets/version2/normalized/girl_swing_left_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/cursor_1101_80_286_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              125.0,
+              283
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: hang_one_hand; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.swing_right": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            1123,
+            190,
+            250,
+            283
+          ],
+          "anchor": [
+            125.0,
+            283
+          ],
+          "image": "assets/version2/normalized/girl_swing_right_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/cursor_1101_80_286_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              125.0,
+              283
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: hang_one_hand; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.hold_one_pigeon": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            1113,
+            589,
+            144,
+            180
+          ],
+          "anchor": [
+            72.0,
+            180
+          ],
+          "image": "assets/version2/normalized/girl_hold_one_pigeon_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/motion_1096_580_161_196.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              72.0,
+              180
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: sit_edge; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.hold_two_pigeons": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            1113,
+            589,
+            144,
+            180
+          ],
+          "anchor": [
+            72.0,
+            180
+          ],
+          "image": "assets/version2/normalized/girl_hold_two_pigeons_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/motion_1096_580_161_196.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              72.0,
+              180
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: sit_edge; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.hold_three_pigeons": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            1113,
+            589,
+            144,
+            180
+          ],
+          "anchor": [
+            72.0,
+            180
+          ],
+          "image": "assets/version2/normalized/girl_hold_three_pigeons_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/motion_1096_580_161_196.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              72.0,
+              180
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: sit_edge; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.cuddle_pigeon": {
+      "atlas": "assets/version2/sprites/motion.png",
+      "frames": [
+        {
+          "rect": [
+            1113,
+            589,
+            144,
+            180
+          ],
+          "anchor": [
+            72.0,
+            180
+          ],
+          "image": "assets/version2/normalized/girl_cuddle_pigeon_000.png",
+          "atlas": "assets/version2/sprites/motion.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/motion_1096_580_161_196.png",
+          "normalization": {
+            "body_scale": 0.504202,
+            "pivot_in_cutout": [
+              72.0,
+              180
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: sit_edge; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.catch_pigeon": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            19,
+            190,
+            252,
+            266
+          ],
+          "anchor": [
+            126.0,
+            266
+          ],
+          "image": "assets/version2/normalized/girl_catch_pigeon_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/cursor_8_80_294_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              126.0,
+              266
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: reach_for_cursor; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.release_pigeon": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            19,
+            190,
+            252,
+            266
+          ],
+          "anchor": [
+            126.0,
+            266
+          ],
+          "image": "assets/version2/normalized/girl_release_pigeon_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/cursor_8_80_294_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              126.0,
+              266
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: reach_for_cursor; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.throw_pigeon": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            19,
+            190,
+            252,
+            266
+          ],
+          "anchor": [
+            126.0,
+            266
+          ],
+          "image": "assets/version2/normalized/girl_throw_pigeon_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/cursor_8_80_294_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              126.0,
+              266
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [],
+      "curation": "Honest related full-body fallback: reach_for_cursor; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.broom_ready": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            1408,
+            23,
+            223,
+            319
+          ],
+          "anchor": [
+            111.5,
+            319
+          ],
+          "image": "assets/version2/normalized/girl_broom_ready_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/activities_1369_8_286_341.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              111.5,
+              319
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [
+        "broom"
+      ],
+      "curation": "Honest related full-body fallback: broom_idle; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.broom_victory": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            1408,
+            23,
+            223,
+            319
+          ],
+          "anchor": [
+            111.5,
+            319
+          ],
+          "image": "assets/version2/normalized/girl_broom_victory_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/activities_1369_8_286_341.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              111.5,
+              319
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [
+        "broom"
+      ],
+      "curation": "Honest related full-body fallback: broom_idle; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.play_in_snow": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            13,
+            30,
+            297,
+            296
+          ],
+          "anchor": [
+            148.5,
+            296
+          ],
+          "image": "assets/version2/normalized/girl_play_in_snow_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/activities_4_16_317_330.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              148.5,
+              296
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": true,
+      "embedded_props": [
+        "snowball",
+        "snow_pile"
+      ],
+      "curation": "Honest related full-body fallback: eat_snow; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.scoop_snow": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            344,
+            45,
+            263,
+            285
+          ],
+          "anchor": [
+            131.5,
+            285
+          ],
+          "image": "assets/version2/normalized/girl_scoop_snow_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/activities_334_32_278_313.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              131.5,
+              285
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [
+        "snow_pile"
+      ],
+      "curation": "Honest related full-body fallback: make_snowball; separate props rendered by simulation unless listed embedded.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.broom_swing_2": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            20,
+            353,
+            288,
+            284
+          ],
+          "anchor": [
+            144.0,
+            284
+          ],
+          "image": "assets/version2/normalized/girl_broom_swing_2_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/activities_7_346_312_309.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              144.0,
+              284
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [
+        "broom"
+      ],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.broom_swing_3": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            20,
+            353,
+            288,
+            284
+          ],
+          "anchor": [
+            144.0,
+            284
+          ],
+          "image": "assets/version2/normalized/girl_broom_swing_3_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/activities_7_346_312_309.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              144.0,
+              284
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [
+        "broom"
+      ],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.hold_snowball": {
+      "atlas": "assets/version2/sprites/activities.png",
+      "frames": [
+        {
+          "rect": [
+            344,
+            45,
+            263,
+            285
+          ],
+          "anchor": [
+            131.5,
+            285
+          ],
+          "image": "assets/version2/normalized/girl_hold_snowball_000.png",
+          "atlas": "assets/version2/sprites/activities.png",
+          "duration_ms": 600,
+          "source_image": "assets/version2/frames/activities_334_32_278_313.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              131.5,
+              285
+            ]
+          }
+        }
+      ],
+      "fps": 6,
+      "loop": false,
+      "embedded_props": [
+        "snowball",
+        "snow_pile"
+      ],
+      "curation": "Reviewed coherent full-body pose sequence.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    },
+    "girl.dragged_by_cursor": {
+      "atlas": "assets/version2/sprites/cursor.png",
+      "frames": [
+        {
+          "rect": [
+            873,
+            175,
+            212,
+            290
+          ],
+          "anchor": [
+            106.0,
+            290
+          ],
+          "image": "assets/version2/normalized/girl_hang_two_hands_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 280,
+          "source_image": "assets/version2/frames/cursor_869_80_232_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              106.0,
+              290
+            ]
+          }
+        },
+        {
+          "rect": [
+            1123,
+            190,
+            250,
+            283
+          ],
+          "anchor": [
+            125.0,
+            283
+          ],
+          "image": "assets/version2/normalized/girl_hang_one_hand_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 240,
+          "source_image": "assets/version2/frames/cursor_1101_80_286_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              125.0,
+              283
+            ]
+          }
+        },
+        {
+          "rect": [
+            873,
+            175,
+            212,
+            290
+          ],
+          "anchor": [
+            106.0,
+            290
+          ],
+          "image": "assets/version2/normalized/girl_hang_two_hands_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 280,
+          "source_image": "assets/version2/frames/cursor_869_80_232_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              106.0,
+              290
+            ]
+          }
+        },
+        {
+          "rect": [
+            612,
+            176,
+            221,
+            291
+          ],
+          "anchor": [
+            110.5,
+            291
+          ],
+          "image": "assets/version2/normalized/girl_grab_cursor_000.png",
+          "atlas": "assets/version2/sprites/cursor.png",
+          "duration_ms": 240,
+          "source_image": "assets/version2/frames/cursor_603_80_266_401.png",
+          "normalization": {
+            "body_scale": 0.35,
+            "pivot_in_cutout": [
+              110.5,
+              291
+            ]
+          }
+        }
+      ],
+      "fps": 4,
+      "loop": true,
+      "embedded_props": [],
+      "curation": "Continuous mouse-held struggle using original full-body hanging/grabbing poses; no raster edits.",
+      "canvas": [
+        200,
+        160
+      ],
+      "anchor": [
+        100,
+        160
+      ],
+      "normalized_images": true,
+      "source_scale": 1.0
+    }
+  },
+  "aliases": {
+    "girl.look_around": "girl.turnaround",
+    "girl.upside_down": "girl.spin_on_cursor",
+    "girl.let_go": "girl.fall_loop",
+    "girl.hide": "girl.peek_top",
+    "girl.push_glass": "girl.peek_top",
+    "girl.hands_on_screen": "girl.peek_top",
+    "girl.laugh": "girl.happy",
+    "girl.happy_after_snow": "girl.celebrate",
+    "girl.arms_up": "girl.hang_two_hands",
+    "girl.arms_up_hold": "girl.hang_two_hands",
+    "girl.both_arms_up": "girl.hang_two_hands",
+    "girl.jump": "girl.celebrate",
+    "girl.jump_happy": "girl.celebrate",
+    "pigeon.idle": "pigeon.gray.idle",
+    "pigeon.walk": "pigeon.gray.walk",
+    "pigeon.peck": "pigeon.gray.peck",
+    "pigeon.alert": "pigeon.gray.alert",
+    "pigeon.flap": "pigeon.gray.flap",
+    "pigeon.takeoff": "pigeon.gray.takeoff",
+    "pigeon.fly_loop": "pigeon.gray.fly_loop",
+    "pigeon.land": "pigeon.gray.land",
+    "pigeon.held": "pigeon.gray.held",
+    "pigeon.startled": "pigeon.gray.startled",
+    "pigeon.thrown": "pigeon.gray.thrown",
+    "pigeon.poof": "pigeon.gray.poof",
+    "pigeon.light.walk": "pigeon.gray.walk",
+    "pigeon.light.peck": "pigeon.gray.peck",
+    "pigeon.light.alert": "pigeon.gray.alert",
+    "pigeon.light.flap": "pigeon.gray.flap",
+    "pigeon.light.takeoff": "pigeon.gray.takeoff",
+    "pigeon.light.fly_loop": "pigeon.gray.fly_loop",
+    "pigeon.light.land": "pigeon.gray.land",
+    "pigeon.light.held": "pigeon.gray.held",
+    "pigeon.light.startled": "pigeon.gray.startled",
+    "pigeon.light.thrown": "pigeon.gray.thrown",
+    "pigeon.light.poof": "pigeon.gray.poof",
+    "pigeon.white.walk": "pigeon.gray.walk",
+    "pigeon.white.peck": "pigeon.gray.peck",
+    "pigeon.white.alert": "pigeon.gray.alert",
+    "pigeon.white.flap": "pigeon.gray.flap",
+    "pigeon.white.takeoff": "pigeon.gray.takeoff",
+    "pigeon.white.fly_loop": "pigeon.gray.fly_loop",
+    "pigeon.white.land": "pigeon.gray.land",
+    "pigeon.white.held": "pigeon.gray.held",
+    "pigeon.white.startled": "pigeon.gray.startled",
+    "pigeon.white.thrown": "pigeon.gray.thrown",
+    "pigeon.white.poof": "pigeon.gray.poof",
+    "chaser.man.idle": "chaser.man.run_loop",
+    "chaser.man.reach": "chaser.man.run_loop",
+    "chaser.man.shout": "chaser.man.run_loop",
+    "chaser.man.frustration": "chaser.man.run_loop",
+    "chaser.man.tired": "chaser.man.run_loop",
+    "chaser.man.collapse": "chaser.man.run_loop",
+    "chaser.man.give_up": "chaser.man.run_loop",
+    "chaser.woman.idle": "chaser.woman.run_loop",
+    "chaser.woman.reach": "chaser.woman.run_loop",
+    "chaser.woman.shout": "chaser.woman.run_loop",
+    "chaser.woman.frustration": "chaser.woman.run_loop",
+    "chaser.woman.tired": "chaser.woman.run_loop",
+    "chaser.woman.collapse": "chaser.woman.run_loop",
+    "chaser.woman.give_up": "chaser.woman.run_loop",
+    "chaser.elder.idle": "chaser.elder.run_loop",
+    "chaser.elder.reach": "chaser.elder.run_loop",
+    "chaser.elder.shout": "chaser.elder.run_loop",
+    "chaser.elder.frustration": "chaser.elder.run_loop",
+    "chaser.elder.tired": "chaser.elder.run_loop",
+    "chaser.elder.collapse": "chaser.elder.run_loop",
+    "chaser.elder.give_up": "chaser.elder.run_loop",
+    "guard.male.idle": "guard.male.run",
+    "guard.male.walk": "guard.male.run",
+    "guard.male.run_loop": "guard.male.run",
+    "guard.male.grab": "guard.male.run",
+    "guard.male.carry": "guard.male.run",
+    "guard.male.stunned": "guard.male.run",
+    "guard.male.fall": "guard.male.run",
+    "guard.male.defeated": "guard.male.run",
+    "guard.male.portrait": "guard.male.run",
+    "guard.female.idle": "guard.male.run",
+    "guard.female.walk": "guard.male.run",
+    "guard.female.run": "guard.male.run",
+    "guard.female.run_loop": "guard.male.run",
+    "guard.female.grab": "guard.male.run",
+    "guard.female.carry": "guard.male.run",
+    "guard.female.stunned": "guard.male.run",
+    "guard.female.fall": "guard.male.run",
+    "guard.female.defeated": "guard.male.run",
+    "guard.female.portrait": "guard.male.run",
+    "boss.couch_recoil": "boss.couch_rant",
+    "boss.stand_idle": "boss.couch_rant",
+    "boss.point_attack": "boss.couch_rant",
+    "boss.shockwave_cast": "boss.couch_rant",
+    "boss.rage_start": "boss.couch_rant",
+    "boss.rage_loop": "boss.couch_rant",
+    "boss.smoke_disappear": "boss.couch_rant",
+    "girl.portrait_push_glass": "girl.idle_front",
+    "girl.portrait_laugh": "girl.idle_front",
+    "girl.portrait_idle_blink": "girl.idle_front",
+    "girl.fall": "girl.idle_front",
+    "girl.sleep": "girl.idle_front",
+    "girl.sit": "girl.idle_front",
+    "girl.hold_pigeon": "girl.idle_front",
+    "girl.walk": "girl.idle_front",
+    "girl.wake": "girl.idle_front",
+    "girl.hang": "girl.idle_front",
+    "girl.portrait_celebrate": "girl.idle_front",
+    "girl.drink_mug": "girl.idle_front",
+    "girl.portrait_greet": "girl.idle_front",
+    "girl.idle": "girl.idle_front",
+    "girl.hold_broom": "girl.idle_front",
+    "girl.dizzy": "girl.idle_front",
+    "girl.sweep": "girl.idle_front",
+    "girl.run": "girl.idle_front",
+    "girl.peek": "girl.idle_front"
+  }
+}

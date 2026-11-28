@@ -1,0 +1,2180 @@
+{
+  "schema": "liza-events-registration-v1",
+  "canvas": [
+    256,
+    256
+  ],
+  "sources": {
+    "emotions": "source/emotions-alpha.png",
+    "physical": "authored/physical.png",
+    "activities": "authored/activities.png",
+    "stand": "source/stand.png",
+    "crouch": "source/crouch.png",
+    "floor_sit": "source/floor-sit.png"
+  },
+  "poses": {
+    "expression_00": {
+      "source": "emotions",
+      "rect": [
+        0,
+        0,
+        205,
+        187
+      ],
+      "face": [
+        76.0,
+        67.0,
+        161.0,
+        152.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_01": {
+      "source": "emotions",
+      "rect": [
+        205,
+        0,
+        195,
+        187
+      ],
+      "face": [
+        74.5,
+        62.0,
+        159.5,
+        147.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_02": {
+      "source": "emotions",
+      "rect": [
+        400,
+        0,
+        192,
+        187
+      ],
+      "face": [
+        76.0,
+        56.5,
+        161.0,
+        141.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_03": {
+      "source": "emotions",
+      "rect": [
+        592,
+        0,
+        192,
+        187
+      ],
+      "face": [
+        58.5,
+        65.5,
+        143.5,
+        150.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          85,
+          2,
+          25
+        ]
+      ]
+    },
+    "expression_04": {
+      "source": "emotions",
+      "rect": [
+        784,
+        0,
+        190,
+        187
+      ],
+      "face": [
+        57.5,
+        61.5,
+        142.5,
+        146.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_05": {
+      "source": "emotions",
+      "rect": [
+        974,
+        0,
+        187,
+        187
+      ],
+      "face": [
+        53.5,
+        62.5,
+        138.5,
+        147.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_06": {
+      "source": "emotions",
+      "rect": [
+        1161,
+        0,
+        186,
+        187
+      ],
+      "face": [
+        67.5,
+        62.5,
+        152.5,
+        147.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_07": {
+      "source": "emotions",
+      "rect": [
+        1347,
+        0,
+        189,
+        187
+      ],
+      "face": [
+        48.5,
+        63.5,
+        133.5,
+        148.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_08": {
+      "source": "emotions",
+      "rect": [
+        0,
+        187,
+        207,
+        174
+      ],
+      "face": [
+        72.5,
+        57.5,
+        157.5,
+        142.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_09": {
+      "source": "emotions",
+      "rect": [
+        207,
+        187,
+        178,
+        174
+      ],
+      "face": [
+        61.5,
+        57.5,
+        146.5,
+        142.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_10": {
+      "source": "emotions",
+      "rect": [
+        395,
+        187,
+        195,
+        174
+      ],
+      "face": [
+        67.5,
+        55.5,
+        152.5,
+        140.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_11": {
+      "source": "emotions",
+      "rect": [
+        590,
+        187,
+        190,
+        174
+      ],
+      "face": [
+        70.5,
+        53.5,
+        155.5,
+        138.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_12": {
+      "source": "emotions",
+      "rect": [
+        780,
+        187,
+        192,
+        174
+      ],
+      "face": [
+        65.5,
+        54.5,
+        150.5,
+        139.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_13": {
+      "source": "emotions",
+      "rect": [
+        972,
+        187,
+        186,
+        174
+      ],
+      "face": [
+        72.5,
+        55.5,
+        157.5,
+        140.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_14": {
+      "source": "emotions",
+      "rect": [
+        1158,
+        187,
+        188,
+        174
+      ],
+      "face": [
+        47.5,
+        49.5,
+        132.5,
+        134.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_15": {
+      "source": "emotions",
+      "rect": [
+        1346,
+        187,
+        190,
+        174
+      ],
+      "face": [
+        44.5,
+        50.5,
+        129.5,
+        135.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_16": {
+      "source": "emotions",
+      "rect": [
+        0,
+        361,
+        199,
+        172
+      ],
+      "face": [
+        72.5,
+        55.5,
+        157.5,
+        140.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          0,
+          199,
+          4
+        ]
+      ]
+    },
+    "expression_17": {
+      "source": "emotions",
+      "rect": [
+        199,
+        361,
+        200,
+        172
+      ],
+      "face": [
+        72.5,
+        57.5,
+        157.5,
+        142.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_18": {
+      "source": "emotions",
+      "rect": [
+        399,
+        361,
+        191,
+        172
+      ],
+      "face": [
+        62.5,
+        54.5,
+        147.5,
+        139.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_19": {
+      "source": "emotions",
+      "rect": [
+        590,
+        361,
+        194,
+        172
+      ],
+      "face": [
+        73.5,
+        52.5,
+        158.5,
+        137.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          0,
+          194,
+          1
+        ]
+      ]
+    },
+    "expression_20": {
+      "source": "emotions",
+      "rect": [
+        784,
+        361,
+        192,
+        172
+      ],
+      "face": [
+        59.5,
+        67.5,
+        144.5,
+        152.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          0,
+          192,
+          3
+        ]
+      ]
+    },
+    "expression_21": {
+      "source": "emotions",
+      "rect": [
+        976,
+        361,
+        185,
+        172
+      ],
+      "face": [
+        67.5,
+        57.5,
+        152.5,
+        142.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          0,
+          185,
+          1
+        ]
+      ]
+    },
+    "expression_22": {
+      "source": "emotions",
+      "rect": [
+        1161,
+        361,
+        185,
+        172
+      ],
+      "face": [
+        44.5,
+        64.5,
+        129.5,
+        149.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_23": {
+      "source": "emotions",
+      "rect": [
+        1346,
+        361,
+        190,
+        172
+      ],
+      "face": [
+        53.5,
+        61.5,
+        138.5,
+        146.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_24": {
+      "source": "emotions",
+      "rect": [
+        0,
+        533,
+        199,
+        165
+      ],
+      "face": [
+        67.5,
+        53.5,
+        152.5,
+        138.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          195,
+          135,
+          4,
+          20
+        ]
+      ]
+    },
+    "expression_25": {
+      "source": "emotions",
+      "rect": [
+        199,
+        533,
+        185,
+        165
+      ],
+      "face": [
+        67.5,
+        52.5,
+        152.5,
+        137.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_26": {
+      "source": "emotions",
+      "rect": [
+        384,
+        533,
+        182,
+        165
+      ],
+      "face": [
+        67.5,
+        51.5,
+        152.5,
+        136.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_27": {
+      "source": "emotions",
+      "rect": [
+        566,
+        533,
+        195,
+        165
+      ],
+      "face": [
+        49.5,
+        51.5,
+        134.5,
+        136.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_28": {
+      "source": "emotions",
+      "rect": [
+        761,
+        533,
+        191,
+        165
+      ],
+      "face": [
+        60.5,
+        59.5,
+        145.5,
+        144.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_29": {
+      "source": "emotions",
+      "rect": [
+        952,
+        533,
+        192,
+        165
+      ],
+      "face": [
+        45.5,
+        49.5,
+        130.5,
+        134.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_30": {
+      "source": "emotions",
+      "rect": [
+        1144,
+        533,
+        188,
+        165
+      ],
+      "face": [
+        58.5,
+        51.5,
+        143.5,
+        136.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_31": {
+      "source": "emotions",
+      "rect": [
+        1332,
+        533,
+        204,
+        165
+      ],
+      "face": [
+        69.5,
+        49.5,
+        154.5,
+        134.5
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_32": {
+      "source": "emotions",
+      "rect": [
+        0,
+        698,
+        177,
+        158
+      ],
+      "face": [
+        65.0,
+        49.0,
+        141.0,
+        125.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_33": {
+      "source": "emotions",
+      "rect": [
+        177,
+        698,
+        173,
+        158
+      ],
+      "face": [
+        63.0,
+        51.0,
+        139.0,
+        127.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          75,
+          4,
+          40
+        ]
+      ]
+    },
+    "expression_34": {
+      "source": "emotions",
+      "rect": [
+        350,
+        698,
+        160,
+        158
+      ],
+      "face": [
+        47.0,
+        54.0,
+        123.0,
+        130.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          156,
+          128,
+          4,
+          25
+        ],
+        [
+          4,
+          12,
+          21,
+          19
+        ],
+        [
+          0,
+          28,
+          8,
+          24
+        ]
+      ]
+    },
+    "expression_35": {
+      "source": "emotions",
+      "rect": [
+        510,
+        698,
+        135,
+        158
+      ],
+      "face": [
+        42.0,
+        56.0,
+        118.0,
+        132.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_36": {
+      "source": "emotions",
+      "rect": [
+        645,
+        698,
+        140,
+        158
+      ],
+      "face": [
+        32.0,
+        58.0,
+        108.0,
+        134.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_37": {
+      "source": "emotions",
+      "rect": [
+        785,
+        698,
+        185,
+        158
+      ],
+      "face": [
+        52.0,
+        58.0,
+        128.0,
+        134.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          60,
+          12,
+          98
+        ],
+        [
+          178,
+          25,
+          7,
+          35
+        ]
+      ]
+    },
+    "expression_38": {
+      "source": "emotions",
+      "rect": [
+        970,
+        698,
+        185,
+        158
+      ],
+      "face": [
+        52.0,
+        56.0,
+        128.0,
+        132.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          0,
+          185,
+          3
+        ]
+      ]
+    },
+    "expression_39": {
+      "source": "emotions",
+      "rect": [
+        1155,
+        698,
+        200,
+        158
+      ],
+      "face": [
+        47.0,
+        48.0,
+        123.0,
+        124.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          60,
+          11,
+          95
+        ],
+        [
+          196,
+          120,
+          4,
+          35
+        ]
+      ]
+    },
+    "expression_40": {
+      "source": "emotions",
+      "rect": [
+        1355,
+        698,
+        181,
+        158
+      ],
+      "face": [
+        42.0,
+        48.0,
+        118.0,
+        124.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          0,
+          20,
+          2,
+          20
+        ]
+      ]
+    },
+    "expression_41": {
+      "source": "emotions",
+      "rect": [
+        0,
+        856,
+        205,
+        168
+      ],
+      "face": [
+        75.0,
+        53.0,
+        151.0,
+        129.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          199,
+          70,
+          6,
+          98
+        ]
+      ]
+    },
+    "expression_42": {
+      "source": "emotions",
+      "rect": [
+        205,
+        856,
+        182,
+        168
+      ],
+      "face": [
+        58.0,
+        47.0,
+        134.0,
+        123.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          176,
+          60,
+          6,
+          108
+        ]
+      ]
+    },
+    "expression_43": {
+      "source": "emotions",
+      "rect": [
+        387,
+        856,
+        185,
+        168
+      ],
+      "face": [
+        47.0,
+        50.0,
+        123.0,
+        126.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "expression_44": {
+      "source": "emotions",
+      "rect": [
+        572,
+        856,
+        191,
+        168
+      ],
+      "face": [
+        51.0,
+        58.0,
+        127.0,
+        134.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          180,
+          50,
+          11,
+          40
+        ]
+      ]
+    },
+    "expression_45": {
+      "source": "emotions",
+      "rect": [
+        763,
+        856,
+        210,
+        168
+      ],
+      "face": [
+        69.0,
+        52.0,
+        145.0,
+        128.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          195,
+          60,
+          15,
+          108
+        ]
+      ]
+    },
+    "expression_46": {
+      "source": "emotions",
+      "rect": [
+        973,
+        856,
+        170,
+        168
+      ],
+      "face": [
+        42.0,
+        51.0,
+        118.0,
+        127.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          157,
+          25,
+          13,
+          45
+        ]
+      ]
+    },
+    "expression_47": {
+      "source": "emotions",
+      "rect": [
+        1143,
+        856,
+        203,
+        168
+      ],
+      "face": [
+        57.0,
+        48.0,
+        133.0,
+        124.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44,
+      "exclude": [
+        [
+          197,
+          115,
+          6,
+          53
+        ]
+      ]
+    },
+    "expression_48": {
+      "source": "emotions",
+      "rect": [
+        1346,
+        856,
+        190,
+        168
+      ],
+      "face": [
+        53.0,
+        53.0,
+        129.0,
+        129.0
+      ],
+      "face_target": [
+        129,
+        118
+      ],
+      "face_height": 44
+    },
+    "edge_sit": {
+      "source": "physical",
+      "rect": [
+        0,
+        0,
+        334,
+        361
+      ],
+      "face": [
+        217,
+        76,
+        281,
+        161
+      ],
+      "contact": [
+        192.0,
+        350
+      ],
+      "target": [
+        128,
+        232
+      ],
+      "seat_contact": [
+        146,
+        188
+      ]
+    },
+    "hang_two_hands": {
+      "source": "physical",
+      "rect": [
+        0,
+        361,
+        334,
+        373
+      ],
+      "face": [
+        178,
+        92,
+        245,
+        174
+      ],
+      "contact": [
+        181.5,
+        364
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "hard_land": {
+      "source": "physical",
+      "rect": [
+        0,
+        734,
+        334,
+        352
+      ],
+      "face": [
+        181,
+        117,
+        260,
+        192
+      ],
+      "contact": [
+        170.0,
+        300
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "climb_wall": {
+      "source": "physical",
+      "rect": [
+        334,
+        0,
+        418,
+        369
+      ],
+      "face": [
+        252,
+        56,
+        305,
+        141
+      ],
+      "contact": [
+        231.0,
+        364
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "hang_one_hand": {
+      "source": "physical",
+      "rect": [
+        334,
+        369,
+        418,
+        375
+      ],
+      "face": [
+        242,
+        87,
+        313,
+        167
+      ],
+      "contact": [
+        243.0,
+        357
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "pancake": {
+      "source": "physical",
+      "rect": [
+        334,
+        744,
+        418,
+        342
+      ],
+      "face": [
+        280,
+        125,
+        357,
+        210
+      ],
+      "contact": [
+        224.0,
+        259
+      ],
+      "target": [
+        128,
+        232
+      ],
+      "lock_face_x": false
+    },
+    "cling_wall": {
+      "source": "physical",
+      "rect": [
+        752,
+        0,
+        324,
+        355
+      ],
+      "face": [
+        164,
+        51,
+        226,
+        141
+      ],
+      "contact": [
+        162.5,
+        344
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "dragged_by_cursor": {
+      "source": "physical",
+      "rect": [
+        752,
+        355,
+        324,
+        360
+      ],
+      "face": [
+        126,
+        128,
+        205,
+        200
+      ],
+      "contact": [
+        161.5,
+        356
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "get_up": {
+      "source": "physical",
+      "rect": [
+        752,
+        715,
+        324,
+        371
+      ],
+      "face": [
+        190,
+        101,
+        264,
+        179
+      ],
+      "contact": [
+        160.0,
+        318
+      ],
+      "target": [
+        128,
+        232
+      ],
+      "seat_contact": [
+        142,
+        198
+      ]
+    },
+    "slide_down": {
+      "source": "physical",
+      "rect": [
+        1076,
+        0,
+        372,
+        341
+      ],
+      "face": [
+        155,
+        65,
+        232,
+        153
+      ],
+      "contact": [
+        171.5,
+        333
+      ],
+      "target": [
+        128,
+        232
+      ],
+      "lock_face_x": false
+    },
+    "fall_loop": {
+      "source": "physical",
+      "rect": [
+        1076,
+        341,
+        372,
+        360
+      ],
+      "face": [
+        149,
+        143,
+        221,
+        224
+      ],
+      "contact": [
+        182.0,
+        358
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "peek_top": {
+      "source": "physical",
+      "rect": [
+        1076,
+        701,
+        372,
+        385
+      ],
+      "face": [
+        169,
+        79,
+        243,
+        157
+      ],
+      "contact": [
+        182.0,
+        366
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "read": {
+      "source": "activities",
+      "rect": [
+        0,
+        0,
+        344,
+        357
+      ],
+      "face": [
+        157,
+        125,
+        237,
+        210
+      ],
+      "contact": [
+        164.5,
+        349
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "eat": {
+      "source": "activities",
+      "rect": [
+        0,
+        357,
+        344,
+        343
+      ],
+      "face": [
+        160,
+        105,
+        245,
+        202
+      ],
+      "contact": [
+        170.5,
+        331
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "dance_b": {
+      "source": "activities",
+      "rect": [
+        0,
+        700,
+        344,
+        386
+      ],
+      "face": [
+        141,
+        73,
+        232,
+        147
+      ],
+      "contact": [
+        190.0,
+        346
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "phone": {
+      "source": "activities",
+      "rect": [
+        344,
+        0,
+        400,
+        359
+      ],
+      "face": [
+        181,
+        126,
+        271,
+        208
+      ],
+      "contact": [
+        193.5,
+        350
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "sleep_edge": {
+      "source": "activities",
+      "rect": [
+        344,
+        359,
+        400,
+        335
+      ],
+      "face": [
+        95,
+        194,
+        184,
+        292
+      ],
+      "contact": [
+        201.5,
+        322
+      ],
+      "target": [
+        128,
+        232
+      ],
+      "lock_face_x": false
+    },
+    "wave": {
+      "source": "activities",
+      "rect": [
+        344,
+        694,
+        400,
+        392
+      ],
+      "face": [
+        202,
+        73,
+        286,
+        163
+      ],
+      "contact": [
+        213.0,
+        351
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "draw": {
+      "source": "activities",
+      "rect": [
+        744,
+        0,
+        324,
+        359
+      ],
+      "face": [
+        149,
+        130,
+        236,
+        215
+      ],
+      "contact": [
+        161.0,
+        349
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "yawn": {
+      "source": "activities",
+      "rect": [
+        744,
+        359,
+        324,
+        338
+      ],
+      "face": [
+        158,
+        115,
+        244,
+        223
+      ],
+      "contact": [
+        167.5,
+        327
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "body_arms_hidden": {
+      "source": "activities",
+      "rect": [
+        744,
+        697,
+        324,
+        389
+      ],
+      "face": [
+        109.5,
+        -37,
+        219.5,
+        73
+      ],
+      "contact": [
+        164.5,
+        335
+      ],
+      "target": [
+        129,
+        232
+      ],
+      "lock_face_x": false
+    },
+    "drink": {
+      "source": "activities",
+      "rect": [
+        1068,
+        0,
+        380,
+        357
+      ],
+      "face": [
+        195,
+        66,
+        272,
+        159
+      ],
+      "contact": [
+        197.5,
+        351
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "dance_a": {
+      "source": "activities",
+      "rect": [
+        1068,
+        357,
+        380,
+        348
+      ],
+      "face": [
+        196,
+        50,
+        276,
+        145
+      ],
+      "contact": [
+        207.0,
+        347
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "wall_punch": {
+      "source": "activities",
+      "rect": [
+        1068,
+        705,
+        380,
+        381
+      ],
+      "face": [
+        227,
+        58,
+        286,
+        149
+      ],
+      "contact": [
+        194.5,
+        338
+      ],
+      "target": [
+        128,
+        232
+      ]
+    },
+    "stand": {
+      "source": "stand",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "face": [
+        124,
+        96.6,
+        168,
+        140.6
+      ],
+      "contact": [
+        128,
+        232
+      ],
+      "target": [
+        128,
+        232
+      ],
+      "seat_contact": [
+        128,
+        232
+      ]
+    },
+    "crouch": {
+      "source": "crouch",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "face": [
+        124,
+        116,
+        168,
+        160
+      ],
+      "contact": [
+        128,
+        232
+      ],
+      "target": [
+        128,
+        232
+      ],
+      "seat_contact": [
+        136,
+        210
+      ]
+    },
+    "floor_sit": {
+      "source": "floor_sit",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "face": [
+        127.14285714285715,
+        125.14285714285714,
+        164.85714285714286,
+        169.14285714285714
+      ],
+      "face_height": 44.0,
+      "contact": [
+        128,
+        232
+      ],
+      "target": [
+        128,
+        232
+      ],
+      "lock_face_x": false
+    }
+  },
+  "motions": {
+    "climb": {
+      "pose": "climb_wall",
+      "angle": 1,
+      "dx": 0,
+      "dy": 2,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.climb_wall"
+      ]
+    },
+    "cling": {
+      "pose": "cling_wall",
+      "angle": 0,
+      "dx": 0,
+      "dy": 1,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.cling_left",
+        "girl.cling_right"
+      ]
+    },
+    "slide": {
+      "pose": "slide_down",
+      "angle": 2,
+      "dx": 0,
+      "dy": 1,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.slide_down"
+      ]
+    },
+    "hang_two": {
+      "pose": "hang_two_hands",
+      "angle": 3,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.hang_two_hands",
+        "girl.reach_for_cursor",
+        "girl.grab_cursor"
+      ],
+      "pivot": [
+        145,
+        60
+      ],
+      "interaction_contact": [
+        132,
+        50
+      ]
+    },
+    "hang_one": {
+      "pose": "hang_one_hand",
+      "angle": 4,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.hang_one_hand"
+      ],
+      "pivot": [
+        145,
+        60
+      ],
+      "interaction_contact": [
+        118,
+        42
+      ]
+    },
+    "drag": {
+      "pose": "dragged_by_cursor",
+      "angle": 3,
+      "dx": 0,
+      "dy": 1,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.dragged_by_cursor",
+        "girl.drag_surprise"
+      ]
+    },
+    "fall": {
+      "pose": "fall_loop",
+      "angle": 4,
+      "dx": 0,
+      "dy": 1,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.fall_loop"
+      ]
+    },
+    "land": {
+      "pose": "hard_land",
+      "angle": 0,
+      "dx": 0,
+      "dy": 1,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.hard_land",
+        "girl.wall_hit",
+        "girl.stop_skid"
+      ]
+    },
+    "pancake": {
+      "pose": "pancake",
+      "angle": 0,
+      "dx": 0,
+      "dy": 1,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.pancake",
+        "girl.lie_edge"
+      ]
+    },
+    "get_up": {
+      "pose": "get_up",
+      "angle": 0,
+      "dx": 0,
+      "dy": 1,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.get_up",
+        "girl.wake_edge"
+      ],
+      "sequence": [
+        "get_up",
+        "crouch",
+        "stand"
+      ],
+      "durations": [
+        180,
+        120,
+        100
+      ]
+    },
+    "peek": {
+      "pose": "peek_top",
+      "angle": 0,
+      "dx": 0,
+      "dy": 1,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.peek_top",
+        "girl.hide"
+      ]
+    },
+    "sit_ground": {
+      "pose": "floor_sit",
+      "angle": 0,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.sit_edge"
+      ]
+    },
+    "spin_cursor": {
+      "pose": "hang_two_hands",
+      "angle": 8,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.spin_on_cursor"
+      ],
+      "pivot": [
+        145,
+        60
+      ],
+      "interaction_contact": [
+        132,
+        50
+      ]
+    },
+    "swing_cursor": {
+      "pose": "hang_one_hand",
+      "angle": 7,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.swing_left",
+        "girl.swing_right"
+      ],
+      "pivot": [
+        145,
+        60
+      ],
+      "interaction_contact": [
+        118,
+        42
+      ]
+    },
+    "read": {
+      "pose": "read",
+      "angle": 0.7,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.read"
+      ]
+    },
+    "phone": {
+      "pose": "phone",
+      "angle": 0.5,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.phone"
+      ]
+    },
+    "draw": {
+      "pose": "draw",
+      "angle": 0.6,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.draw"
+      ]
+    },
+    "drink": {
+      "pose": "drink",
+      "angle": 1,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.drink"
+      ]
+    },
+    "eat": {
+      "pose": "eat",
+      "angle": 1,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.eat"
+      ]
+    },
+    "sleep": {
+      "pose": "sleep_edge",
+      "angle": 0,
+      "dx": 0,
+      "dy": 0.6,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.sleep_edge"
+      ]
+    },
+    "yawn": {
+      "pose": "yawn",
+      "angle": 1,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.yawn"
+      ]
+    },
+    "dance": {
+      "pose": "dance_a",
+      "angle": 4,
+      "dx": 1,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.celebrate"
+      ]
+    },
+    "wave": {
+      "pose": "wave",
+      "angle": 1,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.wave",
+        "girl.greet"
+      ]
+    },
+    "wall_punch": {
+      "pose": "wall_punch",
+      "angle": 2,
+      "dx": 0,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.wall_punch"
+      ]
+    },
+    "dance_alt": {
+      "pose": "dance_b",
+      "angle": 4,
+      "dx": 1,
+      "dy": 0,
+      "steps": 16,
+      "interval": 50,
+      "aliases": [
+        "girl.dance_alt"
+      ]
+    },
+    "crouch": {
+      "pose": "crouch",
+      "angle": 0,
+      "dx": 0,
+      "dy": 0.4,
+      "steps": 8,
+      "interval": 50,
+      "aliases": [
+        "girl.crouch"
+      ]
+    }
+  },
+  "expressions": {
+    "body": "body_arms_hidden",
+    "count": 49
+  },
+  "screen": {
+    "pose": "edge_sit",
+    "legs": [
+      [
+        122,
+        207,
+        17,
+        25
+      ],
+      [
+        140,
+        206,
+        17,
+        26
+      ]
+    ],
+    "contact": [
+      146,
+      188
+    ],
+    "entry": [
+      "stand",
+      "crouch",
+      "get_up",
+      "edge_sit"
+    ]
+  }
+}

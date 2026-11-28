@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лиза — предпросмотр анимаций</title>
+<style>
+  :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; }
+  body { max-width: 820px; margin: 30px auto; padding: 0 20px; background: #18191d; color: #f3f0ed; }
+  h1 { font-size: 24px; margin-bottom: 4px; }
+  p { color: #c5c3c4; margin-top: 0; }
+  .stage { display: grid; place-items: center; min-height: 390px; border: 1px solid #62636a; border-radius: 12px; overflow: hidden; background-color: #ddd; background-image: repeating-conic-gradient(#ddd 0% 25%, #bbb 0% 50%); background-size: 32px 32px; }
+  canvas { width: 384px; max-width: 100%; height: auto; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0; }
+  button, select { font: inherit; padding: 7px 11px; background: #303139; color: inherit; border: 1px solid #696a73; border-radius: 6px; }
+  button { cursor: pointer; }
+  button:disabled, select:disabled { opacity: .5; cursor: default; }
+  button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #9bbfff; outline-offset: 2px; }
+  label { display: inline-flex; align-items: center; gap: 7px; }
+  #status { min-height: 24px; font-variant-numeric: tabular-nums; }
+  #error { color: #ffb4ad; white-space: pre-wrap; }
+  small { color: #b5b3b7; }
+</style>
+<h1>Лиза · ожидание и повороты</h1>
+<p>Поворот заканчивается ожиданием в выбранную сторону. Посадка удерживает последнюю позу.</p>
+<p>Предпросмотр исходных анимаций Лизы. Рабочий пакет персонажа установлен отдельно в приложении.</p>
+<div class="stage" id="stage"><canvas id="canvas" width="256" height="256" aria-label="Анимация Лизы"></canvas></div>
+<div class="controls">
+  <button id="left" disabled>← Повернуться влево</button>
+  <button id="right" disabled>Повернуться вправо →</button>
+  <button id="sit" disabled>Сесть</button>
+  <button id="stand" disabled>Встать</button>
+  <button id="attention" disabled>Посмотреть на меня</button>
+  <button id="walk" disabled>Ходьба</button>
+  <button id="run" disabled>Бег</button>
+</div>
+<div class="controls">
+  <label>Клип <select id="clip" disabled></select></label>
+  <button id="play" disabled>Пауза</button>
+  <button id="step" disabled>Следующий кадр</button>
+  <label>Скорость <select id="speed"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option><option value="2">2×</option></select></label>
+</div>
+<div class="controls">
+  <label>Фон <select id="background"><option value="grid">Шахматный</option><option value="#f5f2e9">Светлый</option><option value="#20232b">Тёмный</option><option value="#537b69">Зелёный</option></select></label>
+  <label><input type="checkbox" id="baseline" checked> Линия опоры</label>
+</div>
+<div id="status" role="status" aria-live="off">Загрузка ресурсов…</div>
+<div id="error" role="alert"></div>
+<small>Автономный предпросмотр. Изображения и данные загружаются из соседних файлов, сеть не используется.</small>
+<script src="animation-data.js"></script>
+<script>
+'use strict';
+(() => {
+  const ui = Object.fromEntries(['canvas', 'stage', 'left', 'right', 'sit', 'stand', 'attention', 'walk', 'run', 'clip', 'play', 'step', 'speed', 'background', 'baseline', 'status', 'error'].map(id => [id, document.getElementById(id)]));
+  const ctx = ui.canvas.getContext('2d');
+  const sprite = document.createElement('canvas');
+  const spriteCtx = sprite.getContext('2d');
+  const labels = {idle: 'Ожидание', hands: 'Руки у груди', hop: 'Прыжок', sit: 'Посадка', stand: 'Подъём', turn: 'Поворот', face_user: 'Поворот к пользователю', user_tilt: 'Наклон головы', return_user: 'Возврат к ожиданию', walk: 'Ходьба', run: 'Бег'};
+  const state = {name: '', index: 0, elapsed: 0, playing: true, finished: false, direction: 'right', pose: 'standing', wantedDirection: 'right', wantedPose: 'standing', busy: false, attention: null, attentionPending: false};
+  let data, images, lastTime;
+
+  function reportError(error) {
+    state.playing = false;
+    ui.error.textContent = `Не удалось открыть предпросмотр: ${error.message}`;
+    ui.status.textContent = 'Проверьте наличие animation-data.js и файлов атласов рядом с preview.html.';
+    for (const id of ['left', 'right', 'sit', 'stand', 'attention', 'walk', 'run', 'clip', 'play', 'step']) ui[id].disabled = true;
+  }
+
+  function parts(name) {
+    const match = /^(.*)_(left|right)$/.exec(name);
+    return match ? {kind: match[1], direction: match[2]} : {kind: name, direction: state.direction};
+  }
+
+  function title(name) {
+    const p = parts(name);
+    const expression = /^(emotion|portrait)_(\d+)$/.exec(name);
+    if (expression) return `${expression[1] === 'portrait' ? 'Портрет' : 'Эмоция'} ${Number(expression[2]) + 1}`;
+    if (!/_(left|right)$/.test(name)) return labels[name] || name;
+    if (p.kind === 'face_user') return `${labels[p.kind]} · из положения ${p.direction === 'left' ? 'влево' : 'вправо'}`;
+    return `${labels[p.kind] || p.kind} · ${p.direction === 'left' ? 'влево' : 'вправо'}`;
+  }
+
+  function playClip(name) {
+    if (!data.clips[name]) throw new Error(`Отсутствует клип ${name}`);
+    state.name = name;
+    state.index = 0;
+    state.elapsed = 0;
+    state.finished = false;
+    state.busy = !data.clips[name].loop;
+    ui.clip.value = name;
+  }
+
+  // Reconcile only at a stable pose. A new direction requested mid-turn is
+  // retained until the current transition reaches its final frame.
+  function settle() {
+    if (state.busy) return;
+    if (state.pose === 'seated') {
+      if (state.wantedPose !== 'seated' || state.wantedDirection !== state.direction) playClip(`stand_${state.direction}`);
+    } else if (state.direction !== state.wantedDirection) {
+      playClip(`turn_${state.wantedDirection}`);
+    } else if (state.wantedPose === 'seated') {
+      playClip(`sit_${state.direction}`);
+    } else if (state.attentionPending) {
+      state.attentionPending = false;
+      const variant = Math.random() < .5 ? 'left' : 'right';
+      state.attention = {direction: state.direction, clips: [`user_tilt_${variant}`, `return_user_${state.direction}`]};
+      playClip(`face_user_${state.direction}`);
+    } else if (state.name !== `idle_${state.direction}` || state.finished) {
+      playClip(`idle_${state.direction}`);
+    }
+  }
+
+  function finishClip() {
+    if (state.finished) return;
+    state.finished = true;
+    state.busy = false;
+    const p = parts(state.name);
+    if (state.attention) {
+      if (state.attention.clips.length) {
+        playClip(state.attention.clips.shift());
+        return;
+      }
+      state.direction = state.attention.direction;
+      state.pose = 'standing';
+      state.attention = null;
+      settle();
+      return;
+    }
+    state.direction = p.direction;
+    state.pose = p.kind === 'sit' ? 'seated' : 'standing';
+    settle();
+  }
+
+  function duration() {
+    return data.clips[state.name].durations[state.index];
+  }
+
+  function nextFrame() {
+    const clip = data.clips[state.name];
+    if (state.index + 1 < clip.frames.length) state.index++;
+    else if (clip.loop) state.index = 0;
+    else finishClip();
+  }
+
+  function drawFrame(context, id) {
+    const frame = data.frames[id];
+    const [x, y, w, h] = frame.rect;
+    const [ax, ay] = frame.anchor;
+    const [tx, ty] = frame.target || [128, 232];
+    const scale = frame.scale === undefined ? 1 : frame.scale;
+    context.save();
+    context.translate(tx, ty);
+    context.scale(frame.flip_x ? -scale : scale, scale);
+    context.drawImage(images[frame.atlas], x, y, w, h, -ax, -ay, w, h);
+    context.restore();
+  }
+
+  function render() {
+    const clip = data.clips[state.name];
+    const id = clip.frames[state.index];
+    const [tx, ty] = data.frames[id].target || [128, 232];
+    let nextIndex = state.index + 1;
+    if (nextIndex === clip.frames.length && clip.loop) nextIndex = 0;
+    let weight = 0;
+    if (/^idle_(left|right)$/.test(state.name) && !state.finished && nextIndex < clip.frames.length) {
+      const interval = duration();
+      const blendTime = /^idle_(left|right)$/.test(state.name) && state.index > 0
+        ? interval : Math.min(50, interval);
+      weight = Math.round(Math.max(0, Math.min(1,
+        (state.elapsed - (interval - blendTime)) / blendTime)) * 1024) / 1024;
+    }
+    spriteCtx.clearRect(0, 0, sprite.width, sprite.height);
+    spriteCtx.save();
+    spriteCtx.globalAlpha = 1 - weight;
+    drawFrame(spriteCtx, id);
+    if (weight > 0) {
+      // Add weighted premultiplied pixels before drawing onto the background.
+      // Two SourceOver draws would make overlapping opaque artwork translucent.
+      spriteCtx.globalCompositeOperation = 'lighter';
+      spriteCtx.globalAlpha = weight;
+      drawFrame(spriteCtx, clip.frames[nextIndex]);
+    }
+    spriteCtx.restore();
+    ctx.clearRect(0, 0, ui.canvas.width, ui.canvas.height);
+    ctx.drawImage(sprite, 0, 0);
+    if (ui.baseline.checked) {
+      ctx.save();
+      ctx.strokeStyle = '#3ba3ff';
+      ctx.lineWidth = .75;
+      ctx.setLineDash([4, 3]);
+      ctx.beginPath();
+      const floorY = ui.canvas.height - 24;
+      ctx.moveTo(0, floorY + .5);
+      ctx.lineTo(ui.canvas.width, floorY + .5);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.beginPath();
+      ctx.moveTo(tx - 4, ty); ctx.lineTo(tx + 4, ty);
+      ctx.moveTo(tx, ty - 4); ctx.lineTo(tx, ty + 4);
+      ctx.stroke();
+      ctx.restore();
+    }
+    ui.status.textContent = `${title(state.name)} · кадр ${state.index + 1}/${clip.frames.length} · ${id}${state.finished ? ' · удержание' : ''}`;
+    ui.play.textContent = state.playing ? 'Пауза' : 'Продолжить';
+  }
+
+  function tick(time) {
+    try {
+      // Ignore background-tab time instead of skipping entire actions.
+      const delta = lastTime === undefined ? 0 : Math.min(100, Math.max(0, time - lastTime));
+      lastTime = time;
+      if (state.playing && !state.finished) {
+        state.elapsed += delta * Number(ui.speed.value);
+        while (state.elapsed >= duration() && !state.finished) {
+          state.elapsed -= duration();
+          nextFrame();
+        }
+      }
+      render();
+      requestAnimationFrame(tick);
+    } catch (error) { reportError(error); }
+  }
+
+  function requestPose(direction, pose) {
+    state.attentionPending = false;
+    if (state.attention) {
+      // Finish the front-facing pose and return before honoring a new request.
+      state.attention.clips = state.name.startsWith('return_user_') ? [] : [`return_user_${state.attention.direction}`];
+    }
+    state.wantedDirection = direction;
+    state.wantedPose = pose;
+    state.playing = true;
+    state.elapsed = 0;
+    settle();
+    render();
+  }
+
+  function selectClip(name) {
+    const p = parts(name);
+    const originalDirection = state.direction;
+    state.attention = null;
+    state.attentionPending = false;
+    if (['face_user', 'user_tilt', 'return_user'].includes(p.kind)) {
+      const direction = p.kind === 'user_tilt' ? originalDirection : p.direction;
+      const clips = p.kind === 'face_user'
+        ? [`user_tilt_${Math.random() < .5 ? 'left' : 'right'}`, `return_user_${direction}`]
+        : p.kind === 'user_tilt' ? [`return_user_${direction}`] : [];
+      state.direction = state.wantedDirection = direction;
+      state.pose = state.wantedPose = 'standing';
+      state.attention = {direction, clips};
+      state.playing = true;
+      playClip(name);
+      render();
+      return;
+    }
+    state.direction = p.kind === 'turn' ? (p.direction === 'left' ? 'right' : 'left') : p.direction;
+    state.pose = p.kind === 'stand' ? 'seated' : 'standing';
+    state.wantedDirection = p.direction;
+    state.wantedPose = p.kind === 'sit' ? 'seated' : 'standing';
+    state.playing = true;
+    playClip(name);
+    render();
+  }
+
+  function validate() {
+    if (!data || !data.frames || !data.clips || !data.atlases) throw new Error('Нет корректных данных анимации');
+    if (!Array.isArray(data.canvas) || data.canvas.length !== 2 || data.canvas.some(n => !Number.isFinite(n) || n <= 0)) throw new Error('Некорректный размер холста');
+    for (const [name, clip] of Object.entries(data.clips)) {
+      if (!Array.isArray(clip.frames) || !clip.frames.length || !Array.isArray(clip.durations) || clip.frames.length !== clip.durations.length || clip.durations.some(n => !Number.isFinite(n) || n <= 0)) throw new Error(`Некорректные кадры или длительности: ${name}`);
+      for (const id of clip.frames) {
+        const f = data.frames[id];
+        if (!f || !images[f.atlas] || !Array.isArray(f.rect) || f.rect.length !== 4 || !Array.isArray(f.anchor) || f.anchor.length !== 2) throw new Error(`Некорректный кадр: ${id}`);
+        const [x, y, w, h] = f.rect;
+        if (![...f.rect, ...f.anchor, ...(f.target || [128, 232]), f.scale === undefined ? 1 : f.scale].every(Number.isFinite) || x < 0 || y < 0 || w <= 0 || h <= 0 || x + w > images[f.atlas].naturalWidth || y + h > images[f.atlas].naturalHeight || (f.scale !== undefined && f.scale <= 0)) throw new Error(`Кадр выходит за атлас или содержит неверные координаты: ${id}`);
+      }
+    }
+    for (const direction of ['left', 'right']) for (const kind of ['idle', 'turn', 'sit', 'stand']) if (!data.clips[`${kind}_${direction}`]) throw new Error(`Отсутствует клип ${kind}_${direction}`);
+  }
+
+  async function init() {
+    data = window.LIZA_IDLE;
+    if (!data || !data.atlases) throw new Error('Файл animation-data.js не загружен');
+    images = Object.fromEntries(await Promise.all(Object.entries(data.atlases).map(([id, path]) => new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => resolve([id, img]);
+      img.onerror = () => reject(new Error(`Не найден атлас: ${path}`));
+      img.src = path;
+    }))));
+    validate();
+    [ui.canvas.width, ui.canvas.height] = data.canvas;
+    [sprite.width, sprite.height] = data.canvas;
+    for (const name of Object.keys(data.clips)) {
+      const option = document.createElement('option');
+      option.value = name; option.textContent = title(name); ui.clip.append(option);
+    }
+    for (const id of ['left', 'right', 'sit', 'stand', 'attention', 'walk', 'run', 'clip', 'play', 'step']) ui[id].disabled = false;
+    ui.left.onclick = () => requestPose('left', 'standing');
+    ui.right.onclick = () => requestPose('right', 'standing');
+    ui.sit.onclick = () => requestPose(state.wantedDirection, 'seated');
+    ui.stand.onclick = () => requestPose(state.wantedDirection, 'standing');
+    ui.attention.onclick = () => {
+      if (state.attention) return;
+      state.attentionPending = true;
+      state.wantedPose = 'standing';
+      state.playing = true;
+      settle();
+      render();
+    };
+    ui.clip.onchange = () => selectClip(ui.clip.value);
+    ui.walk.onclick = () => selectClip(`walk_${state.direction}`);
+    ui.run.onclick = () => selectClip(`run_${state.direction}`);
+    ui.play.onclick = () => { state.playing = !state.playing; render(); };
+    ui.step.onclick = () => { state.playing = false; state.elapsed = 0; nextFrame(); render(); };
+    ui.background.onchange = () => {
+      ui.stage.style.backgroundImage = ui.background.value === 'grid' ? '' : 'none';
+      ui.stage.style.backgroundColor = ui.background.value === 'grid' ? '' : ui.background.value;
+    };
+    ui.baseline.onchange = render;
+    document.addEventListener('visibilitychange', () => { lastTime = undefined; });
+    playClip('idle_right');
+    requestAnimationFrame(tick);
+  }
+  init().catch(reportError);
+})();
+</script>
+</html>

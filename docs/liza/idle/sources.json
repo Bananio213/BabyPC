@@ -1,0 +1,9 @@
+{
+  "generator": "built-in image_gen",
+  "pixel_processing": "none; source files copied byte-for-byte",
+  "sha256": {
+    "right": "404d8963e33667c0c4a9252112d0752fb7db3f026e3eed65100b996a408d5059",
+    "turn": "2883c03175498087be3a7c11936753dd76fde7f27a8039b80c45197554a152b0",
+    "bridges": "5b1ee4223e61ad215cdc1c2d987ada05c5c93600b7a327e284912c9c16ed679f"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "date": "2026-10-15",
+  "scope": "version2 incoming messages during physical events and screen seating",
+  "cause": "reactions.tick suspended SpeechPresenter on physical_busy, including every screen visit; suspension stopped TTS and requeued the current message.",
+  "changed_sources": [
+    "app/reactions.py",
+    "tools/build_reactions.py"
+  ],
+  "behavior": {
+    "nastya_physical_events_do_not_suspend_messages": true,
+    "physical_pose_and_support_retained": true,
+    "complaint_voice_yields_to_message": true,
+    "classic_policy_preserved": true,
+    "queue_and_dedup_unchanged": true,
+    "action_mute_policy_unchanged": true
+  },
+  "frozen_check": {
+    "ok": true,
+    "frozen": true,
+    "speech_backend": "silent Qt test engine; audible output not tested",
+    "seated": {
+      "manual": true,
+      "autonomous": true,
+      "support_and_pose_retained": true,
+      "visit_clock_continues": true,
+      "native_bubble_visible": true
+    },
+    "authored_activity": true,
+    "hold_and_fall": {
+      "physics_continue": true,
+      "complaint_yields": true
+    },
+    "fifo": {
+      "messages": 2,
+      "no_restarts": true,
+      "ready_and_linger_used": true
+    },
+    "classic_legacy_waits": true,
+    "restrictions": {
+      "paused": true,
+      "hidden": true,
+      "disabled_profile": true,
+      "sender_filter": true,
+      "real_receive_path": true
+    },
+    "preferences_redirected": true,
+    "elapsed_seconds": 0.735
+  },
+  "reviews": {
+    "critic": {
+      "result": "No blocking findings",
+      "targeted_tests_passed": 56
+    },
+    "reviewer": {
+      "result": "No blocking findings",
+      "targeted_tests_passed": 56,
+      "ongoing_message_survives_pickup_and_fall": true,
+      "approach_enter_seated_exit_probe_ticks": 320,
+      "no_repeated_say_or_stop": true
+    }
+  },
+  "lint": "Clean: app/, tools/, test_message_events.py, test_reactions.py and native_message_check.py",
+  "build": {
+    "original_payload_entries_preserved": 10,
+    "pe_prefix_preserved": true,
+    "modules_match_source": [
+      "activities.py",
+      "animation_clock.py",
+      "animation_continuity.py",
+      "character_profiles.py",
+      "monitor_runtime.py",
+      "monitor_topology.py",
+      "profile_settings.py",
+      "profiles.py",
+      "quick_reply.py",
+      "screen_attachment.py",
+      "screen_drop_hint.py",
+      "screen_geometry.py",
+      "screen_poses.py",
+      "screen_runtime.py",
+      "screen_world.py",
+      "wardrobe.py"
+    ],
+    "reaction_hook_matches_source": true,
+    "helper_matches_source": true,
+    "qa_hook_absent": true,
+    "candidate_sha256": "c7f6b4fc40b0d31b02ae1f3fb7ab7de93142e187baeccf953937fdfe27f73522",
+    "original_resources_checked": 1189,
+    "new_resource_changes": false
+  },
+  "limitations": [
+    "Speech engines were silent Qt fakes with real presenter queues and signals; actual SAPI output through speakers was not tested.",
+    "Incoming messages were synthetic and passed through the real receive handler; no live Telegram connection or user message was used.",
+    "Pause, hide, disabled profiles, sender binding, speech settings and existing queue capacity retain their previous policy."
+  ],
+  "tests": {
+    "passed": 1214,
+    "skipped": 48,
+    "elapsed_seconds": 164.41,
+    "new_message_regressions": 16,
+    "skip_reason": "Existing classic cases for version2-only padded artwork and independently articulated broom."
+  },
+  "installation": {
+    "installed": true,
+    "exe_sha256": "c7f6b4fc40b0d31b02ae1f3fb7ab7de93142e187baeccf953937fdfe27f73522",
+    "previous_exe_sha256": "bafb652e25ec47b837fdc6d7f1e444e4552c84c11bb9f9bfba09dfc889eb8dcf",
+    "main_alive": true,
+    "helper_alive": true,
+    "preferences_sha256": "f6e6d71e122ba6365622c276ee28dc93cdc610edb4cb20c7aedecd65bee2e30c",
+    "preferences_byte_identical": true
+  },
+  "cleanup": {
+    "temporary_qa_directory_recycled": true,
+    "candidate_executables_recycled": 2,
+    "one_product_executable_in_root": true,
+    "python_project_caches_absent": true,
+    "source_assets_tests_and_preservation_baselines_retained": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "_ctypes.pyd": "c148292328f0aab7863af82f54f613961e7cb95b7215f7a81cafaf45bd4c42b7",
+    "ctypes/LICENSE.txt": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419",
+    "ctypes/__init__.py": "2b18d99447e66fb16d59c5d29da3bc221023d7da347e19886a55f8dfb3baefd3",
+    "ctypes/_aix.py": "8dcefabf8101d7ed0a90ad3325ac10bed792580a0fce71938a4b3106b8fa3fbe",
+    "ctypes/_endian.py": "b17887220ca84c67ff4b58237099a20284fd8784d4b5ea84ef1fe8b675eb1833",
+    "ctypes/util.py": "a1425da6f4324e7ecfc08e6efd11792621ba7af5e075ad3ac056048146ec950a",
+    "ctypes/wintypes.py": "f0ebc6bb351c64eadec46014490c951a21798226bfbd487623c8630dcc0a21d8",
+    "libffi-8.dll": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a"
+  },
+  "python_dll_sha256": "0817a2a657a24c0d5fbb60df56960f42fc66b3039d522ec952dab83e2d869364"
+}

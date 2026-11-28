@@ -1,0 +1,22 @@
+{
+  "version2": {
+    "body": "assets/activities_v2/v2_sweep_body.png",
+    "arms": "assets/activities_v2/v2_sweep_arms.png",
+    "front": "assets/activities_v2/v2_sweep_front.png",
+    "pivot": [
+      160,
+      164
+    ],
+    "anchor": [
+      160,
+      224
+    ],
+    "period": 1.4,
+    "amplitude": 10,
+    "order": [
+      "body",
+      "arms",
+      "front"
+    ]
+  }
+}

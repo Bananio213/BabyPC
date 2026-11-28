@@ -1,0 +1,124 @@
+{
+  "date": "2026-10-15",
+  "scope": "Shared monitor travel for all builtin and standalone profiles",
+  "behavior": {
+    "default_crossing_enabled": true,
+    "saved_false_preserved": true,
+    "malformed_permission_denied": true,
+    "explicit_package_defaults_preserved": true,
+    "profile_owned_permission": true,
+    "external_missing_body_motion_uses_own_idle": true,
+    "builtin_and_npc_art_unchanged": true
+  },
+  "changed_sources": [
+    "app/character_profiles.py",
+    "app/profile_settings.py",
+    "app/monitor_runtime.py",
+    "app/profiles.py"
+  ],
+  "simplification": "Reuse the existing model-independent routing and monitor controls; align missing preferences and provide own-art fallback at the external loader boundary.",
+  "tests": {
+    "passed": 1239,
+    "skipped": 48,
+    "elapsed_seconds": 189.38,
+    "shared_integration_cases": 16,
+    "skip_reason": "Existing classic cases for version2-only padded artwork and independently articulated broom."
+  },
+  "frozen_check": {
+    "ok": true,
+    "frozen": true,
+    "shared_default_enabled": true,
+    "travel": {
+      "classic": {
+        "target": "display:b95ea4af1945e827b0af",
+        "ticks": 160,
+        "animations": [
+          "girl.run_loop"
+        ],
+        "distinct_frames": 4
+      },
+      "version2": {
+        "target": "display:b9e9ff802bc5de5c9767",
+        "ticks": 131,
+        "animations": [
+          "girl.run_loop"
+        ],
+        "distinct_frames": 4
+      }
+    },
+    "identity_save_load": true,
+    "preferences_redirected": true,
+    "elapsed_seconds": 1.663
+  },
+  "native_monitors": 2,
+  "native_settings_snapshot_inspected": true,
+  "reviews": {
+    "critic": {
+      "result": "No blocking findings",
+      "targeted_tests_passed": 58,
+      "additional_probes": "External presets, aliases, geometry, NPC boundary and cache reload"
+    },
+    "reviewer": {
+      "result": "No blocking findings",
+      "targeted_tests_passed": 41
+    }
+  },
+  "lint": "Clean for app/, tools/, test_monitor_shared.py, test_monitor_settings.py and native_monitors_check.py",
+  "build": {
+    "original_payload_entries_preserved": 10,
+    "pe_prefix_preserved": true,
+    "modules_match_source": [
+      "activities.py",
+      "animation_clock.py",
+      "animation_continuity.py",
+      "character_profiles.py",
+      "monitor_runtime.py",
+      "monitor_topology.py",
+      "profile_settings.py",
+      "profiles.py",
+      "quick_reply.py",
+      "screen_attachment.py",
+      "screen_drop_hint.py",
+      "screen_geometry.py",
+      "screen_poses.py",
+      "screen_runtime.py",
+      "screen_world.py",
+      "wardrobe.py"
+    ],
+    "reaction_hook_matches_source": true,
+    "helper_matches_source": true,
+    "qa_hook_absent": true,
+    "candidate_sha256": "1219b188ebe7e9c8020da5ce0a815efaa0bd3e817270f141036fccde91b3f757",
+    "original_resources_checked": 1189,
+    "new_resource_changes": false
+  },
+  "installation": {
+    "installed": true,
+    "exe_sha256": "1219b188ebe7e9c8020da5ce0a815efaa0bd3e817270f141036fccde91b3f757",
+    "previous_exe_sha256": "c7f6b4fc40b0d31b02ae1f3fb7ab7de93142e187baeccf953937fdfe27f73522",
+    "main_alive": true,
+    "helper_alive": true,
+    "previous_preferences_sha256": "99600a3718b2b24750f48899f90a0c619531622d0fe689da46b356f211b2443f",
+    "preferences_sha256": "cdf218c76996097e74fd4f7a78774ee54e6ac4ead84697972cff200251911703",
+    "authorized_preference_changes": [
+      {
+        "profile": "classic",
+        "previous": false,
+        "new": true
+      }
+    ],
+    "all_other_preferences_unchanged": true
+  },
+  "limitations": [
+    "Travel uses physically connected monitor seams and retains geometry/permission/active-profile checks.",
+    "A standalone profile missing optional body motion displays its own idle; no new animation frames were generated.",
+    "Builtin profiles were checked on two real monitors; standalone package tests used controlled Qt monitor fixtures."
+  ],
+  "cleanup": {
+    "temporary_qa_directory_recycled": true,
+    "candidate_executables_recycled": 2,
+    "one_product_executable_in_root": true,
+    "python_project_caches_absent": true,
+    "source_assets_tests_and_preservation_baselines_retained": true
+  }
+}

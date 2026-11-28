@@ -1,0 +1,18 @@
+{
+  "source": "User-approved Liza idle authoring assembly",
+  "source_sha256": {
+    "i": "c652a5132106beffbb1a234fdb324ef08f0cff1c9ec5df26f1bb78fecabe7e60",
+    "g": "feb2d9dc95cb087fff9fc81bdfc99208da3179c2aae4d60da2d1b7e6398a435d",
+    "t": "99762ff1235e6e151ca8a40be237e68392ebd345de451abfc2f33d36ccc7ae41",
+    "h": "e73417b4973ea4068720c24c0f24a093afba4f4f05dd9e3a05f7e9c130842563",
+    "idle_extra": "952d9dec56a47cc2265218ef3eb72295b5b1b774bf3708cb6fd9cf7f48cd9dc4",
+    "attention": "4da708bf1776cb96d3aaf81125af9686a16f686441c0c3f00f232b8f4928a747",
+    "liza_walk": "aea3387ad278c7e861c8287ee48756299202a2a02192cdebdbbca094c35571c1",
+    "liza_run": "1c3fd21379ba8d195412f2f21b8da981e3b2b7fa877b10fc6f177c3ee438e366",
+    "events": "90b0dbbd98ff7a5c0cec9d1b94378f718865a509a4f9538e7434c4b3f291e0d5"
+  },
+  "assembly": "complete crop + reviewed uniform affine registration + horizontal reflection",
+  "frame_count": 728,
+  "clip_count": 149,
+  "authoring_sha256": "9d8ea5609f3c7961b90804eaa18b7cce7f73230a94373793e54637c99acf09fa"
+}

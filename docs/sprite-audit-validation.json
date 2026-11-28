@@ -1,0 +1,551 @@
+{
+  "ok": true,
+  "frozen": true,
+  "inventory": {
+    "looks": {
+      "classic/default": {
+        "physical_clips": 187,
+        "aliases": 60,
+        "physical_frames": 429,
+        "alias_frame_references": 137,
+        "rendered_frame_references": 566
+      },
+      "version2/default": {
+        "physical_clips": 162,
+        "aliases": 129,
+        "physical_frames": 329,
+        "alias_frame_references": 450,
+        "rendered_frame_references": 779
+      },
+      "version2/outfit_03": {
+        "physical_clips": 162,
+        "aliases": 129,
+        "physical_frames": 329,
+        "alias_frame_references": 450,
+        "rendered_frame_references": 779
+      },
+      "version2/outfit_04": {
+        "physical_clips": 162,
+        "aliases": 129,
+        "physical_frames": 329,
+        "alias_frame_references": 450,
+        "rendered_frame_references": 779
+      }
+    },
+    "two_profile_libraries": {
+      "physical_clips": 349,
+      "aliases": 189,
+      "physical_frames": 758,
+      "alias_frame_references": 587,
+      "rendered_frame_references": 1345
+    },
+    "four_selectable_looks": {
+      "physical_clips": 673,
+      "aliases": 447,
+      "physical_frames": 1416,
+      "alias_frame_references": 1487,
+      "rendered_frame_references": 2903
+    },
+    "native_scale": 1
+  },
+  "preferences_redirected": true,
+  "trace_frames": 32775,
+  "max_contact_error": 0.5,
+  "elapsed_seconds": 76.453,
+  "native_paint": {
+    "captures": 532,
+    "event_passes": 1683,
+    "contact_contracts": {
+      "declared-frame-contact": "Canonical or expanded-frame semantic contact scaled by actual pixmap ratio",
+      "tumble-bottom-centre": "Explicit rotated-body bottom-centre contact; not an anatomical landmark"
+    }
+  },
+  "playback_combinations": 24,
+  "static_audit": {
+    "images": 1194,
+    "manifests": 10,
+    "sequences": 828,
+    "frame_positions": 1925,
+    "analyzed_frame_positions": 1925,
+    "sequences_by_kind": {
+      "reference": 236,
+      "animation": 344,
+      "screen": 12,
+      "wardrobe": 236
+    },
+    "metadata_unreferenced_images": 326,
+    "preservation_files": 3,
+    "errors": 0,
+    "warnings": 16,
+    "issues_by_code": {
+      "small_distant_components": 2,
+      "stationary_bbox_shift": 13,
+      "frame_small_distant_components": 1
+    }
+  },
+  "tests": {
+    "passed": 908,
+    "skipped": 48,
+    "elapsed_seconds": 134.61,
+    "skip_reason": "45 classic-profile padded-artwork cases and 3 classic-profile independent-broom-rig cases are inapplicable; version2 cases execute."
+  },
+  "independent_reviews": {
+    "critic": "four audit findings fixed and rechecked; final edge/FALL ownership review passed 98 tests plus exception, lifecycle and nested-owner probes",
+    "reviewer": "five audit findings fixed and rechecked; reproduced FALL double commit, then reviewed the app fix; final targeted regression passed 79 tests"
+  },
+  "fall_native_presentations": {
+    "classic/default/0.75/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "classic/default/0.75/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "classic/default/1.013/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "classic/default/1.013/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "classic/default/1.3/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "classic/default/1.3/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/default/0.75/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/default/0.75/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/default/1.013/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/default/1.013/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/default/1.3/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/default/1.3/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_03/0.75/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_03/0.75/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_03/1.013/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_03/1.013/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_03/1.3/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_03/1.3/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_04/0.75/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_04/0.75/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_04/1.013/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_04/1.013/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_04/1.3/-1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    },
+    "version2/outfit_04/1.3/1": {
+      "renders": 40,
+      "native_moves": 40,
+      "native_resizes": 17,
+      "max_moves_per_render": 1,
+      "max_resizes_per_render": 1
+    }
+  },
+  "screen_native_check": {
+    "ok": true,
+    "frozen": true,
+    "native_geometry": {
+      "monitors": 2,
+      "observations": 57,
+      "controls": 48,
+      "kinds": [
+        "icon",
+        "pane",
+        "window"
+      ],
+      "frozen_helper_alive": true,
+      "own_pid_excluded": true
+    },
+    "native_placements": {
+      "renders": 1626,
+      "phases": {
+        "classic/default/enter": 73,
+        "classic/default/seated": 83,
+        "classic/default/exit": 128,
+        "version2/default/enter": 48,
+        "version2/default/seated": 72,
+        "version2/default/exit": 48,
+        "version2/outfit_03/enter": 48,
+        "version2/outfit_03/seated": 72,
+        "version2/outfit_03/exit": 48,
+        "version2/outfit_04/enter": 73,
+        "version2/outfit_04/seated": 83,
+        "version2/outfit_04/exit": 128,
+        "classic/default/approach": 339,
+        "version2/outfit_04/approach": 383
+      },
+      "one_move_per_render": true,
+      "at_most_one_resize_per_render": true
+    },
+    "rendered_contacts": {
+      "frames": 128,
+      "looks": 4,
+      "scales": [
+        1.013,
+        1.25
+      ],
+      "facings": [
+        -1,
+        1
+      ],
+      "redraw_clock_stable": true,
+      "seated_frames": 96,
+      "native_paint_stable": true
+    },
+    "scenes": {
+      "animations": {
+        "classic": [
+          "girl.climb_wall",
+          "girl.idle_front",
+          "girl.walk_loop"
+        ],
+        "version2": [
+          "girl.climb_wall",
+          "girl.idle_front",
+          "girl.walk_loop"
+        ]
+      },
+      "shared_world": true,
+      "continuous_approach": true,
+      "owner_translation": true,
+      "close_falls": true,
+      "redraw_clock_stable": true,
+      "authored_transitions": {
+        "classic": {
+          "enter": 4,
+          "exit": 4,
+          "queued_command": "wave"
+        },
+        "version2": {
+          "enter": 4,
+          "exit": 4,
+          "queued_command": "activity_phone"
+        }
+      },
+      "enter_pause_stable": true,
+      "normal_action_queued_until_exit": true
+    },
+    "preferences_redirected": true,
+    "elapsed_seconds": 7.453
+  },
+  "monitor_native_check": {
+    "ok": true,
+    "frozen": true,
+    "physical_monitors": [
+      {
+        "key": "display:b9e9ff802bc5de5c9767",
+        "label": "1: P24H2G (1920 × 1080)",
+        "logical": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080
+        },
+        "work_area": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080
+        },
+        "native": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080
+        }
+      },
+      {
+        "key": "display:b95ea4af1945e827b0af",
+        "label": "2: \\\\.\\DISPLAY1 (1536 × 864)",
+        "logical": {
+          "left": -1920,
+          "top": 0,
+          "right": -384,
+          "bottom": 864
+        },
+        "work_area": {
+          "left": -1920,
+          "top": 0,
+          "right": -384,
+          "bottom": 864
+        },
+        "native": {
+          "left": -1920,
+          "top": 0,
+          "right": 0,
+          "bottom": 1080
+        }
+      }
+    ],
+    "identity_save_load": true,
+    "preferences_redirected": true,
+    "elapsed_seconds": 1.154
+  },
+  "profile_native_check": {
+    "ok": true,
+    "frozen": true,
+    "independent_activation": true,
+    "identity_and_persistence": true,
+    "settings_save_all_off": true
+  },
+  "style_native_check": {
+    "ok": true,
+    "frozen": true,
+    "style": "outfit_04",
+    "library": {
+      "physical_clips": 109,
+      "aliases": 32,
+      "resolved_names": 141,
+      "frame_slots": 350,
+      "styled_clips": 141,
+      "timing_unchanged": true,
+      "warnings": 0
+    },
+    "broom_rig": {
+      "distinct_samples": 18,
+      "stable_head": true,
+      "stable_feet": true,
+      "stable_foot_pixels": 116,
+      "own_layers": true
+    },
+    "scenarios": {
+      "activity_phone": {
+        "animations": [
+          "girl.crouch",
+          "girl.get_up",
+          "girl.idle_front",
+          "girl.phone"
+        ],
+        "frames_sampled": 11,
+        "impact_samples": 0,
+        "warnings": 0,
+        "redraw_clock_stable": true
+      },
+      "walk": {
+        "animations": [
+          "girl.walk_loop"
+        ],
+        "frames_sampled": 4,
+        "impact_samples": 0,
+        "warnings": 0,
+        "redraw_clock_stable": true
+      },
+      "drag_drop": {
+        "animations": [
+          "girl.angry",
+          "girl.dragged_by_cursor",
+          "girl.fall_loop",
+          "girl.get_up",
+          "girl.hard_land",
+          "girl.idle_front",
+          "girl.pancake"
+        ],
+        "frames_sampled": 39,
+        "impact_samples": 27,
+        "warnings": 0,
+        "redraw_clock_stable": true
+      },
+      "angry": {
+        "animations": [
+          "girl.angry",
+          "girl.idle_front"
+        ],
+        "frames_sampled": 5,
+        "impact_samples": 0,
+        "warnings": 0,
+        "redraw_clock_stable": true
+      },
+      "pigeon": {
+        "animations": [
+          "girl.catch_pigeon",
+          "girl.celebrate",
+          "girl.chase_pigeon",
+          "girl.cuddle_pigeon",
+          "girl.hold_one_pigeon",
+          "girl.idle_front",
+          "girl.release_pigeon",
+          "girl.throw_pigeon"
+        ],
+        "frames_sampled": 25,
+        "impact_samples": 0,
+        "warnings": 0,
+        "redraw_clock_stable": true
+      },
+      "broom": {
+        "animations": [
+          "girl.broom_idle",
+          "girl.broom_ready",
+          "girl.broom_swing_1",
+          "girl.broom_swing_2",
+          "girl.broom_swing_3",
+          "girl.broom_victory",
+          "girl.celebrate",
+          "girl.idle_front",
+          "girl.receive_broom"
+        ],
+        "frames_sampled": 76,
+        "impact_samples": 0,
+        "warnings": 0,
+        "redraw_clock_stable": true
+      }
+    },
+    "preferences_redirected": true,
+    "elapsed_seconds": 7.815
+  },
+  "installation": {
+    "installed": true,
+    "exe_sha256": "9a595fcf6e1aaf8b725ba84fdff8889c5c3e36b2311ef685a70f2d10331471e4",
+    "previous_exe_sha256": "8e7333970dce5642d13624032a7e3a6c817dc66b20b6a0c82ee7bc6c9ddc2aae",
+    "main_alive": true,
+    "helper_alive": true,
+    "preferences_sha256": "e7e7928704f479906d67ff1057a1ffb15b38dc5907326fc8f34c7b57c56511c2",
+    "preferences_byte_identical": true
+  },
+  "preservation": {
+    "baseline_files": 1189,
+    "all_original_images_byte_identical": true,
+    "missing_files": 0,
+    "changed_existing_resource_files": [
+      "_internal/assets/wardrobe_v2/outfit_04/reference.json",
+      "_internal/data/wardrobe_v2.json"
+    ],
+    "added_derived_png": 22,
+    "original_executable_payloads_and_pe_prefix_byte_identical": true,
+    "product_hooks_match_sources": true,
+    "product_contains_no_qa_hook": true
+  },
+  "lint": {
+    "result": "clean",
+    "scope": "app/, tools/, new sprite/clock tests and changed native/wardrobe checks",
+    "preexisting_verification_warnings_unchanged": true
+  },
+  "cleanup": {
+    "owned_temporary_directories_recycled": 3,
+    "candidate_executables_recycled": 2,
+    "python_cache_directories_recycled": 1,
+    "source_art_baselines_and_final_artifacts_preserved": true,
+    "one_product_executable_in_project_root": true
+  }
+}

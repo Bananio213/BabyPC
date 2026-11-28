@@ -1,0 +1,173 @@
+{
+  "date": "2026-10-15",
+  "scope": "version2 normal left-button pickup while manually or autonomously seated and during enter/exit",
+  "cause": "Seated input was disabled except for Alt; autonomous visits yielded to an approaching pointer.",
+  "behavior": {
+    "nastya_accepts_left_drag": true,
+    "nastya_does_not_yield_before_pickup": true,
+    "short_click_keeps_quick_reply": true,
+    "classic_behavior_preserved": true
+  },
+  "tests": {
+    "passed": 1133,
+    "skipped": 48,
+    "elapsed_seconds": 162.21,
+    "new_pickup_regressions": 10,
+    "looks": [
+      "version2/default",
+      "version2/outfit_03",
+      "version2/outfit_04"
+    ],
+    "skip_reason": "Existing classic cases for version2-only padded artwork and independently articulated broom."
+  },
+  "lint": {
+    "result": "clean",
+    "command": "python -B -m ruff check --no-cache app tools verification/test_screen_pickup.py verification/test_screen_runtime.py verification/test_screen_transitions.py verification/test_screen_manual_drop.py verification/native_screen_check.py"
+  },
+  "frozen_check": {
+    "ok": true,
+    "frozen": true,
+    "native_geometry": {
+      "monitors": 2,
+      "observations": 112,
+      "controls": 104,
+      "kinds": [
+        "button",
+        "icon",
+        "pane",
+        "window"
+      ],
+      "frozen_helper_alive": true,
+      "own_pid_excluded": true
+    },
+    "native_placements": {
+      "renders": 1818,
+      "phases": {
+        "version2/outfit_04/seated": 191,
+        "version2/outfit_04/exit": 208,
+        "version2/outfit_04/ordinary": 4,
+        "classic/default/enter": 73,
+        "classic/default/seated": 83,
+        "classic/default/exit": 128,
+        "version2/default/enter": 48,
+        "version2/default/seated": 72,
+        "version2/default/exit": 48,
+        "version2/outfit_03/enter": 48,
+        "version2/outfit_03/seated": 72,
+        "version2/outfit_03/exit": 48,
+        "version2/outfit_04/enter": 73,
+        "classic/default/approach": 339,
+        "version2/outfit_04/approach": 383
+      },
+      "one_move_per_render": true,
+      "at_most_one_resize_per_render": true
+    },
+    "seated_pickup": {
+      "profile": "version2",
+      "placements": [
+        "autonomous",
+        "manual"
+      ],
+      "alt_required": false,
+      "normal_mouse_events": true,
+      "transparent_pixels_pass_through": true,
+      "cursor_approach_stable": true,
+      "quick_reply_short_click": true,
+      "reservation_released": true,
+      "redraw_preserves_drag": true,
+      "manual_replacement": true
+    },
+    "rendered_contacts": {
+      "frames": 128,
+      "looks": 4,
+      "scales": [
+        1.013,
+        1.25
+      ],
+      "facings": [
+        -1,
+        1
+      ],
+      "redraw_clock_stable": true,
+      "seated_frames": 96,
+      "native_paint_stable": true
+    },
+    "visual_manual_seating": [
+      {
+        "monitor": "display:b9e9ff802bc5de5c9767",
+        "actual_screen_capture": true,
+        "visual_manual_seat": true,
+        "border_disappearance_releases": true
+      },
+      {
+        "monitor": "display:b95ea4af1945e827b0af",
+        "actual_screen_capture": true,
+        "visual_manual_seat": true,
+        "border_disappearance_releases": true
+      }
+    ],
+    "preferences_redirected": true,
+    "elapsed_seconds": 6.875
+  },
+  "reviews": {
+    "critic": {
+      "result": "No proven defects",
+      "targeted_tests_passed": 187,
+      "short_click_and_stationary_hold_probed": true
+    },
+    "reviewer": {
+      "result": "No blocking findings",
+      "scope": "Independent code review of identity boundaries, QuickReply lifecycle, flags/masks and support cleanup"
+    }
+  },
+  "build": {
+    "original_payload_entries_preserved": 10,
+    "pe_prefix_preserved": true,
+    "modules_match_source": [
+      "activities.py",
+      "animation_clock.py",
+      "animation_continuity.py",
+      "character_profiles.py",
+      "monitor_runtime.py",
+      "monitor_topology.py",
+      "profile_settings.py",
+      "profiles.py",
+      "quick_reply.py",
+      "screen_attachment.py",
+      "screen_geometry.py",
+      "screen_poses.py",
+      "screen_runtime.py",
+      "screen_world.py",
+      "wardrobe.py"
+    ],
+    "helper_matches_source": true,
+    "qa_hook_absent": true,
+    "candidate_sha256": "29a772d19f3d865ad83a9597e31af3ebab28b281a9e18f1f84d87ae41ee89379"
+  },
+  "installation": {
+    "installed": true,
+    "exe_sha256": "29a772d19f3d865ad83a9597e31af3ebab28b281a9e18f1f84d87ae41ee89379",
+    "previous_exe_sha256": "8cda834a44bb5fdc8e7be366fcc7ae76b40edec44cfad7704580286151943e17",
+    "main_alive": true,
+    "helper_alive": true,
+    "preferences_sha256": "f6e6d71e122ba6365622c276ee28dc93cdc610edb4cb20c7aedecd65bee2e30c",
+    "preferences_byte_identical": true
+  },
+  "preservation": {
+    "original_resource_files_checked": 1189,
+    "resource_changes_in_this_task": false,
+    "original_payloads_byte_identical": true,
+    "preferences_byte_identical": true
+  },
+  "limitations": [
+    "Mouse gestures were injected through QApplication.sendEvent on real frozen QWidget windows; Windows input flags and sprite hit masks were asserted. No physical mouse gesture was automated.",
+    "Desktop capture used controlled panels on two real monitors; arbitrary application layouts are outside this fix."
+  ],
+  "cleanup": {
+    "temporary_qa_directory_recycled": true,
+    "candidate_executables_recycled": 2,
+    "one_product_executable_in_root": true,
+    "python_project_caches_absent": true,
+    "source_assets_tests_and_preservation_baselines_retained": true
+  }
+}

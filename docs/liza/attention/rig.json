@@ -1,0 +1,54 @@
+{
+  "canvas": [
+    256,
+    256
+  ],
+  "pivot": [
+    129,
+    145
+  ],
+  "max_angle": 9,
+  "steps": 32,
+  "layers": [
+    {
+      "name": "body",
+      "atlas": "authored/body.png",
+      "rect": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "scale": 0.19162995594713655,
+      "anchor": [
+        631,
+        709
+      ],
+      "target": [
+        129,
+        145
+      ],
+      "rotate": false
+    },
+    {
+      "name": "head",
+      "atlas": "authored/rig.png",
+      "rect": [
+        1448,
+        0,
+        724,
+        724
+      ],
+      "scale": 0.23157894736842105,
+      "anchor": [
+        368.5,
+        428
+      ],
+      "target": [
+        129,
+        145
+      ],
+      "rotate": true
+    }
+  ]
+}
